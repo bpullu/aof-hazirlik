@@ -25,6 +25,8 @@
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+/* Çift dokunmada yakınlaştırmayı engelle (iki parmakla yakınlaştırma erişilebilirlik için açık kalır) */
+html, body, button, a, input, select, label, .opt { touch-action: manipulation; }
 html, body { margin: 0; padding: 0; }
 body {
   background: var(--bg);
@@ -205,7 +207,7 @@ h2.section { font-size: 1.05rem; color: var(--muted); margin: 22px 4px 10px; fon
   padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
 }
 .quiz-nav .inner { max-width: 680px; margin: 0 auto; display: flex; gap: 10px; }
-.quiz-nav .btn { min-height: 58px; }
+.quiz-nav .btn { min-height: 58px; flex: 1 1 0; margin-top: 0; }
 .quiz-nav .btn.grid-btn { width: 64px; flex-shrink: 0; font-size: 1.3rem; padding: 0; }
 .hint { text-align: center; color: var(--muted); font-size: .82rem; margin-top: 14px; }
 

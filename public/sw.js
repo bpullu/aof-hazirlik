@@ -1,5 +1,5 @@
 // Basit çevrimdışı destek: önce ağ, olmazsa önbellek. Böylece yeni eklenen testler hemen görünür.
-const CACHE = 'aof-v1';
+const CACHE = 'aof-v2';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/store.js', 'js/data.js', 'js/ui.js',
   'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'data/index.json'];
 

@@ -45,6 +45,7 @@ def main(cid):
                     for k, v in patch.items():
                         if k == 'options': q['options'].update(v)
                         else: q[k] = v
+            q['options'] = {k: re.sub(r'([a-zçğıöşü])([A-ZÇĞİÖŞÜ])', r'\1 \2', v) for k, v in q['options'].items()}
             i = qid(q, q['answer'])
             assert q['answer'] in q['options'], (src, q['n'], q['answer'])
             assert len(q['options']) == 5 and all(q['options'].values()), (src, q['n'])

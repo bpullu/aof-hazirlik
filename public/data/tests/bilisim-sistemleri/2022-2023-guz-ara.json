@@ -1,0 +1,287 @@
+{
+  "id": "2022-2023-guz-ara",
+  "courseId": "bilisim-sistemleri",
+  "title": "2022-2023 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Yığınlar hâlindeki bilgi gerçekten gerekli olan bilgiye ulaşmayı engeller. Günümüzde internetten ulaşılabilir bilgi yığınları bu durumu göstermektedir. Bir arama motorunda anahtar kelimeyle yapılan bir arama sonrasında 100 sayfalık link gelmesi, aranan bilgiye ulaşmayı zorlaştıracaktır. Bu yüzden bilginin ------- önemlidir.\nYukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "güncelliği ve ilgililiği",
+        "B": "doğruluğu ve doğrulanabilirliği",
+        "C": "yanlışlanabilirliği",
+        "D": "sade ve ekonomik olması",
+        "E": "zamanlılığı"
+      },
+      "answer": "D",
+      "explanation": "Bilginin niteliklerinden biri **sade ve ekonomik olmasıdır**: gereğinden fazla bilgi (bilgi yığını) karar vericinin asıl gerekli bilgiye ulaşmasını zorlaştırır. Bu yüzden bilgi öz, sade ve elde edilmesi ekonomik olmalıdır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Sistem türleriyle ilgili aşağıdaki ifadelerden hangisi **__yanlıştır__**?",
+      "options": {
+        "A": "Kurumsal kaynak planlaması bir bilişim sistemidir.",
+        "B": "Postane bir üretim sistemidir.",
+        "C": "Hastane bir servis sistemidir.",
+        "D": "Maden fabrikası bir üretim sistemidir.",
+        "E": "Kargo taşımacılığı bir hizmet sistemidir."
+      },
+      "answer": "B",
+      "explanation": "**Servis (hizmet) sistemleri** fiziksel bir ürün üretmez, **hizmet** üretir: kargo işletmeleri, postaneler, hastaneler, bankalar gibi.\n\n**Üretim sistemleri** ise fiziksel ürün üretir (ör. ilaç firması).\n\n**Postane** hizmet ürettiği için bir **servis sistemidir**; \"üretim sistemidir\" ifadesi yanlıştır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Aşağıdakilerden hangisi otomatik veri toplama cihazlarından biri **__değildir__**?",
+      "options": {
+        "A": "Radyo frekansıyla tanımlama (RFID)",
+        "B": "Biyometrik tanımlama cihazları",
+        "C": "Barkod okuyucu",
+        "D": "GPS ile araç izleme cihazları",
+        "E": "Basılı kitap"
+      },
+      "answer": "E",
+      "explanation": "Otomatik veri toplama cihazları, veriyi insan eliyle girmeden otomatik olarak okur: **barkod okuyucular**, **RFID**, **GPS** ile araç izleme, **akıllı kartlar**, **biyometrik tanımlama** cihazları.\n\n**Basılı kitap** bir veri toplama cihazı değildir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Özet bilgi türetmeye yarayan betimsel istatistik yöntemleri aşağıdaki süreçlerin hangisinde kullanılır?",
+      "options": {
+        "A": "Veri toplama süreci",
+        "B": "Yöntem bilgisi üretme süreci",
+        "C": "Durum bilgisi üretme süreci",
+        "D": "Bilgelik geliştirme süreci",
+        "E": "Enformasyon işleme süreci"
+      },
+      "answer": "E",
+      "explanation": "Bilgi üretim süreçlerinden **durum bilgisi üretme** sürecinde, toplanan veriler **betimsel istatistik** yöntemleriyle (ortalama, yüzde, tablo, grafik) özetlenerek mevcut durumu anlatan **özet bilgi** türetilir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Aşağıdakilerden hangisi günümüz karar vericileri için karar verme zorluğunun artmasının nedenlerinden biri **__değildir__**?",
+      "options": {
+        "A": "Değerlendirilmesi gereken alternatif sayısı artmaktadır.",
+        "B": "Küreselleşme nedeniyle rekabet azalmaktadır.",
+        "C": "Belirsizlik arttığı için geleceğe dönük tahminler yapmak zorlaşmaktadır.",
+        "D": "Sistemlerin de karmaşıklığı artmakta, bu nedenle bir sistemi denetim altında tutmak/yönetmek zorlaşmaktadır.",
+        "E": "Hata yapmanın maliyeti artmıştır ve herhangi bir hatada ortaya çıkan karmaşıklık nedeniyle kaos artmaktadır."
+      },
+      "answer": "B",
+      "explanation": "Günümüzde karar vermeyi zorlaştıran nedenler: alternatif sayısının **artması**, belirsizliğin artması, sistemlerin karmaşıklaşması, hata maliyetinin yükselmesi ve küreselleşmeyle rekabetin **artması**.\n\nRekabet **azalmıyor**, artıyor; bu yüzden B ifadesi bir neden değildir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Aşağıdakilerden hangisi Porter'ın tanımladığı rekabeti belirleyen **__temel__** faktörlerden biri **__değildir__**?",
+      "options": {
+        "A": "Rekabetin şiddeti",
+        "B": "Alıcıların pazarlık gücü",
+        "C": "Yeni gireceklerin tehdidi",
+        "D": "İkâme malların tehdidi",
+        "E": "Düşük maliyet liderliği"
+      },
+      "answer": "E",
+      "explanation": "Porter'ın **beş rekabet gücü**: **sektördeki rekabetin şiddeti**, **yeni girenlerin tehdidi**, **ikame ürünlerin tehdidi**, **alıcıların pazarlık gücü** ve **tedarikçilerin pazarlık gücü**.\n\n**Düşük maliyet liderliği** bir rekabet faktörü değil, Porter'ın genel rekabet **stratejilerinden** biridir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Aşağıdakilerden hangisi bilişim teknolojilerinin işletmenin ürün veya hizmetlerine değer katan destek faaliyetlerinden biridir?",
+      "options": {
+        "A": "Müşterilere satış",
+        "B": "Satış sonrası hizmetler",
+        "C": "Üretim",
+        "D": "Tedarik lojistiği",
+        "E": "Teknoloji geliştirme ve Ar-Ge"
+      },
+      "answer": "E",
+      "explanation": "Değer zincirinde **destek faaliyetler**: firma altyapısı, insan kaynakları yönetimi, **teknoloji geliştirme (Ar-Ge)** ve satın alma.\n\nSatış, satış sonrası hizmet, üretim ve tedarik lojistiği ise **temel (birincil)** faaliyetlerdir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Pazara sunulan bir ürün veya hizmete değer katan ve rekabet avantajı sağlayan peş peşe işlemlerin bütünü aşağıdakilerden hangisiyle tanımlanmaktadır?",
+      "options": {
+        "A": "Değer zinciri",
+        "B": "İş stratejisi",
+        "C": "Müşteri ilişkileri",
+        "D": "Tedarik lojistiği",
+        "E": "Kurumsal kaynaklar"
+      },
+      "answer": "A",
+      "explanation": "**Değer zinciri** (Porter): pazara sunulan ürün ya da hizmete **değer katan** ve **rekabet avantajı** sağlayan, birbirini izleyen faaliyetlerin bütünüdür. Temel ve destek faaliyetlerden oluşur.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Aşağıdakilerden hangisi e-iş stratejileri kapsamında gerçekleştirilen eylemlerden biri **__değildir__**?",
+      "options": {
+        "A": "İş ortaklarıyla işbirliği yapılması",
+        "B": "Bir örgüt içindeki elektronik işlemlerin yürütülmesi",
+        "C": "İşlerin dikey, yatay ve mekânsal olarak farklılaştırılması",
+        "D": "E-öğrenmenin gerçekleştirilmesi",
+        "E": "Müşterilere hizmet verilmesi"
+      },
+      "answer": "C",
+      "explanation": "E-iş stratejileri; iş ortaklarıyla elektronik işbirliği, örgüt içi elektronik işlemler, e-öğrenme ve müşterilere elektronik hizmet gibi eylemleri kapsar.\n\n**İşlerin dikey, yatay ve mekânsal olarak farklılaştırılması** ise **organize etme** (örgütleme) işlevinin tanımıdır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Aşağıdakilerden hangisi değişimin önündeki engellerden biri **__değildir__**?",
+      "options": {
+        "A": "Belirsizlik ve güvensizlik",
+        "B": "Alt birim yönelimindeki farklılıklar",
+        "C": "Seçici algılama",
+        "D": "Rekabetçi güçler",
+        "E": "Bilişsel önyargılar"
+      },
+      "answer": "D",
+      "explanation": "Değişimin önündeki engeller iki düzeyde incelenir:\n• **Bireysel düzey**: seçici algılama, bilişsel önyargılar, belirsizlik ve güvensizlik, alışkanlıklar.\n• **Grup (örgüt) düzeyi**: **normlar**, grup bağlılığı, alt birim yönelimindeki farklılıklar, kültür, yapı.\n\n**Rekabetçi güçler** değişimin önündeki engel değil, değişimi **başlatan/zorlayan** dış güçlerdir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Aşırı eleştirel, onur kırıcı ve sıklıkla saygısız bir üslupta yazılmış e-posta mesajlarının ya da forum mesajlarının internet ya da online hizmet kullanan değişik kullanıcı gruplarına atılmasına ne ad verilir?",
+      "options": {
+        "A": "Spyware",
+        "B": "Kışkırtıcı posta",
+        "C": "Posta bombardımanı",
+        "D": "Üçüncü taraf çerez",
+        "E": "Reklam içerikli posta"
+      },
+      "answer": "B",
+      "explanation": "**Kışkırtıcı posta (flaming)**: aşırı eleştirel, onur kırıcı, saygısız bir dille yazılmış e-posta ya da forum mesajlarının kullanıcı gruplarına gönderilmesidir.\n\n**Posta bombardımanı** ise bir adrese çok sayıda e-posta gönderilerek sistemin kilitlenmesidir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "I. İşletmenin, ürettiği ürünle ilgili diğer işletmelere bu ürünü üretme ya da pazarlamasıyla ilgili faaliyetleri yapma yetkisi veren bir anlaşmadır.\nII. Genellikle 20 yıl olmak üzere sınırlı bir süre için koruma sağlar.\nIII. Edebi eserlerin ve tiyatro eserlerinin, müzikal ve tiyatroya özgü kompozisyonların ve sanatla ilgili çalışmaları yazarlarını korumak için konulan yasalardır.\nTelif hakları yasası ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "answer": "C",
+      "explanation": "I. Başka işletmelere üretme/pazarlama yetkisi veren anlaşma **lisans anlaşmasıdır**.\nII. Genellikle 20 yıllık koruma **patentin** özelliğidir.\nIII. Edebi, müzikal, sanatsal eserlerin yazarlarını koruyan yasalar **telif hakları yasasıdır**.\n\nTelif hakkıyla ilgili doğru ifade **yalnız III**'tür.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdakilerden hangisi orta seviyede etik soruna örnek olarak verilebilir?",
+      "options": {
+        "A": "Başka birinin e-postasını okumak",
+        "B": "Birkaç kağıt almak",
+        "C": "İşletme kayıtlarını rakiplere satmak",
+        "D": "Zimmetine para geçirmek",
+        "E": "İş saatinde oyun oynamak"
+      },
+      "answer": "A",
+      "explanation": "Etik sorunlar ağırlığına göre sınıflandırılabilir:\n• **Küçük**: birkaç kâğıt almak, iş saatinde oyun oynamak.\n• **Orta**: **başka birinin e-postasını okumak** gibi mahremiyet ihlalleri.\n• **Büyük**: zimmete para geçirmek, işletme kayıtlarını rakiplere satmak.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Aşağıdakilerden hangisi iş etiği ile ilgili **__temel__** yaklaşımlardan biri **__değildir__**?",
+      "options": {
+        "A": "Haklar teorisine dayanan yaklaşım",
+        "B": "Adalet yaklaşımı",
+        "C": "Toplumsal sözleşme yaklaşımı",
+        "D": "Stratejik yaklaşım",
+        "E": "Faydacı yaklaşım"
+      },
+      "answer": "D",
+      "explanation": "İş etiğine ilişkin temel yaklaşımlar: **faydacı yaklaşım**, **haklar teorisine dayanan yaklaşım**, **adalet yaklaşımı** ve **toplumsal sözleşme yaklaşımı**.\n\n**Stratejik yaklaşım** bunlardan biri değildir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Kullanıcı internette gezinirken, girdiği internet adreslerinden bilgilerini elde eden ve bunu kullanacak kişiye ileten zararlı yazılım aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Solucanlar",
+        "B": "Çerezler",
+        "C": "Casus yazılım",
+        "D": "Reklam destekli yazılım",
+        "E": "Bilgisayar virüsleri"
+      },
+      "answer": "C",
+      "explanation": "**Casus yazılım (spyware)**: kullanıcının internette gezindiği adreslerden ve bilgisayarından bilgi toplayıp bu bilgileri **başka birine ileten** zararlı yazılımdır.\n\nÇerezler küçük bilgi dosyalarıdır; solucan ve virüsler ise kendini çoğaltan zararlı yazılımlardır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Dünya Tedarik Zinciri Forumu'nun tedarik zinciri temel süreçlerine ilişkin sunduğu başlıklara ve açıklamalara göre aşağıdakilerden hangisinin **__temel__** uğraşı müşterilerin neyi, hangi miktarda ve ne zaman satın alabileceklerini tahmin etmektir?",
+      "options": {
+        "A": "Talep Yönetim Süreci",
+        "B": "Tedarikçi İlişkileri Yönetimi",
+        "C": "Üretim Akış Yönetimi",
+        "D": "Müşteri Hizmetleri Yönetimi",
+        "E": "Sipariş Karşılama"
+      },
+      "answer": "A",
+      "explanation": "Dünya (Global) Tedarik Zinciri Forumu'nun temel süreçlerinden **talep yönetimi süreci**, müşterilerin **neyi, ne miktarda ve ne zaman** satın alacağını **tahmin etmeye** ve bunu üretim/tedarik kapasitesiyle dengelemeye odaklanır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Satış, pazarlama ve servis verme gibi ön-büro faaliyetleri kapsamında başlıca otomasyon projelerine odaklanan bir perspektif olarak tanımlanan Müşteri İlişkileri Yönetimi türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İşbirlikçi MİY",
+        "B": "Operasyonel MİY",
+        "C": "Kapalı MİY",
+        "D": "Dikey Yönelimli MİY",
+        "E": "Analitik MİY"
+      },
+      "answer": "B",
+      "explanation": "Müşteri ilişkileri yönetimi (MİY/CRM) türleri:\n• **Operasyonel MİY**: satış, pazarlama ve servis süreçlerinin otomasyonu.\n• **Analitik MİY**: müşteri verilerinin **toplanması, depolanması ve analiz edilmesi**.\n• **İşbirlikçi MİY**: müşteriyle doğrudan iletişim ve etkileşim kanalları (web, e-posta, çağrı merkezi, yüz yüze).\n\nSatış, pazarlama ve servis gibi **ön büro faaliyetlerinin otomasyonuna** odaklanan tür **operasyonel MİY**'dir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Ürün ağacı/reçete verisinin oluşturulmasında, satın alma kararlarındaki miktar verilerinin sağlıklı şekilde elde edilmesinde, depolama, envanter kayıtlarının tutulmasında ve takip edilmesinde kullanılan Kurumsal Kaynak Planlama Sistem Modülü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Malzeme Yönetimi Modülü",
+        "B": "İnsan Kaynakları Modülü",
+        "C": "Genel Muhasebe Modülü",
+        "D": "Finans Modülü",
+        "E": "Satın Alma Modülü"
+      },
+      "answer": "A",
+      "explanation": "ERP'nin **malzeme yönetimi modülü**: ürün ağacı/reçete verisi, satın alma miktarları, depolama ve **envanter (stok) kayıtlarının** tutulup izlenmesinde kullanılır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Aşağıdakilerden hangisi, Kurumsal Kaynak Planlamasının öncüllerinden biri **__değildir__**?",
+      "options": {
+        "A": "MRP (Malzeme İhtiyaç Planlaması)",
+        "B": "CRP (Kapasite İhtiyaçları Planlaması)",
+        "C": "DRP (Dağıtım Kaynakları Planlaması)",
+        "D": "TZY (Tedarik Zinciri Yönetimi)",
+        "E": "MRP II (Üretim Kaynakları Planlaması)"
+      },
+      "answer": "D",
+      "explanation": "ERP'nin gelişim sürecindeki öncülleri: **MRP** (malzeme ihtiyaç planlaması) → **CRP** (kapasite ihtiyaç planlaması) → **MRP II** (üretim kaynakları planlaması) → **DRP** (dağıtım kaynakları planlaması) → **ERP**.\n\n**Tedarik zinciri yönetimi (TZY)** ERP'nin öncülü değil, onunla birlikte/sonra gelişen ayrı bir yaklaşımdır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Tedarik Zinciri Yönetimi hangi bileşenle başlar ve hangi bileşenle son bulur?",
+      "options": {
+        "A": "Üreticiler – Müşteriler",
+        "B": "Tedarikçiler – Üreticiler",
+        "C": "Tedarikçiler – Müşteriler",
+        "D": "Müşteriler – Tedarikçiler",
+        "E": "Perakendeciler – Müşteriler"
+      },
+      "answer": "C",
+      "explanation": "Tedarik zinciri **tedarikçilerle başlar** (hammadde), üreticiler, distribütörler ve perakendecilerden geçerek **müşterilerle son bulur**.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

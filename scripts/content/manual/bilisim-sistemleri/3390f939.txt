@@ -1,0 +1,125 @@
+KEY: DBEEBEEACDBCADCABADC
+1. Yığınlar hâlindeki bilgi gerçekten gerekli olan bilgiye ulaşmayı engeller. Günümüzde internetten ulaşılabilir bilgi yığınları bu durumu göstermektedir. Bir arama motorunda anahtar kelimeyle yapılan bir arama sonrasında 100 sayfalık link gelmesi, aranan bilgiye ulaşmayı zorlaştıracaktır. Bu yüzden bilginin ------- önemlidir.
+Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) güncelliği ve ilgililiği
+B) doğruluğu ve doğrulanabilirliği
+C) yanlışlanabilirliği
+D) sade ve ekonomik olması
+E) zamanlılığı
+2. Sistem türleriyle ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?
+A) Kurumsal kaynak planlaması bir bilişim sistemidir.
+B) Postane bir üretim sistemidir.
+C) Hastane bir servis sistemidir.
+D) Maden fabrikası bir üretim sistemidir.
+E) Kargo taşımacılığı bir hizmet sistemidir.
+3. Aşağıdakilerden hangisi otomatik veri toplama cihazlarından biri __değildir__?
+A) Radyo frekansıyla tanımlama (RFID)
+B) Biyometrik tanımlama cihazları
+C) Barkod okuyucu
+D) GPS ile araç izleme cihazları
+E) Basılı kitap
+4. Özet bilgi türetmeye yarayan betimsel istatistik yöntemleri aşağıdaki süreçlerin hangisinde kullanılır?
+A) Veri toplama süreci
+B) Yöntem bilgisi üretme süreci
+C) Durum bilgisi üretme süreci
+D) Bilgelik geliştirme süreci
+E) Enformasyon işleme süreci
+5. Aşağıdakilerden hangisi günümüz karar vericileri için karar verme zorluğunun artmasının nedenlerinden biri __değildir__?
+A) Değerlendirilmesi gereken alternatif sayısı artmaktadır.
+B) Küreselleşme nedeniyle rekabet azalmaktadır.
+C) Belirsizlik arttığı için geleceğe dönük tahminler yapmak zorlaşmaktadır.
+D) Sistemlerin de karmaşıklığı artmakta, bu nedenle bir sistemi denetim altında tutmak/yönetmek zorlaşmaktadır.
+E) Hata yapmanın maliyeti artmıştır ve herhangi bir hatada ortaya çıkan karmaşıklık nedeniyle kaos artmaktadır.
+6. Aşağıdakilerden hangisi Porter'ın tanımladığı rekabeti belirleyen __temel__ faktörlerden biri __değildir__?
+A) Rekabetin şiddeti
+B) Alıcıların pazarlık gücü
+C) Yeni gireceklerin tehdidi
+D) İkâme malların tehdidi
+E) Düşük maliyet liderliği
+7. Aşağıdakilerden hangisi bilişim teknolojilerinin işletmenin ürün veya hizmetlerine değer katan destek faaliyetlerinden biridir?
+A) Müşterilere satış
+B) Satış sonrası hizmetler
+C) Üretim
+D) Tedarik lojistiği
+E) Teknoloji geliştirme ve Ar-Ge
+8. Pazara sunulan bir ürün veya hizmete değer katan ve rekabet avantajı sağlayan peş peşe işlemlerin bütünü aşağıdakilerden hangisiyle tanımlanmaktadır?
+A) Değer zinciri
+B) İş stratejisi
+C) Müşteri ilişkileri
+D) Tedarik lojistiği
+E) Kurumsal kaynaklar
+9. Aşağıdakilerden hangisi e-iş stratejileri kapsamında gerçekleştirilen eylemlerden biri __değildir__?
+A) İş ortaklarıyla işbirliği yapılması
+B) Bir örgüt içindeki elektronik işlemlerin yürütülmesi
+C) İşlerin dikey, yatay ve mekânsal olarak farklılaştırılması
+D) E-öğrenmenin gerçekleştirilmesi
+E) Müşterilere hizmet verilmesi
+10. Aşağıdakilerden hangisi değişimin önündeki engellerden biri __değildir__?
+A) Belirsizlik ve güvensizlik
+B) Alt birim yönelimindeki farklılıklar
+C) Seçici algılama
+D) Rekabetçi güçler
+E) Bilişsel önyargılar
+11. Aşırı eleştirel, onur kırıcı ve sıklıkla saygısız bir üslupta yazılmış e-posta mesajlarının ya da forum mesajlarının internet ya da online hizmet kullanan değişik kullanıcı gruplarına atılmasına ne ad verilir?
+A) Spyware
+B) Kışkırtıcı posta
+C) Posta bombardımanı
+D) Üçüncü taraf çerez
+E) Reklam içerikli posta
+12. I. İşletmenin, ürettiği ürünle ilgili diğer işletmelere bu ürünü üretme ya da pazarlamasıyla ilgili faaliyetleri yapma yetkisi veren bir anlaşmadır.
+II. Genellikle 20 yıl olmak üzere sınırlı bir süre için koruma sağlar.
+III. Edebi eserlerin ve tiyatro eserlerinin, müzikal ve tiyatroya özgü kompozisyonların ve sanatla ilgili çalışmaları yazarlarını korumak için konulan yasalardır.
+Telif hakları yasası ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?
+A) Yalnız I
+B) Yalnız II
+C) Yalnız III
+D) I ve III
+E) II ve III
+13. Aşağıdakilerden hangisi orta seviyede etik soruna örnek olarak verilebilir?
+A) Başka birinin e-postasını okumak
+B) Birkaç kağıt almak
+C) İşletme kayıtlarını rakiplere satmak
+D) Zimmetine para geçirmek
+E) İş saatinde oyun oynamak
+14. Aşağıdakilerden hangisi iş etiği ile ilgili __temel__ yaklaşımlardan biri __değildir__?
+A) Haklar teorisine dayanan yaklaşım
+B) Adalet yaklaşımı
+C) Toplumsal sözleşme yaklaşımı
+D) Stratejik yaklaşım
+E) Faydacı yaklaşım
+15. Kullanıcı internette gezinirken, girdiği internet adreslerinden bilgilerini elde eden ve bunu kullanacak kişiye ileten zararlı yazılım aşağıdakilerden hangisidir?
+A) Solucanlar
+B) Çerezler
+C) Casus yazılım
+D) Reklam destekli yazılım
+E) Bilgisayar virüsleri
+16. Dünya Tedarik Zinciri Forumu'nun tedarik zinciri temel süreçlerine ilişkin sunduğu başlıklara ve açıklamalara göre aşağıdakilerden hangisinin __temel__ uğraşı müşterilerin neyi, hangi miktarda ve ne zaman satın alabileceklerini tahmin etmektir?
+A) Talep Yönetim Süreci
+B) Tedarikçi İlişkileri Yönetimi
+C) Üretim Akış Yönetimi
+D) Müşteri Hizmetleri Yönetimi
+E) Sipariş Karşılama
+17. Satış, pazarlama ve servis verme gibi ön-büro faaliyetleri kapsamında başlıca otomasyon projelerine odaklanan bir perspektif olarak tanımlanan Müşteri İlişkileri Yönetimi türü aşağıdakilerden hangisidir?
+A) İşbirlikçi MİY
+B) Operasyonel MİY
+C) Kapalı MİY
+D) Dikey Yönelimli MİY
+E) Analitik MİY
+18. Ürün ağacı/reçete verisinin oluşturulmasında, satın alma kararlarındaki miktar verilerinin sağlıklı şekilde elde edilmesinde, depolama, envanter kayıtlarının tutulmasında ve takip edilmesinde kullanılan Kurumsal Kaynak Planlama Sistem Modülü aşağıdakilerden hangisidir?
+A) Malzeme Yönetimi Modülü
+B) İnsan Kaynakları Modülü
+C) Genel Muhasebe Modülü
+D) Finans Modülü
+E) Satın Alma Modülü
+19. Aşağıdakilerden hangisi, Kurumsal Kaynak Planlamasının öncüllerinden biri __değildir__?
+A) MRP (Malzeme İhtiyaç Planlaması)
+B) CRP (Kapasite İhtiyaçları Planlaması)
+C) DRP (Dağıtım Kaynakları Planlaması)
+D) TZY (Tedarik Zinciri Yönetimi)
+E) MRP II (Üretim Kaynakları Planlaması)
+20. Tedarik Zinciri Yönetimi hangi bileşenle başlar ve hangi bileşenle son bulur?
+A) Üreticiler – Müşteriler
+B) Tedarikçiler – Üreticiler
+C) Tedarikçiler – Müşteriler
+D) Müşteriler – Tedarikçiler
+E) Perakendeciler – Müşteriler

@@ -271,6 +271,13 @@
           "file": "tests/bilisim-sistemleri/2023-2024-guz-ara.json",
           "questionCount": 20,
           "status": "active"
+        },
+        {
+          "id": "2022-2023-guz-ara",
+          "title": "2022-2023 Güz Ara Sınavı",
+          "file": "tests/bilisim-sistemleri/2022-2023-guz-ara.json",
+          "questionCount": 20,
+          "status": "active"
         }
       ]
     }

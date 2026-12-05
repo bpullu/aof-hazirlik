@@ -3,6 +3,7 @@ TESTS = [
     ('e46478d4', '2025-2026-guz-ara', '2025-2026 Güz Ara Sınavı'),
     ('9e04177e', '2024-2025-guz-ara', '2024-2025 Güz Ara Sınavı'),
     ('6987db9b', '2023-2024-guz-ara', '2023-2024 Güz Ara Sınavı'),
+    ('3390f939', '2022-2023-guz-ara', '2022-2023 Güz Ara Sınavı'),
 ]
 
 SERVIS = ("**Servis (hizmet) sistemleri** fiziksel bir ürün üretmez, **hizmet** üretir: kargo işletmeleri, postaneler, hastaneler, bankalar gibi.\n\n"
@@ -90,3 +91,24 @@ E = {
     'a1f98c': "Müşteri ilişkileri yönetimi süreç modelinin bileşenleri: **strateji geliştirme**, **değer yaratma**, **çok kanallı entegrasyon**, **bilgi yönetimi** ve **performans değerlendirme** süreçleri.\n\n**Teknoloji üretme süreci** bu modelde yer almaz.",
     '03bb9b': "Satın alma, üretim, satış, depo, muhasebe ve insan kaynakları gibi fonksiyonların **tek bir iş akışında birleştirilmesi** ERP'nin **entegrasyon** özelliğidir. Veri bir kez girilir ve tüm birimler aynı veriyi kullanır.",
 }
+
+E.update({
+    # 2022-2023
+    'ed5458': "Bilginin niteliklerinden biri **sade ve ekonomik olmasıdır**: gereğinden fazla bilgi (bilgi yığını) karar vericinin asıl gerekli bilgiye ulaşmasını zorlaştırır. Bu yüzden bilgi öz, sade ve elde edilmesi ekonomik olmalıdır.",
+    'b604b8': SERVIS + "\n\n**Postane** hizmet ürettiği için bir **servis sistemidir**; \"üretim sistemidir\" ifadesi yanlıştır.",
+    '9b833f': "Bilgi üretim süreçlerinden **durum bilgisi üretme** sürecinde, toplanan veriler **betimsel istatistik** yöntemleriyle (ortalama, yüzde, tablo, grafik) özetlenerek mevcut durumu anlatan **özet bilgi** türetilir.",
+    '38411b': "Günümüzde karar vermeyi zorlaştıran nedenler: alternatif sayısının **artması**, belirsizliğin artması, sistemlerin karmaşıklaşması, hata maliyetinin yükselmesi ve küreselleşmeyle rekabetin **artması**.\n\nRekabet **azalmıyor**, artıyor; bu yüzden B ifadesi bir neden değildir.",
+    'e33e01': "Porter'ın **beş rekabet gücü**: **sektördeki rekabetin şiddeti**, **yeni girenlerin tehdidi**, **ikame ürünlerin tehdidi**, **alıcıların pazarlık gücü** ve **tedarikçilerin pazarlık gücü**.\n\n**Düşük maliyet liderliği** bir rekabet faktörü değil, Porter'ın genel rekabet **stratejilerinden** biridir.",
+    '5b7ff3': "Değer zincirinde **destek faaliyetler**: firma altyapısı, insan kaynakları yönetimi, **teknoloji geliştirme (Ar-Ge)** ve satın alma.\n\nSatış, satış sonrası hizmet, üretim ve tedarik lojistiği ise **temel (birincil)** faaliyetlerdir.",
+    '81ff22': "E-iş stratejileri; iş ortaklarıyla elektronik işbirliği, örgüt içi elektronik işlemler, e-öğrenme ve müşterilere elektronik hizmet gibi eylemleri kapsar.\n\n**İşlerin dikey, yatay ve mekânsal olarak farklılaştırılması** ise **organize etme** (örgütleme) işlevinin tanımıdır.",
+    '5fbbaf': "**Kışkırtıcı posta (flaming)**: aşırı eleştirel, onur kırıcı, saygısız bir dille yazılmış e-posta ya da forum mesajlarının kullanıcı gruplarına gönderilmesidir.\n\n**Posta bombardımanı** ise bir adrese çok sayıda e-posta gönderilerek sistemin kilitlenmesidir.",
+    'fecceb': "I. Başka işletmelere üretme/pazarlama yetkisi veren anlaşma **lisans anlaşmasıdır**.\nII. Genellikle 20 yıllık koruma **patentin** özelliğidir.\nIII. Edebi, müzikal, sanatsal eserlerin yazarlarını koruyan yasalar **telif hakları yasasıdır**.\n\nTelif hakkıyla ilgili doğru ifade **yalnız III**'tür.",
+    '59acd9': "Etik sorunlar ağırlığına göre sınıflandırılabilir:\n• **Küçük**: birkaç kâğıt almak, iş saatinde oyun oynamak.\n• **Orta**: **başka birinin e-postasını okumak** gibi mahremiyet ihlalleri.\n• **Büyük**: zimmete para geçirmek, işletme kayıtlarını rakiplere satmak.",
+    'dd9629': "İş etiğine ilişkin temel yaklaşımlar: **faydacı yaklaşım**, **haklar teorisine dayanan yaklaşım**, **adalet yaklaşımı** ve **toplumsal sözleşme yaklaşımı**.\n\n**Stratejik yaklaşım** bunlardan biri değildir.",
+    '2e8ef2': "**Casus yazılım (spyware)**: kullanıcının internette gezindiği adreslerden ve bilgisayarından bilgi toplayıp bu bilgileri **başka birine ileten** zararlı yazılımdır.\n\nÇerezler küçük bilgi dosyalarıdır; solucan ve virüsler ise kendini çoğaltan zararlı yazılımlardır.",
+    '2b29b8': "Dünya (Global) Tedarik Zinciri Forumu'nun temel süreçlerinden **talep yönetimi süreci**, müşterilerin **neyi, ne miktarda ve ne zaman** satın alacağını **tahmin etmeye** ve bunu üretim/tedarik kapasitesiyle dengelemeye odaklanır.",
+    'f5265f': ANALITIK_MIY + "\n\nSatış, pazarlama ve servis gibi **ön büro faaliyetlerinin otomasyonuna** odaklanan tür **operasyonel MİY**'dir.",
+    'c30bfc': "ERP'nin **malzeme yönetimi modülü**: ürün ağacı/reçete verisi, satın alma miktarları, depolama ve **envanter (stok) kayıtlarının** tutulup izlenmesinde kullanılır.",
+    'c30e25': "ERP'nin gelişim sürecindeki öncülleri: **MRP** (malzeme ihtiyaç planlaması) → **CRP** (kapasite ihtiyaç planlaması) → **MRP II** (üretim kaynakları planlaması) → **DRP** (dağıtım kaynakları planlaması) → **ERP**.\n\n**Tedarik zinciri yönetimi (TZY)** ERP'nin öncülü değil, onunla birlikte/sonra gelişen ayrı bir yaklaşımdır.",
+    '17343b': "Tedarik zinciri **tedarikçilerle başlar** (hammadde), üreticiler, distribütörler ve perakendecilerden geçerek **müşterilerle son bulur**.",
+})

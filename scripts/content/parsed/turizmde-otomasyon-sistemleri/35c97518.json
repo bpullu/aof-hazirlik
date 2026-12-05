@@ -1,0 +1,266 @@
+{
+ "header": "2024-2025 GÜZ ARA",
+ "key": "CAEBEBCDCBDABEDCEADA",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdakilerden hangisi salon düzenlemelerinde gerçekleştirilen uzun masa düzenlerinden biri __değildir__?",
+   "options": {
+    "A": "T düzeni",
+    "B": "I Düzeni",
+    "C": "Y düzeni",
+    "D": "E düzeni",
+    "E": "U düzeni"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Tesis içerisinde danışma ve konsiyerj hizmetlerinin alınabildiği, akıllı kartlara puan yüklenebildiği, tesis içi çeşitli hizmetlere rezervasyon yapılabilen sabit multimedya uygulamalara verilen ad aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Kiosk",
+    "B": "Akıllı Telefon",
+    "C": "Garson Asistanı",
+    "D": "Akıllı Kart Uygulaması",
+    "E": "Akıllı Oda"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Ağırlama işletmelerinde sipariş alımı, satış, ödeme, faturalandırma gibi günlük operasyonların yönetilmesi için kullanılan sistem aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Sabit terminal yönetim sistemleri",
+    "B": "Sipariş yazıcısı yönetim sistemleri",
+    "C": "İletişim birimi yönetim sistemleri",
+    "D": "El terminali yönetim sistemleri",
+    "E": "Satış noktaları yönetim sistemleri"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Aşağıdakilerden hangisi muhasebe sisteminde bilgisayarda elde edilen dosyaların çıkışlarını görmek için kullanılan birimlerden biridir?",
+   "options": {
+    "A": "Tarayıcı (scanner)",
+    "B": "Datashow",
+    "C": "Fare",
+    "D": "Mikrofon",
+    "E": "Klavye"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Windows 10, Windows Server 2016, MacOs, Android, Linux aşağıdaki bilgi teknoloji çeşitlerinden hangisine örnek olarak verilebilir?",
+   "options": {
+    "A": "Çıkış Donanımları",
+    "B": "İç Donanım",
+    "C": "Uygulama Yazılımı",
+    "D": "Taşınamaz Donanım",
+    "E": "İşletim Sistemi Yazılımı"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Bir banket organizasyonu düzenlenirken bu organizasyonla ilintili bazı bilgilerin ilk anlaşma aşamasında sisteme girilmesi gerekmektedir.\n\nAşağıdaki seçeneklerden hangisinde verilen bilgi sisteme girilmek zorunda __değildir__?",
+   "options": {
+    "A": "Masa planı",
+    "B": "Çalışacak servis personeli ile ilgili özel bilgiler",
+    "C": "Organizasyonun başlangıç ve bitiş saatleri",
+    "D": "Garanti edilen kuver sayısı",
+    "E": "Organizasyonun cinsi (düğün, gala yemeği, kutlama, toplantı vb.)"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Bilgi teknolojilerinin gelişim süreci temel olarak dört dönemde incelenmektedir. Aşağıdakilerden hangisi bu dönemler arasında __sayılamaz__?",
+   "options": {
+    "A": "Mikro dönem",
+    "B": "Ağ dönemi",
+    "C": "Geçiş dönemi",
+    "D": "Büyük veri dönemi",
+    "E": "Bilgi işlem dönemi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Aşağıdakilerden hangisi Otello Hospitality ERP otel yönetim sisteminin ön büro modülü altında yer alan bir alt modüldür?",
+   "options": {
+    "A": "İnsan kaynakları modülü",
+    "B": "Sadakat yönetimi modülü",
+    "C": "Stok-satın alma modülü",
+    "D": "SPA ve güzellik merkezi modülü",
+    "E": "Muhasebe modülü"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Muhasebe bilgi sisteminin düzenli olarak ve gerçeği yansıtır şekilde mali tabloların ve diğer raporların hazırlanması gerektiğini ifade eden ilke aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Uygun Maliyet İlkesi",
+    "B": "İnsan Etkeni İlkesi",
+    "C": "Raporlama İlkesi",
+    "D": "Örgüt Yapısı İlkesi",
+    "E": "Veri Biriktirme ve İşleme İlkesi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Faturalandırma, ödeme alma, döviz bozdurma, harcama girişleri, harcama transferleri, harcama makbuzları oluşturma gibi işlemler Opera Otel Yönetim Sisteminin hangi temel işlevi altında gerçekleştirilmektedir?",
+   "options": {
+    "A": "Diğer işlemler",
+    "B": "Ön kasa",
+    "C": "Odalar yönetimi",
+    "D": "Rezervasyon",
+    "E": "Resepsiyon"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "I. El terminalleri\nII. Sabit terminaller\nIII. Rezervasyon terminali\nIV. Sipariş yazıcıları\n\nYukarıdakilerden hangileri bir POS sisteminin donanımlarındandır?",
+   "options": {
+    "A": "I ve II",
+    "B": "II ve III",
+    "C": "III ve IV",
+    "D": "I, II ve IV",
+    "E": "II, III ve IV"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Aşağıdakilerden hangisi sanayi toplumu olarak adlandırılan dönemi şekillendiren teknolojik sistem unsurları içinde sayılabilir?",
+   "options": {
+    "A": "Görsel ve yazılı kitle iletişim araçları",
+    "B": "Bilgi teknolojileri devrimi",
+    "C": "Bilgi ve yönetim teknolojilerine dayalı üretim teknikleri",
+    "D": "Beyin gücünü takviye eden bilgisayarlar",
+    "E": "İnternet, sosyal medya ve dijital teknolojiye dayalı iletişim araçları"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Aşağıdakilerden hangisi harcama döngüsünün işleyişi sırasında kullanılan belgelerden biridir?",
+   "options": {
+    "A": "Ücret bordrosu",
+    "B": "Mahsup fişi",
+    "C": "İşe giriş bildirgesi",
+    "D": "Üretim işlemleri listesi",
+    "E": "Mamul reçeteleri"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Aşağıdakilerden hangisi \"Üretici ve tüketiciler arasındaki aracıların yerini dijital iletişim ağları üzerinden doğrudan erişilebilen üreticilere bırakması\" ile açıklanan bilgi ekonomisinin temel özelliğidir?",
+   "options": {
+    "A": "Dijitalleşme",
+    "B": "Sanallaşma",
+    "C": "Bütünleşme",
+    "D": "Yakınlaşma",
+    "E": "Aracısızlaşma"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Aşağıdakilerden hangisi bilgi yönetim süreci aşamaları arasında __sayılamaz__?",
+   "options": {
+    "A": "Bilginin paylaşılması",
+    "B": "Bilginin üretilmesi",
+    "C": "Bilginin depolanması",
+    "D": "Bilginin aranması",
+    "E": "Bilginin kullanılması"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Aşağıdaki modüllerden hangisi aracılığıyla iş tanımları yapılmakta, personel bilgileri takip edilmekte ve eğitim programları oluşturulmaktadır?",
+   "options": {
+    "A": "POS yönetimi",
+    "B": "ETS personel ve bordro yönetimi",
+    "C": "İK performans yönetimi",
+    "D": "ETS muhasebe yönetimi",
+    "E": "Stok ve maliyet yönetimi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Aşağıdakilerden hangisi hasılat döngüsü içinde bulunan satış ve tahsilatta kullanılan belgelerden biridir?",
+   "options": {
+    "A": "Çek kayıtları",
+    "B": "F/K oranı",
+    "C": "Teslim alma raporu",
+    "D": "Mamül talep formu",
+    "E": "Sevk irsaliyesi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Bu modül ile konaklama işletmeleri, envanterlerinde bulunan cihazların teknik servis ve bakımları ile ilgili işlevleri yerine getirmektedirler. Bu modül aracılığıyla cihaz listeleri oluşturulabilmekte, cihazların kullanım kılavuzları sisteme girilebilmekte, bakım talimatları ve garanti bilgileri takip edilebilmektedir.\n\nYukarıda açıklanan işlem hangi Elektra Modülünü ifade etmektedir?",
+   "options": {
+    "A": "Elektra OPEX",
+    "B": "ElektraPhone",
+    "C": "iSafe modülü",
+    "D": "Elektra kanal yönetimi",
+    "E": "Kimlikokur modülü"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Bir varlığın, maddi duran varlık sayılabilmesi için aşağıdaki hangi koşulu taşıması __gerekmez__?",
+   "options": {
+    "A": "İşletme etkinlik döneminden daha uzun bir ömre sahip olması",
+    "B": "Kiralanmak üzere edinilmiş olması",
+    "C": "Maddi bir yapıya sahip olması",
+    "D": "İstihdam yaratmak için edinilmiş olması",
+    "E": "Muhasebe kişiliğine ait bulunması"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Aşağıdakilerden hangisi konaklama yönetim sistemlerine entegre edilen üçüncü parti destek sistemleri arasında __sayılamaz__?",
+   "options": {
+    "A": "Muhasebe Sistemleri",
+    "B": "E-posta ve toplu SMS sistemleri",
+    "C": "İnternet güvenliği sistemleri",
+    "D": "Turnike sistemleri",
+    "E": "Kimlik okuma sistemleri"
+   },
+   "answer": "A",
+   "cancelled": false
+  }
+ ]
+}

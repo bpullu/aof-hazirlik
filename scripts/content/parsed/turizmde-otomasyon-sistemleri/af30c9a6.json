@@ -1,0 +1,266 @@
+{
+ "header": "2022 GÜZ ARA",
+ "key": "BBAEEBDEABCADCDACDEC",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdakilerden hangisi bilginin değerini belirleyen unsurlardan biri __değildir__?",
+   "options": {
+    "A": "Doğruluk",
+    "B": "Dışsallık",
+    "C": "Zamana uygunluk",
+    "D": "Eksiksiz olma",
+    "E": "Yerindelik"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "İşe yaramayan araçların, süreçlerin yaratıcılık kullanılarak yeniden çözümlenmesinin gerekliliğini ifade eden bilgi ekonomisitemel özelliği aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Sanallaşma",
+    "B": "Yenilikçilik",
+    "C": "Bütünleşme",
+    "D": "Üret-Tüketici",
+    "E": "Yakınlaşma"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Düşünme, yargılama, akıl yürütme, okuma, araştırma, gözlem ve deney sonucunda elde edilen düşünsel ürün ya da öğrenilenlere ne ad verilir?",
+   "options": {
+    "A": "Bilgi",
+    "B": "Zeka",
+    "C": "Deneyim",
+    "D": "Malumat",
+    "E": "Veri"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Ürünlerin, fikirlerin, kültürlerin ve dünya görüşlerinin alışverişinden doğan uluslararası bütünleşme sürecine ne ad verilir?",
+   "options": {
+    "A": "Yenilikçilik",
+    "B": "Yakınlaşma",
+    "C": "Aracısızlaşma",
+    "D": "Sanallaşma",
+    "E": "Küreselleşme"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Donanım, yazılım ve iletişim teknolojilerinden oluşan ve bilgisayar temelinde gelişen teknolojiler aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Veri işleme teknolojileri",
+    "B": "Sanal teknolojiler",
+    "C": "Ağ teknolojileri",
+    "D": "Medya teknolojileri",
+    "E": "Bilgi teknolojileri"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Bilgi teknolojileri kullanılarak işletmenin bütün kaynaklarını planlayan ve bütün bilgi gereksinimlerini gidermeyi amaçlayan, tamamıyla entegre edilmiş iş yönetim sistemine ne ad verilir?",
+   "options": {
+    "A": "İnsan kaynakları planlama sistemi",
+    "B": "Kurumsal kaynak planlaması sistemi",
+    "C": "Muhasebe yönetim sistemi",
+    "D": "POS",
+    "E": "Önbüro planlama sistemi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Otel işletmelerinde bilinen ilk bilgisayar sistemi olarak bir noktadan bir ya da birden çok noktaya yazılı mesajların gönderilmesi ve başka noktalardan gönderilen mesajların alınması amacıyla kullanılan elektromekanik cihazlardır.\n\nYukarıda anlatılan cihaz türü aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Hesap makinesi",
+    "B": "Kasa",
+    "C": "Yazıcı",
+    "D": "Teletype makinesi",
+    "E": "Kamera"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Bir müşterinin konaklama işletmesine girişi esnasında gerçekleştirilen kayıt ve oda tahsisi gibi işlemlerine ne ad verilir?",
+   "options": {
+    "A": "F&B",
+    "B": "Uyandırma",
+    "C": "Check-out",
+    "D": "Feedback",
+    "E": "Check-in"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Aşağıdakilerden hangisi konaklama yönetim sistemleri aracılığıyla yerine getirilen __temel__ işlevlerden biri __değildir__?",
+   "options": {
+    "A": "Paket tur oluşturma işlemleri",
+    "B": "Rezervasyon işlemleri",
+    "C": "Resepsiyon işlemleri",
+    "D": "Muhasebe işlemleri",
+    "E": "Gün sonu işlemleri"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Konaklama işletmelerinin ve konaklama hizmeti veren diğer tür kuruluşların bünyesindeki yönetim süreçlerinin yürütülmesinde faydalanılan yazılımlara ne ad verilir?",
+   "options": {
+    "A": "Rapor yönetimi",
+    "B": "Otel yönetim sistemi",
+    "C": "Kurumsal kaynak planlama",
+    "D": "Bilgi teknolojileri",
+    "E": "Faaliyet yönetimi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Aşağıdakilerden hangisi akıllı sistemlerin hizmet kalitesine etki eden boyutlarından biridir?",
+   "options": {
+    "A": "Sorumluluk",
+    "B": "İklimlendirme",
+    "C": "Somutlastırma",
+    "D": "Sadakat",
+    "E": "Kaynak"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Aşağıdakilerden hangisi kongre, fuar ya da benzeri organizasyonlarda ihtiyaç duyulan destek hizmetlerini karşılayan üçüncü parti destek sistemlerinin __temel__ fonksiyonlarından biri __değildir__?",
+   "options": {
+    "A": "Maliyetlendirme",
+    "B": "Otomatik kayıt işlemleri",
+    "C": "Pazarlama işlemleri",
+    "D": "Raporlama",
+    "E": "Ziyaret istatistikleri tutma"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "I. Organizasyonun tarihi\nII. Konaklama gün sayısı\nIII. Masa planı\nIV. Organizasyonun akış programı\n\nYukarıdakilerden hangileri bir banket organizasyonu düzenlenirken organizasyonla ilgili bilgilerdendir?",
+   "options": {
+    "A": "I ve II",
+    "B": "II ve III",
+    "C": "II, III ve IV",
+    "D": "I, III ve IV",
+    "E": "I, II, III ve IV"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "İşverenlerin ödedikleri ücretlere ilişkin olarak tutmaya mecbur oldukları insan kaynakları döngüsünde kullanılan belgeye ne ad verilir?",
+   "options": {
+    "A": "Mamul reçeteleri",
+    "B": "Ödeme fişi",
+    "C": "Ücret bordrosu",
+    "D": "Personel sivil bilgileri formu",
+    "E": "İşe giriş bildirgesi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Aşağıdakilerden hangisi ağırlama işletmelerinin kullanımına sunulmuş satış noktaları yönetim sistemlerine verilecek örneklerden biri __değildir__?",
+   "options": {
+    "A": "Protel",
+    "B": "Talya Bilişim",
+    "C": "Akınsoft",
+    "D": "Webinar",
+    "E": "Simpra"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Ağırlama işletmelerinde sipariş alımı, satış, ödeme gibi işlemlerin __daha__ pratik bir şekilde gerçekleştirilmesini sağlayan noktalar aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Satış noktaları",
+    "B": "Gelir kontrolü",
+    "C": "Stok barkodlama",
+    "D": "Önbüro yönetimi",
+    "E": "POS"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Aşağıdakilerden hangisi hasılat döngüsü içinde bulunan satış ve tahsilatta kullanılan belgelerlerden biridir?",
+   "options": {
+    "A": "Mamül talep formu",
+    "B": "F/K oranı",
+    "C": "Sevk irsaliyesi",
+    "D": "Teslim alma raporu",
+    "E": "Çek kayıtları"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "I. Satın alma emri\nII. Mahsup fişi\nIII. Kredi kullanım oranı\nIV. Çek kayıtları\n\nYukarıdakilerden hangileri harcama döngüsünün işleyişi sırasında kullanılan belgelerdendir?",
+   "options": {
+    "A": "I ve II",
+    "B": "II ve III",
+    "C": "III ve IV",
+    "D": "I, II ve IV",
+    "E": "II, III ve IV"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Aşağıdakilerden hangisi işletmelerde, muhasebe bilgi sisteminin oluştrulmasında dikkate alınması gereken ilkelerden biridir?",
+   "options": {
+    "A": "Performans ve ölçüm ilkesi",
+    "B": "Sevkiyat ilkesi",
+    "C": "Faturalama ilkesi",
+    "D": "İşletmelerin ödeme ilkesi",
+    "E": "Uygun maliyet ilkesi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Hedeflenen bir sonuca ulaşmak için katlanılması gereken fedakarlıkların toplam parasal değerine ne ad verilir?",
+   "options": {
+    "A": "Satışlar",
+    "B": "Kârlılık",
+    "C": "Maliyet",
+    "D": "Üretim",
+    "E": "Raporlama"
+   },
+   "answer": "C",
+   "cancelled": false
+  }
+ ]
+}

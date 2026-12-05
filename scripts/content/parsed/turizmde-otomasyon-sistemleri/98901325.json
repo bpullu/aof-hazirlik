@@ -1,0 +1,266 @@
+{
+ "header": "2025-2026 GÜZ ARA",
+ "key": "DBEAEDACBADECADCEBCB",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdakilerden hangisi üçüncü parti destek sistemlerinin __temel__ fonksiyonlarından biri __değildir__?",
+   "options": {
+    "A": "Geçiş kontrolü ve denetimi işlemleri",
+    "B": "Otomatik kayıt işlemleri",
+    "C": "Raporlama",
+    "D": "Satış işlemleri",
+    "E": "Simultane tercüme hizmetleri"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Ürünlerin, fikirlerin, kültürlerin ve dünya görüşlerinin alışverişinden doğan uluslararası bütünleşme sürecine ne ad verilir?",
+   "options": {
+    "A": "Yakınlaşma",
+    "B": "Küreselleşme",
+    "C": "Sanallaşma",
+    "D": "Aracısızlaşma",
+    "E": "Yenilikçilik"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Misafir deneyimi arttırma, misafir sadakat programı, misafir değerleme, misafirlere yönelik mobil uygulamalar ve üyelik sistemleri, konaklama işletmelerinde hangi yönetim sistemine örnek olarak verilebilir?",
+   "options": {
+    "A": "Muhasebe yönetimi sistemleri",
+    "B": "Getiri yönetimi sistemleri",
+    "C": "İnsan kaynakları yönetimi sistemleri",
+    "D": "Satış noktaları yönetim sistemi",
+    "E": "Müşteri ilişkileri yönetimi sistemleri"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "İnsan kaynakları döngüsünde kullanılan, İşverenlerin ödedikleri ücretlere ilişkin olarak tutmaya mecbur oldukları belgeye ne ad verilir?",
+   "options": {
+    "A": "Ücret bordrosu",
+    "B": "Mamul reçeteleri",
+    "C": "Ödeme fişi",
+    "D": "İşe giriş bildirgesi",
+    "E": "Personel sivil bilgileri formu"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Aşağıdakilerden hangisi Opera OYS (Otel Yönetim Sistemi) __temel__ işlevlerinden biri __değildir__?",
+   "options": {
+    "A": "Yeni rezervasyon",
+    "B": "Grup işlemleri",
+    "C": "Hızlı tuşlar",
+    "D": "Oda tahsisi",
+    "E": "İş zekâsı"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Konaklama yönetim sistemlerindeki satış noktası (POS) yönetimi en çok hangi alanda kullanılmaktadır?",
+   "options": {
+    "A": "İnsan kaynakları",
+    "B": "Müşteri ilişkileri",
+    "C": "Kat hizmetleri",
+    "D": "Yiyecek-içecek satışları",
+    "E": "Rezervasyon işlemleri"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "",
+   "options": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Aşağıdakilerden hangisi muhasebe bilgi sisteminde yer alan alt döngülerden biridir?",
+   "options": {
+    "A": "Lojistik döngüsü",
+    "B": "Müşteri hizmetleri döngüsü",
+    "C": "Hasılat döngüsü",
+    "D": "Rekabet döngüsü",
+    "E": "Pazarlama döngüsü"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Aşağıdaki masa düzenlerinden hangisi az misafirli iş toplantıları için uygundur?",
+   "options": {
+    "A": "Dağınık masa düzeni",
+    "B": "U şeklinde masa düzeni",
+    "C": "Yuvarlak masa düzeni",
+    "D": "T şeklinde masa düzeni",
+    "E": "I şeklinde masa düzeni"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Aşağıdakilerden hangisi bilgi yönetiminin __temel__ unsurlarından biri __değildir__?",
+   "options": {
+    "A": "Kararlılık",
+    "B": "Liderlik",
+    "C": "Ölçüm",
+    "D": "Teknoloji",
+    "E": "Kültür"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Aşağıdakilerden hangisi SPA, spor, güzellik vb. merkezlerde kullanılan otomasyon sistemlerinin __temel__ bileşenlerinden biri __değildir__?",
+   "options": {
+    "A": "Satış noktaları yönetimi",
+    "B": "Üyelik yönetimi",
+    "C": "Stok yönetimi",
+    "D": "Araç yönetimi",
+    "E": "Rezervasyon yönetimi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Aşağıdakilerden hangisi işletmelerde, muhasebe bilgi sisteminin oluşturulmasında dikkate alınması gereken ilkelerden biri __değildir__?",
+   "options": {
+    "A": "Uygun Maliyet İlkesi",
+    "B": "Raporlama İlkesi",
+    "C": "İnsan Etkeni İlkesi",
+    "D": "Örgüt Yapısı İlkesi",
+    "E": "İçe dönük olma İlkesi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Aşağıdakilerden hangisi konaklama işletmelerinde bulut teknolojilerinin sağladığı avantajlardan biridir?",
+   "options": {
+    "A": "İşgücünü tamamen ortadan kaldırması",
+    "B": "Oda fiyatlarını sabitlemesi",
+    "C": "İlk yatırım maliyetini ortadan kaldırması",
+    "D": "İnternet ihtiyacını azaltması",
+    "E": "Müşteri şikâyetlerinin azalması"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Aşağıdakilerden hangisi satın alma, tedarik zinciri ve stok yönetimi sistemleri ile yürütülen sürecin aşamalarından biri __değildir__?",
+   "options": {
+    "A": "Üye cari hesabı oluşturma",
+    "B": "Satın alma sözleşmesi",
+    "C": "Tedarikçi belirleme",
+    "D": "İç istek",
+    "E": "İhtiyaçların tespiti"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Aşağıdakilerden hangisi yapılan işlere göre, tek bir iş için kullanılan donanımlardan biri __değildir__?",
+   "options": {
+    "A": "Deprem tanıma sistemi",
+    "B": "Araç takip sistemi",
+    "C": "Plaka tanıma sistemi",
+    "D": "Güvenlik ve kamera sistemleri",
+    "E": "Otomatik kapılar"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Aşağıdakilerden hangisi ön kasa işlemlerinde gerçekleştirilen faaliyetlerden biridir?",
+   "options": {
+    "A": "Oda temizliği",
+    "B": "Oda doluluk raporu hazırlama",
+    "C": "Döviz işlemleri",
+    "D": "Rezervasyon kaydı",
+    "E": "Personel seçimi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Turizm işletmelerinde muhasebe bilgi sisteminin yöneticilere sağladığı __en__ __önemli__ katkı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "İşletmenin finansal durumunu sadece dış kullanıcılara aktarmak",
+    "B": "Pazarlama faaliyetlerinin doğrudan yürütülmesini sağlamak",
+    "C": "Üretim sürecinde sadece harcamaları kaydetmek",
+    "D": "Müşteri memnuniyetini ölçmek için anket uygulamalarını yapmak",
+    "E": "Karar alma sürecinde kullanılacak maliyet ve finansal verileri sunmak"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Ağırlama tesislerinde snack bar, lobi bar, Amerikan Bar, restoranlar gibi yiyecek içecek hizmeti sunulan mekânların kasiyer bölümünde, çoğunlukla kasanın bulunduğu noktada bulunan, tüm menünün bir arada görülebileceği, sipariş alma, adisyon yazdırma, fatura yazdırma, hesap kesme ve hesap tahsilatı gibi işlemlerin bir arada gerçekleştirilebildiği bilgisayarlardır.\n\nYukarıda verilen tanımda hangi satış noktası (POS)sistemi donanımı açıklanmaktadır?",
+   "options": {
+    "A": "İletişim Birimi",
+    "B": "Sabit Terminal",
+    "C": "Makbuz Yazıcılar",
+    "D": "El Terminali",
+    "E": "Sipariş Yazıcısı"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Aşağıdakilerden hangisi bilgi teknolojilerinin gelişim süreci dönemleri arasında __yer__ __almaz__?",
+   "options": {
+    "A": "Mikro dönem",
+    "B": "Veri işleme dönemi",
+    "C": "İcat dönemi",
+    "D": "Büyük Veri dönemi",
+    "E": "Ağ dönemi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Aşağıdakilerden hangisi bilgi toplumu olarak adlandırılan dönemi şekillendiren teknolojik sistem unsurları içinde sayılabilir?",
+   "options": {
+    "A": "İş gücünü ikame eden makineler",
+    "B": "Beyin gücünü takviye eden bilgisayarlar",
+    "C": "Görsel ve yazılı kitle iletişim araçları",
+    "D": "Mekanik teknoloji devrimi",
+    "E": "Montaj hattına dayalı üretim teknikleri"
+   },
+   "answer": "B",
+   "cancelled": false
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "header": "2022 GÜZ ARA",
+ "key": "E-CAAEDEBCCAABDDBBCE",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdakilerden hangisi Antik Çağ’da gerçekleştirilen seyahat türlerindendir?",
+   "options": {
+    "A": "İş turizmi",
+    "B": "Kongre turizmi",
+    "C": "Macera turizmi",
+    "D": "Kitle turizmi",
+    "E": "Sağlık turizmi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Bu soru iptal edilmiştir.",
+   "options": {},
+   "answer": null,
+   "cancelled": true
+  },
+  {
+   "n": 3,
+   "text": "Türkiye’de konaklama işletmeleri, “Turizm Tesislerinin Niteliklerine İlişkin Yönetmelik” ile 2019 yılında sınıflandırılmıştır.\n\nYukarıdaki sınıflandırmaya göre, aşağıdakilerden hangisi kongre ve rekreasyon tesisi olarak sınıflandırılmıştır?",
+   "options": {
+    "A": "Mola noktası",
+    "B": "Kamping",
+    "C": "Günübirlik tesis",
+    "D": "Termal işletme",
+    "E": "Özel tesis"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Aşağıdakilerden hangisi turizmin gelişmesine neden olan faktörlerden __değildir__?",
+   "options": {
+    "A": "1. Dünya Savaşı",
+    "B": "Kentleşmenin artması",
+    "C": "İşçileşmenin artması",
+    "D": "Sanayi Devrimi",
+    "E": "Ulaşım teknolojilerinin artması"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Yol üzerinde inşa edilen, seyahat edenlerin barınma, korunma ve yeme-içme ihtiyaçlarını karşılayan imparatorluk hakimiyetindeki tarihî konaklama birimlerine ne ad verilmektedir?",
+   "options": {
+    "A": "Han",
+    "B": "Hotel",
+    "C": "Tatil köyü",
+    "D": "Motel",
+    "E": "Kamping"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Amaçlar ile bunlara ulaştıracak araçların ve imkânların seçimi veya belirlenmesi yönetimin hangi fonksiyonunu ifade eder?",
+   "options": {
+    "A": "Yöneltme",
+    "B": "Örgütleme",
+    "C": "Kontrol",
+    "D": "Koordinasyon",
+    "E": "Planlama"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Bir konaklama işletmesi yöneticisinin tesiste yeni hizmetlerin ortaya çıkarılması amacıyla attığı adımlar hangi rolünü ifade etmektedir?",
+   "options": {
+    "A": "Lider",
+    "B": "Müzakerecilik",
+    "C": "Kaynak dağıtma",
+    "D": "Girişimci",
+    "E": "Sözcülük"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Organizasyonda bir üste kaç ̧ astın bağlanacağına ilişkin kararlar örgüt yapısını oluşturan unsurlardan hangisini ifade eder?",
+   "options": {
+    "A": "Merkezileşme derecesi",
+    "B": "Organizasyonda kademe sayısı",
+    "C": "Biçimselleşme",
+    "D": "İş bölümü ve uzmanlaşma derecesi",
+    "E": "Kontrol alanı"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Bir konaklama işletmesi yöneticisinin çalışanların beslenme ve barınma koşullarını iyileştirmesi, ücret artışlarını gerçekleştirmesi, mesai ücretlerini takip etmesi hangi sorumluluğunu ifade eder?",
+   "options": {
+    "A": "İşletmenin finansal performansı ile ilgili sorumluluk",
+    "B": "Çalışanlara karşı sorumluluk",
+    "C": "Konaklama tesisinin bakımı ile ilgili sorumluluk",
+    "D": "Müşterilere karşı sorumluluk",
+    "E": "İşletmenin düzeniyle ilgili sorumluluk"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Bir tatil beldesinde bulunan butik otelin işletmesi aile üyeleri tarafından gerçekleştirildiğine göre, buranın yönetimi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Siyasal",
+    "B": "Özerk",
+    "C": "Patrimonyal",
+    "D": "Keyfi",
+    "E": "Profesyonel"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Toplam potansiyel pazarın içinde pazarlama karmasına farklı tepki veren müşterilerin alt kümelere ayrıldığı bir pazarlama stratejisi izlenmesi anlamına gelen kavram aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Hedef pazar",
+    "B": "Potansiyel pazar",
+    "C": "Pazar bölümlendirme",
+    "D": "Pazarlama karması",
+    "E": "Makro pazar"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Etkin pazarlamada uygulanan 80/20 kuralına ne ad verilir?",
+   "options": {
+    "A": "Pareto prensibi",
+    "B": "Sürdürebilirlik prensibi",
+    "C": "Karlılık frekansı prensibi",
+    "D": "Denge prensibi",
+    "E": "AIDA prensibi"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Aşağıdakilerden hangisiyle agresif satış anlayışı tamamen ortadan kalkmıştır?",
+   "options": {
+    "A": "Modern pazarlama anlayışı",
+    "B": "Üretim potansiyelinin yükselmesi",
+    "C": "Kaynakların artması",
+    "D": "Arzın talebi aşması",
+    "E": "Ürün anlayışının gelişmesi"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Aşağıdakilerden hangisi demografik pazar bölümlendirme değişkenleri arasında yer alır?",
+   "options": {
+    "A": "Kullanım türü",
+    "B": "Cinsiyet",
+    "C": "Mesafe",
+    "D": "Kıta",
+    "E": "Kişilik"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Aşağıdakilerden hangisi tüm pazar için belirlenen bölümlerden birinin seçilerek tek bir pazarlama karmasıyla hedef pazarın seçildiği stratejidir?",
+   "options": {
+    "A": "Odaklanmış pazarlama stratejisi",
+    "B": "Farklılaştırılmış pazarlama stratejisi",
+    "C": "Farklılaştırılmamış pazarlama stratejisi",
+    "D": "Yoğunlaştırılmış pazarlama stratejisi",
+    "E": "Özerk pazarlama stratejisi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Kuruluşun ihtiyaç duyduğu vasıflı, kararlı ve iyi motive edilmiş işgücünü elde etmesini ve korumasını sağlamayı amaçlaması, İKY’nin ulaşmak istediği hangi hedefle örtüşmektedir?",
+   "options": {
+    "A": "Bilgi yönetimi",
+    "B": "Farklı ihtiyaçların karşılanması",
+    "C": "Personel ilişkisi",
+    "D": "İnsan yönetimi",
+    "E": "Ödül yönetimi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Aşağıdakilerden hangisi eğitim çalışmalarından beklenen sosyal-insancıl amaçlara bir örnektir?",
+   "options": {
+    "A": "Üretim artışı",
+    "B": "Yaratıcılıkta gelişme",
+    "C": "Kalite artışı",
+    "D": "Zamandan tasarruf",
+    "E": "Maliyetlerdeki düşme"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "İnsan kaynakları yönetimi başta olmak üzere bir organizasyonun faaliyetlerini daha sağlıklı şekilde yürütebilmesi, örgütsel açıdan gelişebilmesi ve gerektiğinde yapısal değişiklikleri gerçekleştirebilmesi için kabul edilen temel hareket noktası, İKY işlevlerinden hangisidir?",
+   "options": {
+    "A": "İnsan kaynakları planlaması",
+    "B": "İş analizi",
+    "C": "Ücretlendirme",
+    "D": "Performans değerleme",
+    "E": "İşe alma"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Aşağıdakilerden hangisi sistematik personel seçim sürecinin aşamalarından biridir?",
+   "options": {
+    "A": "Gözlem",
+    "B": "Kişisel karar",
+    "C": "Biodata",
+    "D": "Anket",
+    "E": "Kıyaslama"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Aşağıdakilerden hangisi iş analizinde bilgi toplama yöntemlerinden birideğildir?",
+   "options": {
+    "A": "Gözlem",
+    "B": "Görüşme",
+    "C": "Günlük tutturma",
+    "D": "Anket",
+    "E": "Vaka çalışmaları"
+   },
+   "answer": "E",
+   "cancelled": false
+  }
+ ]
+}

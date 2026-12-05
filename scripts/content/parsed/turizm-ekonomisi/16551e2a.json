@@ -1,0 +1,266 @@
+{
+ "header": "2024-2025 GÜZ ARA",
+ "key": "EBDEACDEBCBAABEADCCD",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Talebinin gelir esnekliği sıfırla bir arasında olan turistik ürünlere ne ad verilir?",
+   "options": {
+    "A": "Tamamlayıcı mal",
+    "B": "Lüks mal",
+    "C": "Düşük mal",
+    "D": "İkincil mal",
+    "E": "İhtiyaç malı"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Genellikle belirli coğrafi özelliklere ve manzaraya sahip destinasyonlarda organize edilen ve fiziksel güç, kültürel etkileşim ve doğa ile etkileşim unsurlarının görüldüğü turizm türüne ne ad verilir?",
+   "options": {
+    "A": "Kongre turizmi",
+    "B": "Macera turizmi",
+    "C": "Eğitim turizmi",
+    "D": "Gastronomi turizmi",
+    "E": "İş turizmi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Girişimcinin üretim faktörlerini bir araya getirmek suretiyle gerçekleştirdiği üretim sonucunda elde ettiği paya ne ad verilir?",
+   "options": {
+    "A": "Etkinlik",
+    "B": "Ücret",
+    "C": "Faiz",
+    "D": "Kâr",
+    "E": "Rant"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Teknoloji düzeyinin artması durumunda, turistik ürünün arz edilen miktarı, arz eğrisini nasıl etkiler?",
+   "options": {
+    "A": "Sabittir.",
+    "B": "Sola kayar.",
+    "C": "Sonsuzdur.",
+    "D": "Dikeydir.",
+    "E": "Sağa kayar."
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Aşağıdakilerden hangisi malların ihtiyaçları tatmin etme özelliğini ifade eder?",
+   "options": {
+    "A": "Fayda",
+    "B": "İhtiyaç",
+    "C": "Kıtlık",
+    "D": "Değer",
+    "E": "Fiyat"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Turizm ürününü satın almaya istekli olduğu halde çeşitli nedenlerden (boş zamanın olmayışı, gelir yetersizliği vb.) satın alamayanların oluşturduğu talep aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Çarpıtılmış talep",
+    "B": "Gerçek talep",
+    "C": "Potansiyel talep",
+    "D": "Eksik talep",
+    "E": "Marjinal talep"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Ekonomide kıt kaynakların toplum refahını maksimize edecek şekilde üretime koşulması ve üretilen mal ve hizmetlerin bireyler arasında adaletli olarak dağıtımının yapılması durumu ------- olarak adlandırılır.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "options": {
+    "A": "mübadele",
+    "B": "ekonomik sistem",
+    "C": "kıtlık kanunu",
+    "D": "ekonomik etkinlik",
+    "E": "turizm ekonomisi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Aşağıdakilerden hangisi turizm talebini etkileyen sosyal bir faktörlerden biridir?",
+   "options": {
+    "A": "Gelir dağılımı",
+    "B": "Reklam",
+    "C": "Ürünün fiyatı",
+    "D": "Uzaklık",
+    "E": "Kentleşme düzeyi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Emek, sermaye ve doğal kaynaklar gibi üretimde kullanılan bir birim girdi başına düşen mal ve hizmet miktarına ne ad verilir?",
+   "options": {
+    "A": "Ekonomik etkinlik",
+    "B": "Verimlilik",
+    "C": "Kullanım değeri",
+    "D": "Tüketim",
+    "E": "Fırsat maliyeti"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Bir ekonomide bir sektöre yapılan yatırım karşılığında başka sektöre yatırım yapmaktan vazgeçilmesine ne ad verilir?",
+   "options": {
+    "A": "Sabit maliyet",
+    "B": "Değişken maliyet",
+    "C": "Fırsat maliyeti",
+    "D": "Ortalama maliyet",
+    "E": "Marjinal maliyet"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Yasal kısıtlar ile oluşturulan piyasa türü aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Saf oligopol",
+    "B": "Monopol piyasası",
+    "C": "Tam rekabet piyasası",
+    "D": "Oligopol",
+    "E": "Tam oligopol"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Bir turizm işletmesinin üretimde kullandığı kendi kaynaklarının alternatif maliyetine ne ad verilir?",
+   "options": {
+    "A": "Örtülü maliyetler",
+    "B": "Marjinal maliyetler",
+    "C": "Değişken maliyetler",
+    "D": "Ekonomik maliyetler",
+    "E": "Açık maliyetler"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Bir ülkede üretimin ve kişi başına düşen gelirin artırılmasının yanında ekonomik, sosyal ve kültürel yapının da değiştirilmesi ve yenileştirilmesi sürecine ad verilir?",
+   "options": {
+    "A": "Ekonomik kalkınma",
+    "B": "Ekonomik daralma",
+    "C": "İnsani gelişim indeksi",
+    "D": "Mikro büyüme",
+    "E": "Refah ekonomisi"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Aşağıdakilerden hangisi turizmin olumsuz makroekonomik etkilerinden biridir?",
+   "options": {
+    "A": "İstihdam etkisi",
+    "B": "Yabancı işgücü etkisi",
+    "C": "Fiziksel altyapı etkisi",
+    "D": "Fiziksel üst yapı etkisi",
+    "E": "Kurumsal altyapıya etkisi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Bir ülke ekonomisinde toplam talebin toplam arzı aşması nedeniyle fiyatlar genel düzeyinin tüm mal ve hizmetler için sürekli yükselmesi durumuna ne adı verilir?",
+   "options": {
+    "A": "Deflasyon",
+    "B": "Stagflasyon",
+    "C": "Stagnasyon",
+    "D": "Shrinkflasyon",
+    "E": "Enflasyon"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Üretimde kullanılan bir birim değişken faktöre isabet eden üretim miktarına ne ad verilir?",
+   "options": {
+    "A": "Ortalama ürün",
+    "B": "Üretim fonksiyonu",
+    "C": "Stoklanan ürün",
+    "D": "Toplam ürün",
+    "E": "Marjinal ürün"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Aşağıdakilerden hangisi açık ve örtülü maliyetlerin toplamı olarak ifade edilir?",
+   "options": {
+    "A": "Ortalama değişken maliyetler",
+    "B": "Marjinal maliyet",
+    "C": "Ortalama sabit maliyetler",
+    "D": "Ekonomik maliyet",
+    "E": "Ortalama toplam maliyet"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Gelir dağılımındaki eşitsizliğin derecesini ortaya koyan eğri aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Kayıtsızlık eğrisi",
+    "B": "Laffer eğrisi",
+    "C": "Lorenz eğrisi",
+    "D": "Talep eğrisi",
+    "E": "Toplam fayda eğrisi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Azalan Marjinal Fayda Kanunu teorisi aşağıdaki hangi iktisatçıya aittir?",
+   "options": {
+    "A": "John Maynard Keynes",
+    "B": "Nicholas Kaldor",
+    "C": "Alfred Marshall",
+    "D": "James Mill",
+    "E": "Adam Smith"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Fiyat ne olursa olsun arz esnekliğinin değişmediği durumda arzın fiyat esnekliği değeri (E) aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "E = 1",
+    "B": "E = sonsuz",
+    "C": "E < 0",
+    "D": "E = 0",
+    "E": "E < 1"
+   },
+   "answer": "D",
+   "cancelled": false
+  }
+ ]
+}

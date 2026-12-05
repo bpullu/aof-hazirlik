@@ -1,0 +1,266 @@
+{
+ "header": "2023 GÜZ ARA",
+ "key": "BEBEADCECCDDAABCEBDA",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Turizm hareketlerinde ticari işletmelerden __ilk__ olarak ne zaman yararlanılmıştır?",
+   "options": {
+    "A": "20. yüzyıl",
+    "B": "19. yüzyıl",
+    "C": "18. yüzyıl",
+    "D": "17. yüzyıl",
+    "E": "16. yüzyıl"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "“Büyük tur” kavramı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "options": {
+    "A": "Batı kültürünü öğrenme amaçlıdır.",
+    "B": "18. yüzyılda gerçekleştirilmiştir.",
+    "C": "Tek bir ülkeye yapılan seyahatlerdir.",
+    "D": "Almanya’daki insanlar tarafından gerçekleştirilmiştir.",
+    "E": "Soylu sınıf tarafından gerçekleştirilmiştir."
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Konaklama işletmelerinin dünyanın her yerindeki, her türdeki talebe direkt ulaşabilme ve internet aracılığıyla rezervasyon alabilme fırsatlarına sahip olmasında etkili olan gelişme aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Otel sayılarındaki artış",
+    "B": "Dijitalleşme",
+    "C": "Hotel kavramının kullanılmaya başlanması",
+    "D": "Turist sayılarındaki artış",
+    "E": "Turizm teşvik kanununun yayınlanması"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "2020 yılı itibariyle Türkiye'deki bakanlık belgeli konaklama tesisi ve yatak sayısı __en__ __fazla__ olan il neresidir?",
+   "options": {
+    "A": "Alanya",
+    "B": "Antakya",
+    "C": "Ankara",
+    "D": "Adana",
+    "E": "Antalya"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Türkiye’de konaklama işletmelerinin İstanbul haricinde Anadolu’ya yayılmasını sağlayan gelişme aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Turizm Bankası TURBAN’ın kurulması",
+    "B": "Pera Palas otelinin inşa edilmesi",
+    "C": "Konaklama işletmelerinin sınıflandırılması",
+    "D": "Konaklama işletmelerinin yatak sayılarının artırılması",
+    "E": "Herşey dahil sistemine geçilmesi"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "İşletme amaçlarına ulaşmak için insanların, araç-gereçlerin ve diğer olanakların bulunması, etkin bir çalışmayı gerçekleştirecek biçimde düzenlenmesi, yapılacak işlerin gruplandırılıp belirli bölümlere bağlanması, yetki ve sorumlulukların belirlenmesi aşağıdaki kavramlardan hangisiyle tanımlanır?",
+   "options": {
+    "A": "Planlama",
+    "B": "Denetim",
+    "C": "İşletme",
+    "D": "Örgütlenme",
+    "E": "Yöneltme"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Organizasyonda bir üste kaç ̧ astın bağlanacağına ilişkin kararlar örgüt yapısını oluşturan unsurlardan hangisini ifade eder?",
+   "options": {
+    "A": "Biçimselleşme",
+    "B": "İş bölümü ve uzmanlaşma derecesi",
+    "C": "Kontrol alanı",
+    "D": "Organizasyonda kademe sayısı",
+    "E": "Merkezileşme derecesi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "İşletme amaçlarına ne derecede ulaşıldığının belirlenmesi, ortaya çıkan sonuçlarla planlananlar arasında herhangi bir farkın olup olmadığının sorgulanmasına ne ad verilir?",
+   "options": {
+    "A": "Liderlik",
+    "B": "Güç",
+    "C": "Planlama",
+    "D": "İletişim",
+    "E": "Denetim"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Örgütlerde aynı amaca hizmet eden faaliyetlerin bir plana bağlı olarak bir yönetici tarafından yürütülmesi hangi örgütleme ilkesini ifade eder?",
+   "options": {
+    "A": "Hiyerarşi ilkesi",
+    "B": "Disiplin ilkesi",
+    "C": "Yönetim birliği ilkesi",
+    "D": "Genel çıkarların üstünlüğü ilkesi",
+    "E": "Düzen ilkesi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Aşağıdakilerden hangisi yöneticinin karar almaya ilişkin rollerinden biridir?",
+   "options": {
+    "A": "Sözcülük",
+    "B": "İlişki",
+    "C": "Müzakerecilik",
+    "D": "Temsil",
+    "E": "Kontrol"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Konaklama işletmelerinin pazarlanmasında medya ve seyahat profesyonellerinin işletmeye davet edilerek farkındalığın arttırılmasını ve ilgi yaratılmasını sağlayan teknik aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Haber bültenleri",
+    "B": "Konuşmalar",
+    "C": "Bülten panoları",
+    "D": "Açık işletme turları",
+    "E": "Kamusal görünümler"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Eko-etiketleri sıklıkla kullanan pazarlama stratejisi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Deneyimsel pazarlama",
+    "B": "İlişkisel pazarlama",
+    "C": "Gerilla pazarlama",
+    "D": "Yeşil pazarlama",
+    "E": "E-pazarlama"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Aşağıdakilerden hangisi bir turizm işletmesinin hedef pazarının ölçülebilirliğinin belirlenmesi amacıyla kullanılır?",
+   "options": {
+    "A": "Tahmin edilen toplam talep",
+    "B": "Pazarın toplam hacmi",
+    "C": "Arz talep arasındaki denge",
+    "D": "Toplam arz kapasitesi",
+    "E": "Erişilebilir pazar büyüklüğü"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Aşağıdakilerden hangisi pazar bölümlendirme değişkenleri arasında yer alır?",
+   "options": {
+    "A": "Coğrafi bölümlendirme",
+    "B": "Farklılaştırılmış pazarlama",
+    "C": "Konumlandırma",
+    "D": "Hedef pazar",
+    "E": "Yoğunlaştırılmış pazarlama"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Konaklama işletmelerinde pazarlamanın tarihsel gelişimi göz önüne alındığında tüketicilerin istek ve ihtiyaçlarının dikkate alınmaya başladığı dönem aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Üretim anlayışı",
+    "B": "Modern pazarlama anlayışı",
+    "C": "Satış anlayışı",
+    "D": "Ürün anlayışı",
+    "E": "İçsel pazarlama anlayışı"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Ödenecek ücretin, hizmet bedeline eklenen servis ücretlerinden temin edilen tutarlardan oluştuğu temel ücret yöntemi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Sabit ücret yöntemi",
+    "B": "Primli ücret yöntemi",
+    "C": "Yüzde yöntemi",
+    "D": "Kar paylaşımı yöntemi",
+    "E": "Temel ücret yöntemi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Aşağıdakilerden hangisi performans değerlendirmenin ölçmeye ilişkin amaçları arasında yer alır?",
+   "options": {
+    "A": "İş görene motivasyon sağlanması",
+    "B": "İş görenin çalışma hevesinin artması",
+    "C": "Yönetici ve yönetilenler arasında dengeli bir iletişimin sağlanması",
+    "D": "Geri besleme ile iş görenin gelişmesinin sağlanması",
+    "E": "Terfi edecek iş görenlerin ve yer değiştirme kararlarının belirlenmesi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Aşağıdaki iş değerleme yöntemlerinden hangisinde işin parçalarının incelenmesi yerine işin bütünü ele alınmakta ve en kolay işten en zor işe doğru bir sıralama yapılmaktadır?",
+   "options": {
+    "A": "Yüzde yöntemi",
+    "B": "Sıralama yöntemi",
+    "C": "Sınıflandırma yöntemi",
+    "D": "Faktör karşılaştırma yöntemi",
+    "E": "Puanlama yöntemi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Konaklama işletmelerin personel seçiminde kullandığı sistematik seçim süreci yöntemlerinden __enfazla__ rağbet gören yöntem aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Referanslar",
+    "B": "Test (Sınav)",
+    "C": "Biodata",
+    "D": "Görüşme (Mülakat)",
+    "E": "Psikodrama"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Aşağıdakilerden hangisi eğitim çalışmalarından beklenen sosyal-insancıl amaçlara bir örnektir?",
+   "options": {
+    "A": "Yaratıcılıkta gelişme",
+    "B": "Üretim artışı",
+    "C": "Kalite artışı",
+    "D": "Zamandan tasarruf",
+    "E": "Maliyetlerdeki düşme"
+   },
+   "answer": "A",
+   "cancelled": false
+  }
+ ]
+}

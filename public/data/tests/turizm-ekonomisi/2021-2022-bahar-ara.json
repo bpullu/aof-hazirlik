@@ -1,0 +1,287 @@
+{
+  "id": "2021-2022-bahar-ara",
+  "courseId": "turizm-ekonomisi",
+  "title": "2021-2022 Bahar Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Döviz arzı sabitken döviz talebinin artması, turizm talebi üzerinde nasıl bir değişikliğe yol açar?",
+      "options": {
+        "A": "Turizm talebi artar.",
+        "B": "Turizm talebi azalır.",
+        "C": "Turizm talebi değişmez.",
+        "D": "Turizm talebi ertelenir.",
+        "E": "Turizm talebine ilişkin olarak herhangi bir yorum yapılamaz."
+      },
+      "answer": "A",
+      "explanation": "Döviz talebi artınca döviz pahalanır ve ülke parası değer kaybeder. Bu durumda ülke **yabancı turistler için ucuzlar** ve **turizm talebi artar**.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Üretimde kullanılan girdilerin ve elde edilen üretimin miktar yönüyle dikkate alınarak hesaplandığı verimlilik türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Fiziki verimlilik",
+        "B": "Kısmi verimlilik",
+        "C": "Nakdi verimlilik",
+        "D": "Nitel verimlilik",
+        "E": "Nicel verimlilik"
+      },
+      "answer": "A",
+      "explanation": "**Fiziki verimlilik**, girdilerin ve üretimin **miktar (fiziksel birim) yönüyle** hesaplandığı verimliliktir (ör. kişi başına üretilen adet).\n\nGirdi ve çıktılar parasal değerle ölçülürse **nakdi (parasal) verimlilik** söz konusudur.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Aşağıdakilerden hangisi turizm talebini etkileyen sosyal faktörlerden biridir?",
+      "options": {
+        "A": "Gelir dağılımı",
+        "B": "Reklam",
+        "C": "Döviz kurları",
+        "D": "Kültür",
+        "E": "Ürün fiyatları"
+      },
+      "answer": "D",
+      "explanation": "Turizm talebini etkileyen faktörler gruplanır:\n• **Ekonomik:** gelir, gelir dağılımı, fiyatlar, döviz kurları, faiz\n• **Sosyal:** kentleşme düzeyi, meslek, kültür, eğitim, zevk ve tercihler\n• **Pazarlama/psikolojik:** reklam, tanıtım, imaj\n• **Fiziksel/coğrafi:** uzaklık, iklim, ulaşım\n\nSeçeneklerdeki sosyal faktör **kültürdür**; gelir dağılımı, döviz kurları ve fiyatlar ekonomik, reklam pazarlama faktörüdür.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Malların ihtiyaçları tatmin etme özelliğine ------- denir.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+      "options": {
+        "A": "fayda",
+        "B": "değer",
+        "C": "tüketim",
+        "D": "istek",
+        "E": "kaynak"
+      },
+      "answer": "A",
+      "explanation": "**Fayda**: malların **ihtiyaçları tatmin etme** özelliğidir.\n\nDeğer, bir malın başka mallarla değiştirilebilme gücü; fiyat ise değerin parayla ifadesidir.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Diğer faktörler sabit kalmak koşuluyla, arz edilen turistik ürün miktarı ile fiyat arasında ki ilişkiye ne ad verilir?",
+      "options": {
+        "A": "Turizm piyasası",
+        "B": "Arz kanunu",
+        "C": "Turizm dengesi",
+        "D": "Tavan fiyat",
+        "E": "Enflasyon"
+      },
+      "answer": "B",
+      "explanation": "**Arz kanunu**: diğer faktörler sabitken, bir ürünün **fiyatı arttıkça arz edilen miktar da artar** (pozitif ilişki). Bu yüzden arz eğrisi pozitif eğimlidir.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Aşağıdakilerden hangisi piyasa dengesini gösterir?",
+      "options": {
+        "A": "S=-5",
+        "B": "S>D",
+        "C": "S",
+        "D": "S =∞",
+        "E": "S=D"
+      },
+      "answer": "E",
+      "explanation": "Piyasa dengesi **arzın talebe eşit olduğu (S = D)** noktada oluşur; bu noktadaki fiyat denge fiyatı, miktar denge miktarıdır.\n\nS > D arz fazlası, S < D talep fazlasıdır.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Bir şeyin seçilmesi nedeniyle vazgeçilen **__en iyi__** alternatifin değerine ne ad verilir?",
+      "options": {
+        "A": "Direkt maliyet",
+        "B": "Ortalama maliyet",
+        "C": "Fırsat maliyeti",
+        "D": "Toplam maliyet",
+        "E": "Marjinal maliyet"
+      },
+      "answer": "C",
+      "explanation": "**Fırsat maliyeti**: bir seçimi yaptığımızda **vazgeçtiğimiz en iyi alternatifin değeridir**. Turizme yatırım yapınca sanayiye yatırım yapmaktan ve oradan elde edilecek gelirden vazgeçmek buna örnektir.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Aşağıdakilerden hangisi turizm piyasasında arz ve talebin olumlu etkilerinden biridir?",
+      "options": {
+        "A": "Enflasyon etkisi",
+        "B": "Yabancı sermaye etkisi",
+        "C": "Mevsimsellik etki",
+        "D": "Fırsat maliyeti etkisi",
+        "E": "Ödemeler dengesi etkisi"
+      },
+      "answer": "E",
+      "explanation": "Turizmin olumlu ekonomik etkilerinden biri **ödemeler dengesi etkisidir**: yabancı turistlerin harcamaları döviz girişi sağlar ve ödemeler dengesine olumlu katkı yapar.\n\nEnflasyon, mevsimsellik ve fırsat maliyeti etkileri ise olumsuz etkilerdir.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Turistik olayların nedenlerini, kapsamını, gelişme koşullarını, sonuçlarını, bu olaylar arasındaki neden-sonuç ilişkilerini bilimsel yöntemlerle ekonomik açıdan araştırarak turizm olayının bağlı olduğu kanun ve ilkeleri ortaya koyan disiplin aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Turizm destinasyonu",
+        "B": "Turizm pazarlaması",
+        "C": "Turizm endüstrisi",
+        "D": "Turizm ekonomisi",
+        "E": "Turizm sahası"
+      },
+      "answer": "D",
+      "explanation": "**Turizm ekonomisi**: turistik olayların nedenlerini, kapsamını, gelişme koşullarını, sonuçlarını ve neden-sonuç ilişkilerini **ekonomik açıdan, bilimsel yöntemlerle** inceleyerek turizmin bağlı olduğu kanun ve ilkeleri ortaya koyan disiplindir.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Aşağıdakilerden hangisi Dünya'nın **__en eski__** medikal turizm merkezi olan ülkelerden biridir?",
+      "options": {
+        "A": "Brezilya",
+        "B": "Çin",
+        "C": "Hindistan",
+        "D": "Fas",
+        "E": "Tayland"
+      },
+      "answer": "C",
+      "explanation": "**Hindistan**, binlerce yıllık **Ayurveda** gibi geleneksel tedavi yöntemleri sayesinde dünyanın **en eski medikal turizm merkezlerinden** biri kabul edilir. Günümüzde de uygun maliyetli tedavi imkânlarıyla önemli bir medikal turizm destinasyonudur.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Tam rekabet piyasasında faaliyet gösteren bir firmanın uzun dönemde **__en düşük__** maliyetli ölçekte üretim yaptığını gösteren eşitlik aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "MP = MR = AR",
+        "B": "P = ATC = LRAC",
+        "C": "MC = ATC = LRAC",
+        "D": "MR = ATC = LRAC",
+        "E": "MR = MC = LRAC"
+      },
+      "answer": "C",
+      "explanation": "Tam rekabette uzun dönem dengesinde firma, **uzun dönem ortalama maliyetin en düşük** olduğu ölçekte üretim yapar: **MC = ATC = LRAC** (ve P = MR = MC).\n\nBu noktada firmalar yalnızca normal kâr elde eder.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Aşağıdakilerden hangisi fayda fonksiyonunu ifade eder?",
+      "options": {
+        "A": "K = f (qb , tb)",
+        "B": "V = f (qa , ka)",
+        "C": "Y = f (qc , gb)",
+        "D": "U = f (qa , qb)",
+        "E": "D = f (qa , rh)"
+      },
+      "answer": "D",
+      "explanation": "**Fayda fonksiyonu**, tüketicinin faydasının (U, utility) tükettiği mal miktarlarına bağlı olduğunu gösterir: **U = f(qa, qb)**.\n\nU harfi faydayı (utility), qa ve qb ise A ve B mallarının tüketim miktarlarını gösterir.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdakilerden hangisi ödemeler dengesi bilançosunda yer alan hizmetlerden(görünmeyen kalemler) biridir?",
+      "options": {
+        "A": "Doğrudan yatırımlar",
+        "B": "Portföy yatırımları",
+        "C": "Diğer uzun vadeli sermaye yatırımları",
+        "D": "Faiz geliri ve giderleri",
+        "E": "Kısa vadeli sermaye yatırımları"
+      },
+      "answer": "D",
+      "explanation": "Ödemeler dengesinde **hizmetler (görünmeyen kalemler)**; turizm gelir-giderleri, taşımacılık, sigorta, **faiz gelir ve giderleri** gibi fiziksel mal hareketi içermeyen işlemleri kapsar.\n\nDoğrudan yatırımlar, portföy yatırımları ve uzun/kısa vadeli sermaye hareketleri ise **sermaye hesabında** yer alır.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Bireylerin günlük yaşam içinde üretim, tüketim, bölüşüm, yatırım, tasarruf gibi alanlardaki davranışlarını anlamaya ve analiz etmeye çalışan bilim dalına ne ad verilir?",
+      "options": {
+        "A": "Refah ekonomisi",
+        "B": "Makroekonomi",
+        "C": "Mikroekonomi",
+        "D": "İktisadi büyüme",
+        "E": "İktisadi kalkınma"
+      },
+      "answer": "C",
+      "explanation": "**Mikroekonomi**: bireylerin, hanehalklarının ve firmaların üretim, tüketim, bölüşüm, tasarruf gibi alanlardaki **davranışlarını** inceler.\n\n**Makroekonomi** ise ekonominin bütününü (millî gelir, enflasyon, işsizlik, büyüme) ele alır.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Toprak, emek ve sermayenin organize edilerek mal ve hizmet üretim çabasına ne ad verilir?",
+      "options": {
+        "A": "İşgücü",
+        "B": "Rant",
+        "C": "Beşeri sermaye",
+        "D": "Sermaye",
+        "E": "Girişimcilik"
+      },
+      "answer": "E",
+      "explanation": "**Girişimcilik**: toprak (doğal kaynak), emek ve sermayeyi **bir araya getirip organize ederek** mal ve hizmet üretme çabasıdır. Girişimcinin bu faaliyet karşılığındaki getirisi **kârdır**.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Hesaplanan büyüme rakamı sıfıra eşit olan büyümeye ne ad verilir?",
+      "options": {
+        "A": "İçsel büyüme",
+        "B": "Nötr büyüme",
+        "C": "Ekonomik daralma",
+        "D": "Dışsal büyüme",
+        "E": "Ekonomik büyüme"
+      },
+      "answer": "B",
+      "explanation": "Büyüme hızı **sıfıra eşitse** buna **nötr büyüme** denir.\n\nSıfırdan büyükse ekonomik genişleme, sıfırdan küçükse ekonomik daralmadır.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Azalan marjinal fayda ilkesi hangi iktisatçıya aittir?",
+      "options": {
+        "A": "Milton Keynes",
+        "B": "Adam Smith",
+        "C": "Jean-Baptiste Say",
+        "D": "John Stuart Mill",
+        "E": "Alfred Marshall"
+      },
+      "answer": "E",
+      "explanation": "Ders kitabında **azalan marjinal fayda** ilkesi **Alfred Marshall** ile ilişkilendirilir.\n\nBu ilkeye göre bir maldan tüketilen her ek birimin sağladığı ek fayda giderek azalır. (İlkenin ilk formülasyonu Gossen'e de atfedilir, ancak sınavda beklenen cevap Marshall'dır.)",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Sahillerde turistlerin güvenliğini sağlamak için, resmi olmayan kıyafetle görev yapan kolluk kuvvetleri uygulaması, turizmin hangi etkisi çerçevesinde açıklanabilir?",
+      "options": {
+        "A": "Kurumsal altyapıya etkisi",
+        "B": "Fiziksel alt ve üst yapıya etkisi",
+        "C": "Bölgelerarası dengeli kalkınmaya etkisi",
+        "D": "Gelir dağılımına etkisi",
+        "E": "İstihdama etkisi"
+      },
+      "answer": "A",
+      "explanation": "Sahillerde turist güvenliği için sivil kıyafetli kolluk kuvveti görevlendirilmesi, devletin turizm için **güvenlik, yönetim ve düzenleme** yapılarını geliştirmesidir; bu, turizmin **kurumsal altyapıya etkisi** kapsamındadır.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Genişleme ve daralma gibi ekonomik dalgalanma dönemlerinde ortaya çıkan işsizlik türüne ne ad verilir?",
+      "options": {
+        "A": "Yapısal işsizlik",
+        "B": "Konjonktürel işsizlik",
+        "C": "Bölgesel işsizlik",
+        "D": "Mevsimsel işsizlik",
+        "E": "Friksiyonel işsizlik"
+      },
+      "answer": "B",
+      "explanation": "**Konjonktürel işsizlik**: ekonominin **genişleme ve daralma** dönemlerine (iş çevrimlerine) bağlı olarak ortaya çıkan işsizliktir; özellikle durgunluk dönemlerinde artar.\n\nYapısal işsizlik teknoloji/ekonomik yapı değişiminden, mevsimsel işsizlik mevsim koşullarından kaynaklanır.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Bir turizm işletmesinin üretimde kullandığı kendi kaynaklarının alternatif maliyeti olarak adlandırılan maliyet türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ekonomik maliyet",
+        "B": "Örtülü maliyet",
+        "C": "Marjinal maliyet",
+        "D": "Açık maliyet",
+        "E": "Toplam maliyet"
+      },
+      "answer": "B",
+      "explanation": "**Örtülü maliyet**: işletmenin üretimde kullandığı **kendi kaynaklarının** (kendi binası, sahibinin emeği, kendi sermayesi) alternatif maliyetidir; doğrudan ödeme yapılmaz.\n\n**Açık maliyet**, başkalarına yapılan doğrudan ödemelerdir (kira, ücret, hammadde). **Ekonomik maliyet = açık + örtülü maliyet**.",
+      "source": "2021-2022 Bahar Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

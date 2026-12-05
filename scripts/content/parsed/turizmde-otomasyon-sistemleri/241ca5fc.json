@@ -1,0 +1,266 @@
+{
+ "header": "2023 GÜZ ARA",
+ "key": "ABDAECDECBDEBACDEACB",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdaki seçeneklerden hangisi bilgisayarı oluşturan donanım parçalarından biri __değildir__?",
+   "options": {
+    "A": "Veri İşleme Donanımları",
+    "B": "Giriş Donanımları",
+    "C": "İç Donanımlar",
+    "D": "Çıkış Donanımları",
+    "E": "Dış Donanımlar"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Aşağıdaki modüllerden hangisi aracılığıyla iş tanımları yapılmakta, personel bilgileri takip edilmekte ve eğitim programları oluşturulmaktadır?",
+   "options": {
+    "A": "ETS muhasebe yönetimi",
+    "B": "İK performans yönetimi",
+    "C": "POS yönetimi",
+    "D": "ETS personel ve bordro yönetimi",
+    "E": "Stok ve maliyet yönetimi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Aşağıdakilerden hangisi Elektra OYS modüler yapısı arasında yeralmaz?",
+   "options": {
+    "A": "iSafe modülü",
+    "B": "Sadakat yönetimi",
+    "C": "Pos yönetimi",
+    "D": "Kayıt kartı",
+    "E": "Üyelik yönetimi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Yapay zekanın tanımı aşağıdaki seçeneklerden hangisinde doğru olarak verilmiştir?",
+   "options": {
+    "A": "Bir bilgisayarın veya bilgisayar kontrolündeki bir robotun çeşitli faaliyetleri zeki canlılara benzer şekilde yerine getirme kabiliyeti.",
+    "B": "Fiziksel nesnelerin birbirleriyle veya daha büyük sistemlerle bağlantılı olduğu iletişim ağı.",
+    "C": "Belirli bir amaca yönelik olarak bilgilerin analiz ve gruplama işlemlerinden geçirilerek yorumlama ile elde edilen bilgi.",
+    "D": "Gerçek dünyadaki çevrenin ve içindekilerin, bilgisayar tarafından üretilen ses, görüntü gibi verilerle zenginleştirilen fiziksel görünümü.",
+    "E": "Bilgisayarlar ve diğer cihazlar için istendiği zaman kullanılabilen ve kullanıcılar arasında paylaşılan bilgisayar kaynakları sağlayan, internet tabanlı bilişim hizmetleri."
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Aşağıdakilerden hangisi konaklama yönetim sistemleri kapsamında yapılandırılan muhasebe modüllerinin temel işlevlerinden biri __değildir__?",
+   "options": {
+    "A": "Kâr zarar analizi",
+    "B": "Finansal planlama",
+    "C": "Stok ve maliyet analizleri",
+    "D": "E-fatura işlemleri",
+    "E": "Oda değişimleri"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Aşağıdakilerden hangisi bilgi güvenliğini ihlal eden olaylara bir örnek __olamaz__?",
+   "options": {
+    "A": "Oltalama",
+    "B": "Taşınır cihaz kaybı",
+    "C": "Yetkilendirme",
+    "D": "Bilgi sızdırma",
+    "E": "Port tarama"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Bu modül ile konaklama işletmeleri, envanterlerinde bulunan cihazların teknik servis ve bakımları ile ilgili işlevleri yerine getirmektedirler. Bu modül aracılığıyla cihaz listeleri oluşturulabilmekte, cihazların kullanım kılavuzları sisteme girilebilmekte, bakım talimatları ve garanti bilgileri takip edilebilmektedir.\n\nYukarıda açıklanan işlem hangi Elektra Modülünü ifade etmektedir?",
+   "options": {
+    "A": "Kimlikokur modülü",
+    "B": "iSafe modülü",
+    "C": "ElektraPhone",
+    "D": "Elektra OPEX",
+    "E": "Elektra kanal yönetimi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Aşağıdakilerden hangisi birden çok iş yapılabilen donanımlara bir örnektir?",
+   "options": {
+    "A": "Plaka tanıma sistemi",
+    "B": "Araç takip sistemi",
+    "C": "Otomatik kapılar",
+    "D": "Deprem tanıma sistemi",
+    "E": "Sunucu ve terminal bilgisayarlar"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Konaklama tesislerinde, operasyonel süreçlerin yürütülmesinde kullanılan bilgi iletişim teknolojilerine genel olarak ne ad verilir?",
+   "options": {
+    "A": "Kat hizmetleri yönetim sistemi",
+    "B": "Stok ve maliyet yönetim sistemi",
+    "C": "Konaklama yönetim sistemi",
+    "D": "Resepsiyon işlemleri",
+    "E": "Kurumsal kaynak planlaması sistemi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Verilerin karar alma sürecine destek olacak şekilde işlenmiş, yorumlanmış ve yapısal hâle getirilmiş düzenli ve kullanılabilir verilere verilen ad aşağıdaki seçeneklerden hangisinde doğru olarak verilmiştir?",
+   "options": {
+    "A": "Veri",
+    "B": "Bilgi/Enformasyon",
+    "C": "Analiz",
+    "D": "Akıl/Bilgelik",
+    "E": "Üst bilgi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "I. Raporlama\nII. İhtiyaçların tespiti\nIII. İç istek\n\nYukarıdakilerden hangisi/hangileri satın alma, tedarik zinciri ve stok yönetimi sistemleri aşamalarındandır?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Aşağıdakilerden hangisi bilgisayarlı muhasebede kayıt ve rapor sisteminin aşamalarından biri __değildir__?",
+   "options": {
+    "A": "Kanıtlayıcı belgeler",
+    "B": "Muhasebe defterleri",
+    "C": "Muhasebe raporları",
+    "D": "Muhasebe fişleri",
+    "E": "İletişim fişleri"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Aşağıdakilerden hangisi harcama döngüsünün işleyişi sırasında kullanılan belgelerden biridir?",
+   "options": {
+    "A": "Ücret bordrosu",
+    "B": "Mahsup fişi",
+    "C": "Mamul reçeteleri",
+    "D": "İşe giriş bildirgesi",
+    "E": "Üretim işlemleri listesi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Bir banket organizasyonu düzenlenirken bu organizasyonla ilintili bazı bilgilerin ilk anlaşma aşamasında sisteme girilmesi gerekmektedir.\n\nAşağıdaki seçeneklerden hangisinde verilen bilgi sisteme girilmek zorunda __değildir__?",
+   "options": {
+    "A": "Çalışacak servis personeli ile ilgili özel bilgiler",
+    "B": "Organizasyonun başlangıç ve bitiş saatleri",
+    "C": "Organizasyonun cinsi (düğün, gala yemeği, kutlama, toplantı vb.)",
+    "D": "Garanti edilen kuver sayısı",
+    "E": "Masa planı"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Garson ve barmen gibi yiyecek içecek hizmeti sunan personelin kullandığı mobil cihazlar vasıtasıyla, müşterilerin sipariş verme ve servisi bekleme sürelerinin takip edilmesi ve yoğunluklara anında müdahale edilmesi şansı sunan akıllı sistem uygulamalarına ne ad verilir?",
+   "options": {
+    "A": "Akıllı Kart Uygulamaları",
+    "B": "Garson Asistanları",
+    "C": "Personel Performans Denetimi Uygulamaları",
+    "D": "Akıllı Kaynak Yönetimi Uygulamaları",
+    "E": "Kiosklar"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "I. Rakiplere bilgilendirme geçilir.\nII. Siparişlere numara verilir.\nII. Açık üretim emirleri dosyasına siparişler eklenir.\nIV. Siparişleri karşılamaya ve gereksinim duyulan malzemeye ilişkin raporlar oluşturulur.\n\nYukarıdakilerden hangisi/hangileri bilgisayar destekli üretim planlama sisteminde veri ve bilgi akışı için izlenecek işlemlerdendir?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "I ve II",
+    "C": "II ve III",
+    "D": "II, III ve IV",
+    "E": "I, II, III ve IV"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "I. Kişisel bilgiler\nII. Toplu e-posta\nIII. Geliş analizler\nIV. Üye giriş ve çıkış kayıtları\n\nYukarıdakilerden hangileri SPA, spor, güzellik vb. merkezler için geliştirilen yönetim sistemlerinin bir işlevi olan üyelik yönetiminde bulunması gerekenler arasında yer alır?",
+   "options": {
+    "A": "I, II ve III",
+    "B": "I, II ve IV",
+    "C": "I, III ve IV",
+    "D": "II, III ve IV",
+    "E": "I, II, III ve IV"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Ağırlama işletmelerinde sipariş alımı, satış, ödeme, faturalandırma gibi günlük operasyonların yönetilmesi için kullanılan sistem aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Satış noktaları yönetim sistemleri",
+    "B": "Sipariş yazıcısı yönetim sistemleri",
+    "C": "İletişim birimi yönetim sistemleri",
+    "D": "Sabit terminal yönetim sistemleri",
+    "E": "El terminali yönetim sistemleri"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Hedeflenen bir sonuca ulaşmak için katlanılması gereken fedakarlıkların toplam parasal değerine ne ad verilir?",
+   "options": {
+    "A": "Kârlılık",
+    "B": "Satışlar",
+    "C": "Maliyet",
+    "D": "Üretim",
+    "E": "Raporlama"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "İşletmelerin amaçlarını gerçekleştirmek için faaliyetlerinde sürekli kullandıkları fiziki varlıklara ne ad verilir?",
+   "options": {
+    "A": "Döner varlıklar",
+    "B": "Maddi duran varlıklar",
+    "C": "Hasılat",
+    "D": "Değişken varlıklar",
+    "E": "Öz semaye"
+   },
+   "answer": "B",
+   "cancelled": false
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "header": "2023 GÜZ ARA",
+ "key": "AEDECDDBACBABACDEBCE",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdakilerden hangisi turizm talebini etkileyen sosyal faktörlerden biridir?",
+   "options": {
+    "A": "Zevk ve tercihler",
+    "B": "Milli gelir",
+    "C": "Gelir dağılımı",
+    "D": "Döviz kurları",
+    "E": "Ulaşım"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Bir şeyin seçilmesi nedeniyle vazgeçilen __en__ __iyi__ alternatifin değerine ne ad verilir?",
+   "options": {
+    "A": "Toplam maliyet",
+    "B": "Ortalama maliyet",
+    "C": "Marjinal maliyet",
+    "D": "Direkt maliyet",
+    "E": "Fırsat maliyeti"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Spor organizasyonları turizm ürününü oluşturan unsurların hangisinde yer alır?",
+   "options": {
+    "A": "İmaj",
+    "B": "Ulaşılabilirlik",
+    "C": "Çekicilik",
+    "D": "Etkinlikler",
+    "E": "Turizm işletmeleri"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Sermayenin üretime katılması karşılığında elde ettiği getiriye ne ad verilir?",
+   "options": {
+    "A": "Rant",
+    "B": "Kar",
+    "C": "Ücret",
+    "D": "Katkı payı",
+    "E": "Faiz"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Döviz talebinin artması, dövizi daha pahalı hale getirerek ev sahibi olan ülke parasının değerini nasıl etkiler?",
+   "options": {
+    "A": "Sabit kalır.",
+    "B": "Artar.",
+    "C": "Düşer.",
+    "D": "Önce artar sonra azalır.",
+    "E": "Önce azalır sonra artar."
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Ziyaretçinin temel hedefinin ekosistemin bütünlüğünü korumak ve refahını artırmak olduğu, doğaya dayalı turizm faaliyetine ne ad verilir?",
+   "options": {
+    "A": "Gastronomi turizmi",
+    "B": "Kırsal turizm",
+    "C": "Medikal turizm",
+    "D": "Ekoturizm",
+    "E": "Wellness turizmi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Aşağıdakilerden hangisi turizm talebini artırarak turizm talep eğrisini sağa doğru kaydırır?",
+   "options": {
+    "A": "Tüketici gelirinin azalması",
+    "B": "Rakip malların fiyatının azalması",
+    "C": "Reel faiz oranlarının artması",
+    "D": "Nüfusun artması",
+    "E": "Geleceğe yönelik beklentilerin olumsuz olması"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Talebin gelir esnekliği birden büyük ise bu ne tür bir maldır?",
+   "options": {
+    "A": "İhtiyaç",
+    "B": "Lüks mal",
+    "C": "Normal mal",
+    "D": "Düşük mal",
+    "E": "Serbest mal"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Turizm ürününü satın almaya istekli olduğu halde boş zamanın olmayışı, gelir yetersizliği gibi çeşitli nedenlerden dolayı satın alamayanların oluşturduğu talebe ne ad verilir?",
+   "options": {
+    "A": "Potansiyel talep",
+    "B": "Çarpıtılmış talep",
+    "C": "Gerçek talep",
+    "D": "Ertelenmiş talep",
+    "E": "Aşırı talep"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Bilgi edinme ve dinlenme amacıyla seyahat eden öğrencilerin ya da az gelirlilerin konakladıkları ucuz konaklama tesislerine ne ad verilir?",
+   "options": {
+    "A": "Motel",
+    "B": "Tatil köyü",
+    "C": "Hostel",
+    "D": "Oberj",
+    "E": "Otel"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Turistik ürünün fiyatı (P) ile turistik ürünün miktarının (Q) çarpılması sonucu aşağıdakilerden hangisi elde edilir?",
+   "options": {
+    "A": "Kâr",
+    "B": "Toplam hasılat",
+    "C": "Marjinal hasılat",
+    "D": "Üretim fonksiyonu",
+    "E": "Toplam maliyet"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Neo-klasik iktisat görüşüne göre bir tüketicinin amacı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Faydasını maksimum yapmak",
+    "B": "Karını maksimum yapmak",
+    "C": "Maliyetini minimum yapmak",
+    "D": "Gelirinin bir bölümünü harcamadan tasarruf etmek",
+    "E": "Gelir ve giderlerini eşitlemek"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Aşağıdakilerden hangisi kayıtsızlık eğrilerinin eğimini ölçmek için kullanılan ve tüketicinin aynı fayda düzeyinde kalması kaydıyla, bir mal veya hizmetten bir birim daha fazla tüketmek karşılığında diğer maldan vazgeçmesi gereken miktarı ifade eder?",
+   "options": {
+    "A": "Getiri oranı",
+    "B": "Marjinal ikame oranı",
+    "C": "Farksızlık eğrisi",
+    "D": "Doyum noktası",
+    "E": "Fedakârlık oranı"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Bir işi olduğu hâlde emeğinin marjinal verimliliği sıfır olan, çalışır göründüğü halde toplam üretime hiç katkısı olmayanların oluşturduğu işsizliğe ne ad verilir?",
+   "options": {
+    "A": "Gizli işsizlik",
+    "B": "Açık işsizlik",
+    "C": "Friksiyonel işsizlik",
+    "D": "Konjonktürel işsizlik",
+    "E": "Mevsimsel işsizlik"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Üretimde kullanılan bütün üretim faktörleri birlikte ve aynı oranda değiştirildiğinde üretim miktarındaki değişme oranının __daha__ __fazla__ olmasına ne ad verilir?",
+   "options": {
+    "A": "Ölçeğe göre sabit getiri",
+    "B": "Toplam faktör verimliliği",
+    "C": "Ölçeğe göre artan getiri",
+    "D": "Ölçeğe göre azalan getiri",
+    "E": "Azalan verim kanunu"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Aşağıdakilerden hangisi ödemeler dengesi bilançosunda yer alan hizmetlerden(görünmeyen kalemler) biridir?",
+   "options": {
+    "A": "Doğrudan yatırımlar",
+    "B": "Portföy yatırımları",
+    "C": "Diğer uzun vadeli sermaye yatırımları",
+    "D": "Faiz gelir ve giderleri",
+    "E": "Kısa vadeli sermaye yatırımları"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "15 yaşını doldurmuş işgücüne yeni katılan gençler ile mevcut işini bırakıp yeni iş arayanların oluşturduğu işsizlik türü aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Konjonktürel işsizlik",
+    "B": "Genç işsizliği",
+    "C": "Gizli işsizlik",
+    "D": "Mevsimsel işsizlik",
+    "E": "Friksiyonel işsizlik"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Bir ekonomide belli bir dönemde hesaplanan brüt büyüme hızı sıfırdan büyükse aşağıdakilerden hangisi meydana gelir?",
+   "options": {
+    "A": "Nötr büyüme",
+    "B": "Ekonomik genişleme",
+    "C": "Resesyon",
+    "D": "Ekonomik daralma",
+    "E": "Potansiyel üstü büyüme"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Bireylerin günlük yaşam içinde üretim, tüketim, bölüşüm, yatırım, tasarruf gibi alanlardaki davranışlarını anlamaya ve analiz etmeye çalışan bilim dalına ne ad verilir?",
+   "options": {
+    "A": "Refah ekonomisi",
+    "B": "Makroekonomi",
+    "C": "Mikroekonomi",
+    "D": "İktisadi büyüme",
+    "E": "İktisadi kalkınma"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Bir turizm işletmesinin turistik ürün üretimini bir birim arttırması durumunda toplam maliyette meydana gelen değişmeye ne ad verilir?",
+   "options": {
+    "A": "Ekonomik maliyet",
+    "B": "Ortalama sabit maliyet",
+    "C": "Toplam değişken maliyet",
+    "D": "Örtülü maliyet",
+    "E": "Marjinal maliyet"
+   },
+   "answer": "E",
+   "cancelled": false
+  }
+ ]
+}

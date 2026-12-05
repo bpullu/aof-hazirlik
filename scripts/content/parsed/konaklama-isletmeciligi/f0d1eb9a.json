@@ -1,0 +1,266 @@
+{
+ "header": "2023-2024 GÜZ ARA",
+ "key": "ECBBCEAEDCBAEBDDDACA",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdakilerden hangisi konaklama işletmelerinin yapısal özelliklerinden biri __değildir__?",
+   "options": {
+    "A": "Üretim ve hizmet süreci, içe içe ve eş zamanlı olarak gerçekleşmektedir.",
+    "B": "Bulunduğu bölgeye ve işlevlerine göre iklimsel talep farklılığından etkilenmektedir.",
+    "C": "Hizmet sürecine müşteriler katılım göstermektedir.",
+    "D": "Hizmet, hizmeti verenden, müşteriden ve mevcut durumdan kaynaklı değişkenlik göstermektedir.",
+    "E": "Sermaye, kâr ve riski az olan işletmelerdir."
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Aşağıdakilerden hangisi konaklama işletmelerinin sınıflandırılmasında sağlık tesisleri kategorisi içinde yer alır?",
+   "options": {
+    "A": "Pansiyonlar",
+    "B": "Gastronomi tesisleri",
+    "C": "Termal işletmeler",
+    "D": "Apart oteller",
+    "E": "Golf tesisleri"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "İlk Çağda hanların önemli konaklama birimleri olduğu görülmektedir. ------- döneminde yol üzerinde inşa edilen hanlar, askerlerle korunan, yüksek duvarlı ve kare planlı yapılardır.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "options": {
+    "A": "Britanya İmparatorluğu",
+    "B": "Roma İmparatorluğu",
+    "C": "Babil İmparatorluğu",
+    "D": "Mısır İmparatorluğu",
+    "E": "Osmanlı İmparatorluğu"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "------- turizm tesisleri ve konaklama tesisleri için belirlenmiş olan asgari nitelikleri sağlayan, deneyimli, konusunda eğitimli veya sertifikalı personel ile kişiye özel standartta hizmet verilen, en az 10, en fazla 60 odalı otellerdir.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "Özel konaklama tesisleri",
+    "B": "Butik oteller",
+    "C": "Tatil köyleri",
+    "D": "Moteller",
+    "E": "Pansiyonlar"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Osmanlı İmparatorluğu döneminde İstanbul'da kurulan __ilk__ otel aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "TURBAN",
+    "B": "Divan",
+    "C": "Pera Palas",
+    "D": "Abant Oteli",
+    "E": "Hilton"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Bürokratik ilişkilerin esas kılındığı ve modern işletmelerin örgütlenme biçimi olarak ele alındığı yönetim biçimi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Ailesel yönetim",
+    "B": "Siyasal yönetim",
+    "C": "Getiri yönetimi",
+    "D": "Ekonomik yönetim",
+    "E": "Profesyonel yönetim"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Amaçlar ile bunlara ulaştıracak araçların ve imkânların seçimi veya belirlenmesi, yönetimin hangi fonksiyonunu ifade eder?",
+   "options": {
+    "A": "Planlama",
+    "B": "Örgütleme",
+    "C": "Yöneltme",
+    "D": "Koordinasyon",
+    "E": "Kontrol"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Örgütlerde aynı amaca hizmet eden faaliyetlerin bir plana bağlı olarak bir yönetici tarafından yürütülmesi hangi örgütleme ilkesini ifade eder?",
+   "options": {
+    "A": "Düzen ilkesi",
+    "B": "Hiyerarşi ilkesi",
+    "C": "Genel çıkarların üstünlüğü ilkesi",
+    "D": "Disiplin ilkesi",
+    "E": "Yönetim birliği ilkesi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Müşterilerin otele giriş, konaklama ve çıkış sürecinde müşterileri iyi bir şekilde ağırlamak, onların tekrar işletmeyi tercih etmelerini sağlamak yöneticinin sorumluluklarından hangisi ile açıklanabilir?",
+   "options": {
+    "A": "Konaklama tesisinin bakımı ile ilgili sorumluluk",
+    "B": "İşletmenin finansal performansı ile ilgili sorumluluk",
+    "C": "İşletmenin riskleri ile ilgili sorumluluk",
+    "D": "Müşterilere karşı sorumluluk",
+    "E": "Çalışanlarla ilgili sorumluluk"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Tartışma ve kriz ortamlarını düzeltici çabalarla önlemek, çatışmaları çözmek, yöneticinin rollerinden hangisi ile ifade edilebilir?",
+   "options": {
+    "A": "Dağıtma",
+    "B": "Temsil",
+    "C": "Anlaşmazlık çözme",
+    "D": "Girişimci",
+    "E": "Sözcülük"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Toplam potansiyel pazarın içinde pazarlama karmasına farklı tepki veren müşterilerin alt kümelere ayrıldığı bir pazarlama stratejisi izlenmesi anlamına gelen kavram aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Hedef pazar",
+    "B": "Pazar bölümlendirme",
+    "C": "Pazarlama karması",
+    "D": "Potansiyel pazar",
+    "E": "Makro pazar"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Pazarlamanın __temel__ amacı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Talebi yönetmek",
+    "B": "Personeli yönetmek",
+    "C": "Riski yönetmek",
+    "D": "Dağıtım kanallarını yönetmek",
+    "E": "Arzı yönetmek"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Pazarlamanın tarihsel gelişim aşamalarından \"-------\" aşamasında, mal ve hizmetler kıttır ve talep arzdan daha fazladır. Tüketiciler, bütçelerine uygun ürünlere yönelmektedir.\n\nYukarıda cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "options": {
+    "A": "Modern pazarlama",
+    "B": "Satış",
+    "C": "Ürün",
+    "D": "Pareto",
+    "E": "Üretim"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Aşağıdakilerden hangisiyle agresif satış anlayışı tamamen ortadan kalkmıştır?",
+   "options": {
+    "A": "Ürün anlayışının gelişmesi",
+    "B": "Modern pazarlama anlayışı",
+    "C": "Üretim potansiyelinin yükselmesi",
+    "D": "Kaynakların artması",
+    "E": "Arzın talebi aşması"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Bir otel odasının 24 saatlik süre içinde satılamaması ya da yiyecek-içecek departmanında masanın boş kalması durumunda buralardan elde edilecek kâr yok olur.\n\nYukarıdaki durum, konaklama işletmelerinde pazarlamanın özellikleriyle ilgili olarak aşağıdakilerden hangine bir örnektir?",
+   "options": {
+    "A": "Pareto prensibi",
+    "B": "Hizmetlerin soyut olması",
+    "C": "Mevsimsel dalgalanma",
+    "D": "Talep tahmininin zor olması",
+    "E": "Dağıtım kanalının tersine işlemesi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Aşağıdakilerden hangisi sistematik personel seçim sürecinin aşama ve yöntemlerinden biridir?",
+   "options": {
+    "A": "Anket",
+    "B": "Kişisel karar",
+    "C": "Gözlem",
+    "D": "Biodata",
+    "E": "Talep tahmini"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Aşağıdakilerden hangisi otel işletmelerinde iş analizinin kullanım alanlarından biri __değildir__?",
+   "options": {
+    "A": "Personel değerleme ölçütlerinin belirlenmesi",
+    "B": "İşe yerleştirme",
+    "C": "İnsan kaynakları planlaması",
+    "D": "Yeni işgörenleri işe alıştırma",
+    "E": "Eğitilecek personelin belirlenmesi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Bir otel işletmesinde insan kaynağı gereksinimlerinin tanımlanmasını ve bu gereksinimleri karşılamaya yönelik planların yapılmasını içeren insan kaynakları işlevi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "İnsan kaynakları planlaması",
+    "B": "İşe alma",
+    "C": "İş analizi",
+    "D": "Performans değerleme",
+    "E": "Personel eğitimi"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Bir otel işletmesi işgörenine aylık olarak değişmez bir maaş ödemesi yapmakta, ayrıca satışlar belirli bir düzeyi geçtiğinde elde edilen gelirin bir kısmını işgörene ek olarak vermektedir.\n\nYukarıdaki örnekte, aşağıdaki ücret sistemlerinden hangileri kullanılmaktadır?",
+   "options": {
+    "A": "Sabit ücret-kar paylaşımı",
+    "B": "Kar paylaşımı-primli ücret",
+    "C": "Sabit ücret-primli ücret",
+    "D": "Kar paylaşımı-yüzde yöntemi",
+    "E": "Sabit ücret-yüzde yöntemi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Kuruluşun ihtiyaç duyduğu vasıflı, kararlı ve iyi motive edilmiş işgücünü elde etmesini ve korumasını sağlamayı amaçlaması, İKY’nin ulaşmak istediği hangi hedefle örtüşmektedir?",
+   "options": {
+    "A": "İnsan yönetimi",
+    "B": "Farklı ihtiyaçların karşılanması",
+    "C": "Bilgi yönetimi",
+    "D": "Ödül yönetimi",
+    "E": "Personel ilişkisi"
+   },
+   "answer": "A",
+   "cancelled": false
+  }
+ ]
+}

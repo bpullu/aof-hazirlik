@@ -1,0 +1,266 @@
+{
+ "header": "2023-2024 BAHAR ARA",
+ "key": "ABDEAECDDEBAEBCACDCB",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Turizm ürününü satın almaya istekli olduğu halde çeşitli nedenlerden (boş zamanın olmayışı, gelir yetersizliği vb.) satın alamayanların oluşturduğu talep aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Potansiyel talep",
+    "B": "Gerçek talep",
+    "C": "Çarpıtılmış talep",
+    "D": "Eksik talep",
+    "E": "Marjinal talep"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "İktisat biliminde birbiri yerine kullanılabilen mallara ne ad verilir?",
+   "options": {
+    "A": "Tamamlayıcı mal",
+    "B": "İkame mal",
+    "C": "Serbest mal",
+    "D": "Ekonomik mal",
+    "E": "Dayanıklı mal"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Turist deneyiminin genellikle doğaya dayalı faaliyetler, tarım, kırsal yaşam tarzı, olta balıkçılığı ve gezi ile bağlantılı geniş bir ürün yelpazesiyle ilişkili olan turizm faaliyeti aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Sağlık turizmi",
+    "B": "Ekoturizm",
+    "C": "Macera turizmi",
+    "D": "Kırsal turizm",
+    "E": "Şehir turizmi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Ekonomide kıt kaynakların toplum refahını maksimize edecek şekilde üretime koşulması ve üretilen mal ve hizmetlerin bireyler arasında adaletli olarak dağıtımının yapılması durumu ------- olarak adlandırılır.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "options": {
+    "A": "Ekonomik sistem",
+    "B": "Turizm ekonomisi",
+    "C": "Mübadele",
+    "D": "Kıtlık Kanunu",
+    "E": "Ekonomik etkinlik"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Talebinin gelir esnekliği sıfırla bir arasında olan turistik ürünlere ne ad verilir?",
+   "options": {
+    "A": "İhtiyaç malı",
+    "B": "Lüks mal",
+    "C": "Düşük mal",
+    "D": "İkincil mal",
+    "E": "Tamamlayıcı mal"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Aşağıdaki mal çiftlerinden hangisi birbirinin ikamesidir?",
+   "options": {
+    "A": "Otomobil - benzin",
+    "B": "Soba – kömür",
+    "C": "Gömlek - düğme",
+    "D": "Dolmakalem - mürekkep",
+    "E": "Tereyağı - margarin"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Aşağıdakilerden hangisi malların ihtiyaçları tatmin etme özelliğini ifade eder?",
+   "options": {
+    "A": "Değer",
+    "B": "Kıtlık",
+    "C": "Fayda",
+    "D": "Fiyat",
+    "E": "İhtiyaç"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Fiyat ne olursa olsun arz esnekliğinin değişmediği durumda arzın fiyat esnekliği değeri (E) aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "E = sonsuz",
+    "B": "E < 1",
+    "C": "E < 0",
+    "D": "E = 0",
+    "E": "E = 1"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Diğer faktörler sabit kalmak koşuluyla, arz edilen turistik ürün miktarı ile fiyat arasında pozitif bir ilişkinin olması durumuna ne ad verilir?",
+   "options": {
+    "A": "Ekonomik davranış kanunu",
+    "B": "Artan verimler kanunu",
+    "C": "Azalan fayda kanunu",
+    "D": "Arz kanunu",
+    "E": "Kâr maksimizasyonu kanunu"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Aşağıdakilerden hangisi turizm talebini etkileyen sosyal faktörlerden biridir?",
+   "options": {
+    "A": "Tanıtım",
+    "B": "Uzaklık",
+    "C": "İmaj",
+    "D": "Nüfus",
+    "E": "Kentleşme düzeyi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Aşağıdakilerden hangisi turizmin olumsuz makroekonomik etkilerinden biri __değildir__?",
+   "options": {
+    "A": "Enflasyonist etki",
+    "B": "Gelir etkisi",
+    "C": "İthalat etkisi",
+    "D": "Fırsat maliyeti etkisi",
+    "E": "Yabancı işgücü etkisi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Bir ekonomide turizm sektörüne yatırım yaparak karşılığında sanayi sektörüne yatırım yapmaktan vazgeçmek ve sanayi üretiminden elde edilecek geliri kaybetmek aşağıdakilerden hangisi ile ifade edilir?",
+   "options": {
+    "A": "Fırsat maliyeti",
+    "B": "Marjinal maliyet",
+    "C": "Üretici dengesi",
+    "D": "Kâr maksimizasyonu",
+    "E": "Arz esnekliği"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Aşağıdakilerden hangisi bir otel işletmesinin turistik ürün üretim faaliyetine ilişkin olarak, firma sahipleri dışında kaynaklarını kullandığı kişi veya firmalara yaptığı doğrudan ödemeleri ifade eder?",
+   "options": {
+    "A": "Dışsal maliyetler",
+    "B": "Toplam maliyet",
+    "C": "Örtük maliyetler",
+    "D": "Sosyal maliyet",
+    "E": "Açık maliyetler"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Bir ekonomide yurt içinden ve dışından sağlanan üretim girdi (enerji) ve hammadde fiyatları ile emek piyasasındaki işgücü ücretlerinin artması sonucu maliyetlerin yükselmesi ve üretimin kârlılığının azalması nedeniyle, cari fiyat seviyesinde toplam arzın azalarak toplam talebin altına düşmesi sonucu ortaya çıkan sürekli fiyat artışlarına ne ad verilir?",
+   "options": {
+    "A": "Talep enflasyonu",
+    "B": "Arz enflasyonu",
+    "C": "Yapısal enflasyon",
+    "D": "Hiperenflasyon",
+    "E": "Stagflasyon"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Bir ülkede üretimin ve kişi başına düşen gelirin artırılmasının yanında ekonomik, sosyal ve kültürel yapının da değiştirilmesi ve yenileştirilmesi sürecine ad verilir?",
+   "options": {
+    "A": "İnsani gelişim indeksi",
+    "B": "Ekonomik daralma",
+    "C": "Ekonomik kalkınma",
+    "D": "Mikro büyüme",
+    "E": "Refah ekonomisi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "I. Üretim yöntemi\nII. Gelir yöntemi\nIII. Yatırım yöntemi\nIV. Tasarruf yöntemi\n\nYukarıdakilerden hangisi/hangileri bir ekonomide millî gelir hesaplama yöntemlerindendir?",
+   "options": {
+    "A": "I ve II",
+    "B": "II ve IV",
+    "C": "III ve IV",
+    "D": "I, III ve IV",
+    "E": "II, III ve IV"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Bütçe doğrusuyla ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Tüketicinin iki mal veya hizmete ilişkin farklı bileşimleri tercih etmesine olanak tanıyan sınır eğrisidir.",
+    "B": "Tüketicinin, bütün gelirini harcaması koşuluyla, satın alabileceği mal veya hizmet bileşimlerinin geometrik yerini ifade eder.",
+    "C": "Bütçe doğrusunun eğimi malların üretim miktarının oranına denktir.",
+    "D": "Mallardan birinin fiyatında meydana gelecek bir değişme bütçe doğrusunun ayaklarından birini kaydırır.",
+    "E": "Tüketicinin gelirinde meydana gelecek bir artış bütçe doğrusunun eğimini etkilemese de bütçe doğrusunu sağa doğru kaydırır."
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Kâr maksimizasyonu kuralı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Ortalama Gelir (AR) = Ortalama Maliyet (AC)",
+    "B": "Toplam Gelir (TR) = Toplam Maliyet (TC)",
+    "C": "Ortalama Maliyet (AC) = Marjinal Maliyet (MC)",
+    "D": "Marjinal Gelir (MR) = Marjinal Maliyet (MC)",
+    "E": "Marjinal Gelir (MR) = Ortalama Gelir (AR)"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Üretimde kullanılan bir birim değişken faktöre isabet eden üretim miktarına ne ad verilir?",
+   "options": {
+    "A": "Stoklanan ürün",
+    "B": "Üretim fonksiyonu",
+    "C": "Ortalama ürün",
+    "D": "Marjinal ürün",
+    "E": "Toplam ürün"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Bir turizm işletmesinin turistik ürün üretimini bir birim arttırması durumunda toplam maliyette meydana gelen değişmeye ne ad verilir?",
+   "options": {
+    "A": "Ortalama sabit maliyet",
+    "B": "Marjinal maliyet",
+    "C": "Ekonomik maliyet",
+    "D": "Örtülü maliyet",
+    "E": "Toplam değişken maliyet"
+   },
+   "answer": "B",
+   "cancelled": false
+  }
+ ]
+}

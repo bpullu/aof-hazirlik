@@ -1,0 +1,287 @@
+{
+  "id": "2025-2026-guz-ara",
+  "courseId": "turizm-ekonomisi",
+  "title": "2025-2026 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Girişimcinin üretim faktörlerini bir araya getirmek suretiyle gerçekleştirdiği üretim sonucunda elde ettiği paya ne ad verilir?",
+      "options": {
+        "A": "Ücret",
+        "B": "Faiz",
+        "C": "Kâr",
+        "D": "Rant",
+        "E": "Etkinlik"
+      },
+      "answer": "C",
+      "explanation": "Üretim faktörlerinin getirileri: **emek → ücret**, **sermaye → faiz**, **toprak (doğal kaynak) → rant**, **girişimci → kâr**.\n\nGirişimcinin üretim faktörlerini bir araya getirerek elde ettiği pay **kârdır**.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Belirli bir bölgede arz edilen turizm ürünü hakkında yeterli bilgisi olmayan ve bilgilendirildiğinde satın alabileceklerin oluşturduğu talebe ne ad verilir?",
+      "options": {
+        "A": "Potansiyel talep",
+        "B": "Gerçek talep",
+        "C": "Çarpıtılmış talep",
+        "D": "Toplam talep",
+        "E": "Turizm ürünü"
+      },
+      "answer": "C",
+      "explanation": "**Çarpıtılmış talep**: bölgede sunulan turizm ürünü hakkında **yeterli bilgisi olmayan**, ancak **bilgilendirildiğinde** satın alabilecek kişilerin oluşturduğu taleptir.\n\n**Potansiyel talep** ise istekli olduğu hâlde zaman/gelir yetersizliği gibi nedenlerle satın alamayanların talebidir; **gerçek talep** fiilen turizme katılanlardır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "------- insanların daimî olarak ikamet ettikleri yerlerden, geçici sürelerle, gezmek, görmek, dinlenmek, eğlenmek vb. amaçlarla yaptıkları seyahatlerdir.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+      "options": {
+        "A": "Turizm",
+        "B": "Konaklama",
+        "C": "Hizmet",
+        "D": "Ticaret",
+        "E": "Lojistik"
+      },
+      "answer": "A",
+      "explanation": "**Turizm**: insanların sürekli yaşadıkları yerlerden **geçici süreyle**, gezmek, görmek, dinlenmek, eğlenmek gibi amaçlarla yaptıkları seyahatler ve bu seyahatlerden doğan olaylardır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Aşağıdakilerden hangisi turizm talebinin özelliklerinden biri **__değildir__**?",
+      "options": {
+        "A": "Bireysel gelirin harcanabilir kısmının düşük olması",
+        "B": "İnsanların bulunduğu yerden ayrılma isteği",
+        "C": "İklim, coğrafya, manzara gibi çevresel faktörler",
+        "D": "Ekonomideki mali, siyasi, sosyal faktörler",
+        "E": "Reel faiz oranı"
+      },
+      "answer": "A",
+      "explanation": "Turizm talebini etkileyen özellikler arasında insanların bulundukları yerden ayrılma isteği, iklim ve coğrafya gibi çevresel faktörler, ekonomik-siyasi-sosyal faktörler ve faiz oranları sayılır.\n\n\"Bireysel gelirin harcanabilir kısmının **düşük** olması\" turizm talebinin bir özelliği değildir; turizm talebi aksine **harcanabilir gelirin yüksek** olmasıyla artar.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Aşağıdakilerden hangisi fiziksel, zihinsel, duygusal, mesleki, entelektüel ve ruhsal gibi insan yaşamının tüm ana bileşenlerini iyileştirmeyi ve dengelemeyi amaçlayan turizm türü olarak kabul edilir?",
+      "options": {
+        "A": "Kırsal turizm",
+        "B": "Gastronomi turizmi",
+        "C": "Medikal turizm",
+        "D": "Macera turizmi",
+        "E": "Wellness turizmi"
+      },
+      "answer": "E",
+      "explanation": "**Wellness (esenlik) turizmi**: fiziksel, zihinsel, duygusal, mesleki, entelektüel ve ruhsal gibi yaşamın tüm bileşenlerini **iyileştirmeyi ve dengelemeyi** amaçlar (spa, yoga, meditasyon vb.).\n\n**Medikal turizm** ise bir hastalığın tedavisi için yapılan seyahattir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Kıt kaynakların etkin kullanımını sağlamaya çalışan bilim dalı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Lojistik",
+        "B": "İktisat",
+        "C": "Finans",
+        "D": "Maliye",
+        "E": "İşletme"
+      },
+      "answer": "B",
+      "explanation": "**İktisat (ekonomi)**: sınırsız ihtiyaçlar karşısında **kıt kaynakların etkin kullanımını** inceleyen bilim dalıdır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Miktardaki nispi değişim fiyattaki nispi değişimden daha küçük olması durumunda arz esnekliği aşağıdakilerden hangisi ile ifade edilir?",
+      "options": {
+        "A": "Es=1",
+        "B": "Es = ∞",
+        "C": "Es=0",
+        "D": "Es>1",
+        "E": "Es<1"
+      },
+      "answer": "E",
+      "explanation": "Miktardaki yüzde değişim fiyattaki yüzde değişimden **küçükse** arz **inelastiktir (esnek değildir)** ve **Es < 1**'dir.\n\nEs > 1 esnek arz, Es = 1 birim esnek, Es = 0 tam inelastik, Es = ∞ tam esnek arzdır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Hedef pazarlama karmasının çekirdeğini temsil eden ve genel bir ziyaretçi oluşturan doğal, kültürel ve insan yapımı kaynaklar, turistik yerler, tesisler, hizmetler ve faaliyetler gibi belirli bir ilgi merkezi etrafında somut ve somut olmayan unsurların bir bileşene ne ad verilir?",
+      "options": {
+        "A": "Turizm hizmeti",
+        "B": "Turizm pazarlaması",
+        "C": "Turizm ürünü",
+        "D": "Turizm planlaması",
+        "E": "Turizm yatırımı"
+      },
+      "answer": "C",
+      "explanation": "Dünya Turizm Örgütü'ne göre **turizm ürünü**; doğal, kültürel ve insan yapımı kaynaklar, turistik yerler, tesisler, hizmetler ve faaliyetler gibi **somut ve somut olmayan unsurların** bir ilgi merkezi etrafındaki bileşimidir. Hedef pazarlama karmasının çekirdeğini oluşturur.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Aşağıdakilerden hangisi turizm talebini etkileyen sosyal faktörlerden biridir?",
+      "options": {
+        "A": "Döviz kurları",
+        "B": "Gelir dağılımı",
+        "C": "Reklam",
+        "D": "İmaj",
+        "E": "Meslek"
+      },
+      "answer": "E",
+      "explanation": "Turizm talebini etkileyen faktörler gruplanır:\n• **Ekonomik:** gelir, gelir dağılımı, fiyatlar, döviz kurları, faiz\n• **Sosyal:** kentleşme düzeyi, meslek, kültür, eğitim, zevk ve tercihler\n• **Pazarlama/psikolojik:** reklam, tanıtım, imaj\n• **Fiziksel/coğrafi:** uzaklık, iklim, ulaşım\n\nSeçeneklerdeki sosyal faktör **meslektir**; döviz kurları ve gelir dağılımı ekonomik, reklam ve imaj pazarlama faktörüdür.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Fiyat ne olursa olsun arz esnekliğinin değişmediği durumda arzın fiyat esnekliği değeri (E) aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "E = 0",
+        "B": "E < 0",
+        "C": "E < 1",
+        "D": "E = sonsuz",
+        "E": "E = 1"
+      },
+      "answer": "A",
+      "explanation": "Fiyat ne olursa olsun arz edilen miktar değişmiyorsa arz **tam inelastiktir** ve arzın fiyat esnekliği **E = 0**'dır; arz eğrisi dikey bir doğrudur.\n\nE = ∞ tam elastik (yatay arz), E = 1 birim esnek arzdır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Bütçe doğrusuyla ilgili aşağıdaki ifadelerden hangisi **__yanlıştır__**?",
+      "options": {
+        "A": "Bütçe doğrusunun eğimi malların üretim miktarının oranına denktir.",
+        "B": "Tüketicinin iki mal veya hizmete ilişkin farklı bileşimleri tercih etmesine olanak tanıyan sınır eğrisidir.",
+        "C": "Tüketicinin, bütün gelirini harcaması koşuluyla, satın alabileceği mal veya hizmet bileşimlerinin geometrik yerini ifade eder.",
+        "D": "Tüketicinin gelirinde meydana gelecek bir artış bütçe doğrusunun eğimini etkilemese de bütçe doğrusunu sağa doğru kaydırır.",
+        "E": "Mallardan birinin fiyatında meydana gelecek bir değişme bütçe doğrusunun ayaklarından birini kaydırır."
+      },
+      "answer": "A",
+      "explanation": "**Bütçe doğrusu**: tüketicinin **tüm gelirini harcadığında** satın alabileceği mal bileşimlerinin geometrik yeridir. Eğimi **malların fiyatlarının oranına** (Px / Py) eşittir.\n\nBu yüzden \"eğim malların **üretim miktarının** oranına denktir\" ifadesi **yanlıştır**. Bir malın fiyatı değişince doğrunun bir ucu kayar; gelir artarsa doğru eğimi değişmeden sağa kayar.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Azalan Marjinal Fayda Kanunu teorisi aşağıdaki hangi iktisatçıya aittir?",
+      "options": {
+        "A": "Adam Smith",
+        "B": "Alfred Marshall",
+        "C": "James Mill",
+        "D": "John Maynard Keynes",
+        "E": "Nicholas Kaldor"
+      },
+      "answer": "B",
+      "explanation": "Ders kitabında **azalan marjinal fayda** ilkesi **Alfred Marshall** ile ilişkilendirilir.\n\nBu ilkeye göre bir maldan tüketilen her ek birimin sağladığı ek fayda giderek azalır. (İlkenin ilk formülasyonu Gossen'e de atfedilir, ancak sınavda beklenen cevap Marshall'dır.)",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Genişleme ve daralma gibi ekonomik dalgalanma dönemlerinde ortaya çıkan işsizlik türüne ne ad verilir?",
+      "options": {
+        "A": "Yapısal işsizlik",
+        "B": "Mevsimsel işsizlik",
+        "C": "Konjonktürel işsizlik",
+        "D": "Gizli işsizlik",
+        "E": "Friksiyonel işsizlik"
+      },
+      "answer": "C",
+      "explanation": "**Konjonktürel işsizlik**: ekonominin **genişleme ve daralma** dönemlerine (iş çevrimlerine) bağlı olarak ortaya çıkan işsizliktir; özellikle durgunluk dönemlerinde artar.\n\nYapısal işsizlik teknoloji/ekonomik yapı değişiminden, mevsimsel işsizlik mevsim koşullarından kaynaklanır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Bir turizm destinasyonunda yaşayanların yararlandıkları enerji, ulaştırma, su ve kanalizasyon sistemi, otoparklar, spor tesisleri, kongre ve kültür merkezleri, haberleşme sistemlerine ne ad verilir?",
+      "options": {
+        "A": "Finansal yatırım",
+        "B": "Fiziksel altyapı",
+        "C": "Haberleşme altyapısı",
+        "D": "Dolaylı yatırım",
+        "E": "Doğrudan yatırım"
+      },
+      "answer": "B",
+      "explanation": "**Fiziksel altyapı**: bir destinasyonda yaşayanların ve turistlerin yararlandığı **enerji, ulaştırma, su ve kanalizasyon, otopark, spor tesisleri, kongre-kültür merkezleri ve haberleşme** sistemleridir.\n\nOteller, restoranlar gibi turizme özgü tesisler ise **üst yapıdır**.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Bir mal veya hizmetin her ilave biriminden daha az fayda elde edilmesi durumuna ne ad verilir?",
+      "options": {
+        "A": "Artan marjinal fayda",
+        "B": "Sabit fayda",
+        "C": "Marjinal fayda",
+        "D": "Azalan marjinal fayda",
+        "E": "Toplam fayda"
+      },
+      "answer": "D",
+      "explanation": "**Azalan marjinal fayda**: bir maldan tüketilen **her ek birimin sağladığı ek fayda bir öncekinden azdır**. Örneğin susadığınızda ilk bardak su çok, üçüncü bardak daha az fayda sağlar.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "“Dış ticaret gelir ve giderleri” Ödemeler dengesi Bilançosunun aşağıdaki hangi kaleminde yer alır?",
+      "options": {
+        "A": "Sermaye hareketleri",
+        "B": "Dış ticaret dengesi",
+        "C": "Doğrudan yatırım",
+        "D": "Hizmetler",
+        "E": "Portföy yatırımları"
+      },
+      "answer": "D",
+      "explanation": "Ders kitabına göre \"dış ticaret gelir ve giderleri\", ödemeler dengesinde cari işlemler hesabının **hizmetler** kalemi altında yer alır.\n\nHizmetler (görünmeyen kalemler) turizm, taşımacılık, sigorta, faiz gelir ve giderleri gibi fiziksel mal hareketi içermeyen işlemleri kapsar.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Aşağıdakilerden hangisi turizmin olumsuz makro ekonomik etkileri arasında **__yer almaz__**?",
+      "options": {
+        "A": "Enflasyonist etki",
+        "B": "Deflasyonist etki",
+        "C": "İthalat etkisi",
+        "D": "Fırsat maliyeti etkisi",
+        "E": "Yabancı işgücü etkisi"
+      },
+      "answer": "B",
+      "explanation": "Turizmin **olumsuz makroekonomik etkileri**: **enflasyonist etki**, **ithalat etkisi** (turistlerin talep ettiği ithal mallar), **fırsat maliyeti etkisi** ve **yabancı işgücü etkisi**.\n\n**Deflasyonist etki** bu listede yer almaz; turizm talebi fiyatları düşürmez, aksine yükseltme (enflasyonist) eğilimindedir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Bir malın çok sayıda alıcı ve satıcısının olduğu piyasa türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Oligopol",
+        "B": "Monopollü rekabet",
+        "C": "Monopol",
+        "D": "Monopson",
+        "E": "Tam rekabet"
+      },
+      "answer": "E",
+      "explanation": "**Tam rekabet piyasası**: **çok sayıda alıcı ve satıcının** bulunduğu, ürünün homojen olduğu, giriş-çıkışın serbest olduğu piyasadır; hiçbir firma tek başına fiyatı etkileyemez.\n\nMonopolde tek satıcı, oligopolde az sayıda satıcı, monopsonda tek alıcı vardır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Üretim olsa da olmasa da işletmenin katlanmak zorunda kaldığı maliyet aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ortalama toplam maliyet",
+        "B": "Marjinal maliyet",
+        "C": "Ortalama değişken maliyet",
+        "D": "Toplam sabit maliyet",
+        "E": "Ortalama sabit maliyet"
+      },
+      "answer": "D",
+      "explanation": "**Toplam sabit maliyet (TFC)**: üretim miktarından bağımsızdır; **üretim yapılsa da yapılmasa da** katlanılır (kira, sigorta, amortisman).\n\nDeğişken maliyet ise üretim miktarına bağlı olarak değişir (hammadde, enerji).",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Aşağıdakilerden hangisi turizmin olumsuz makroekonomik etkilerinden biridir?",
+      "options": {
+        "A": "Fiziksel üst yapı etkisi",
+        "B": "Kurumsal altyapıya etkisi",
+        "C": "Fiziksel altyapı etkisi",
+        "D": "Yabancı işgücü etkisi",
+        "E": "İstihdam etkisi"
+      },
+      "answer": "D",
+      "explanation": "Turizmin **olumsuz makroekonomik etkileri**: **enflasyonist etki**, **ithalat etkisi** (turistlerin talep ettiği ithal mallar), **fırsat maliyeti etkisi** ve **yabancı işgücü etkisi**.\n\nSeçeneklerden **yabancı işgücü etkisi** olumsuzdur. Fiziksel alt/üst yapı, kurumsal altyapı ve istihdam etkileri ise olumludur.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

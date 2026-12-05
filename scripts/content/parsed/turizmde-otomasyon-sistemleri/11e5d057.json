@@ -1,0 +1,266 @@
+{
+ "header": "2023-2024 GÜZ ARA",
+ "key": "DBACBAECEADEBDCCDABE",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdakilerden hangisi otel yönetim sistemlerinin temel amaçları arasında __sayılamaz__?",
+   "options": {
+    "A": "Yönetime zamanında ve kapsamlı rapor sunmak",
+    "B": "Gerekli olmayan kaynak dokümanlarının ve bilgi-işlem süreçlerinin sayısını azaltmak",
+    "C": "Otelin müşteri hizmetlerinin geliştirilmesi ve genişletilmesine katkıda bulunmak",
+    "D": "Tüketiceye, müşteri döngüsünü daha iyi izleme ve denetleme imkânı sağlamak",
+    "E": "Faaliyetler üzerinde daha iyi bir denetim sağlamak"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Aşağıdakilerden hangisi akıllı sistemlerin hizmet kalitesine etki eden boyutlarından biridir?",
+   "options": {
+    "A": "İklimlendirme",
+    "B": "Somutlaştırma",
+    "C": "Sadakat",
+    "D": "Kaynak",
+    "E": "Sorumluluk"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Ekonomik ve toplumsal yaşamda değişim dalgası olarak, entelektüel sermayenin fiziksel kaynakların önüne geçtiği, teknolojinin bilginin üretimi ve paylaşılması amacıyla kullanıldığı dönemdeki topluma ne ad verilir?",
+   "options": {
+    "A": "Bilgi toplumu",
+    "B": "Tarım toplumu",
+    "C": "Teknoloji toplumu",
+    "D": "İnternet toplumu",
+    "E": "Sanayi toplumu"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Müşterilere yönelik gerçekleştirilmesi gereken özel uygulamalar hakkında departmanlar arası iletişimin sağlanması amacıyla listeler hazırlanması işine ne ad verilir?",
+   "options": {
+    "A": "Ön kasa işlemleri",
+    "B": "Muhasebe işlemleri",
+    "C": "Takip işlemleri",
+    "D": "Destek işlemler",
+    "E": "Gün sonu işlemleri"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "İşletmeler için sorun çözme ve karar almada ihtiyaç duyulan bilgileri sağlayan sisteme ne ad verilir?",
+   "options": {
+    "A": "Muhasebe bilgi sistemi",
+    "B": "Yönetim bilgi sistemi",
+    "C": "Pazarlama bilgi sistemi",
+    "D": "Analiz bilgi sistemi",
+    "E": "Maliyet bilgi sistemi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Aşağıdakilerden hangisi satış noktasında kullanılan bilgi teknolojileri ile gerçekleştirilen uygulamalardan biri __değildir__?",
+   "options": {
+    "A": "Personel performansını belirleyebilme",
+    "B": "Stoklarda barkod kullanabilme",
+    "C": "Kasa takibi ve stok kontrol ile bağlantı sağlama",
+    "D": "Misafirlerin harcamalarındaki limitleri kontrol edebilme",
+    "E": "Otomatik adisyon basarak bedeli oda hesaplarına aktarabilme"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Konaklama işletmelerinin ve konaklama hizmeti veren diğer tür kuruluşların bünyesindeki yönetim süreçlerinin yürütülmesinde faydalanılan yazılımlara ne ad verilir?",
+   "options": {
+    "A": "Bilgi teknolojileri",
+    "B": "Faaliyet yönetimi",
+    "C": "Rapor yönetimi",
+    "D": "Kurumsal kaynak planlama",
+    "E": "Otel yönetim sistemi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Aşağıdakilerden hangisi satışla başlayıp tahsilatla biten hasılat döngüsü kapsamında kullanılan belgeler arasında __sayılamaz__?",
+   "options": {
+    "A": "Onaylı fiyat listesi",
+    "B": "Aylık müşteri borç raporu",
+    "C": "Pazarlama Listesi",
+    "D": "Özet satış raporu",
+    "E": "Satış faturası"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Bilgi ekonomisinin, işe yaramayan araçların, süreçlerin yaratıcılık kullanılarak yeniden çözümlenmesi gerekliliğini ifade eden özelliği aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Üret-Tüketici",
+    "B": "Yakınlaşma",
+    "C": "Bütünleşme",
+    "D": "Sanallaşma",
+    "E": "Yenilikçilik"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Müşteri tüketim tercihlerine ilişkin bilgilerin, garson, barmen gibi yiyecek içecek sunumu yapan personele iletilmesini sağlayan uygulamalara ne ad verilir?",
+   "options": {
+    "A": "Garson Asistanları",
+    "B": "Akıllı şefler",
+    "C": "Müşteri Kartları",
+    "D": "Kalite Geliştiriciler",
+    "E": "Akıllı Kiosklar"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "I. Organizasyonun tarihi\nII. Konaklama gün sayısı\nIII. Masa planı\nIV. Organizasyonun akış programı\n\nYukarıdakilerden hangileri bir banket organizasyonu anlaşma aşamasında işletmenin kullandığı yönetim yazılım sistemine girilmesi gereken bilgilerdendir?",
+   "options": {
+    "A": "I ve II",
+    "B": "II ve III",
+    "C": "II, III ve IV",
+    "D": "I, III ve IV",
+    "E": "I, II, III ve IV"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Aşağıdakilerden hangisi yiyecek içecek ve eğlence yönetim sistemlerinden biri __değildir__?",
+   "options": {
+    "A": "Satın alma, tedarik zinciri ve stok yönetim sistemleri",
+    "B": "Satış noktaları yönetim sistemleri",
+    "C": "Etkinlik, toplantı ve banket yönetim sistemleri",
+    "D": "SPA, spor vb. merkezler için geliştirilen yönetim sistemleri",
+    "E": "Kat hizmetleri yönetim sistemleri"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Aşağıdakilerden hangisi Otello Hospitality ERP kapsamında gerçekleştirilebilecek ana işlemlerden biri __değildir__?",
+   "options": {
+    "A": "Giriş-çıkış işlemleri",
+    "B": "Paket tur işlemleri",
+    "C": "Emniyet kimlik bildirimi",
+    "D": "Kayıp-bulundu takibi",
+    "E": "Gün sonu işlemleri"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "I. Satın alma emri\nII. Mahsup fişi\nIII. Kredi kullanım oranı\nIV. Çek kayıtları\n\nYukarıdakilerden hangileri harcama döngüsünün işleyişi sırasında kullanılan belgelerdendir?",
+   "options": {
+    "A": "I ve II",
+    "B": "II ve III",
+    "C": "III ve IV",
+    "D": "I, II ve IV",
+    "E": "II, III ve IV"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Aşağıdakilerden hangisi bilgi teknolojilerinin şimdiki ulaştığı noktaları temsil eden kavramlar arasında __değerlendirilemez__?",
+   "options": {
+    "A": "Bulut bilişim",
+    "B": "Nesnelerin interneti",
+    "C": "Kaydi para",
+    "D": "Yapay zekâ",
+    "E": "Arttırılmış gerçeklik"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Aşağıdakilerden hangisi bilgisayar sisteminde __temel__ olarak bulunan birimler arasında __sayılamaz__?",
+   "options": {
+    "A": "Çıkış birimleri",
+    "B": "Merkezi işlem birimi",
+    "C": "Kopyalama birimi",
+    "D": "Giriş birimleri",
+    "E": "İletişim birimleri"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Artan rekabet koşulları altında günümüzün en değerli üretim faktörü aşağıdakilerden hangisi kabul edilir?",
+   "options": {
+    "A": "Toprak",
+    "B": "İnsan kaynağı",
+    "C": "Sermaye",
+    "D": "Bilgi",
+    "E": "Girişimci"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Tüm konaklama yönetim sistemi içerisinde yer alan raporların ve grafik teknolojilerinin yürütüldüğü modül aşağıdakilerden hangisiyle ifade edilmektedir?",
+   "options": {
+    "A": "İş zekâsı modülü",
+    "B": "CRM modülü",
+    "C": "Sadakat yönetimi modülü",
+    "D": "Muhasebe modülü",
+    "E": "Demirbaş yönetimi"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Şirketin müşteri ve tedarikçileri ile arasında geçen tüm işlemlerin toplandığı hesap aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Muhasebe bilgi sistemi",
+    "B": "Cari hesap",
+    "C": "Yönetim bilgi sistemi",
+    "D": "Yevmiye maddeleri",
+    "E": "Gelir döngüsü"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "------- , işletmenin misyon ve vizyonunu gerçekleştirebilmek için çalışanlar ve yöneticiler tarafından sahip olunan ya da geliştirilen entelektüel sermayenin yönetimini ifade eder.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "Veri yönetimi",
+    "B": "Pazarlama yönetimi",
+    "C": "İşletme yönetimi",
+    "D": "Bilgi yönetimi",
+    "E": "Üstbilgi yönetimi"
+   },
+   "answer": "E",
+   "cancelled": false
+  }
+ ]
+}

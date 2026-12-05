@@ -1,0 +1,266 @@
+{
+ "header": "2025-2026 GÜZ ARA",
+ "key": "CCDBBCADBEADADEAEEBC",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdakilerden hangisi \"Turizm Tesislerinin Niteliklerine İlişkin Yönetmeliği\"ne göre, turizm tesisleri sınıflandırmasında konaklama işletmeleri kapsamında yer alır?",
+   "options": {
+    "A": "Kongre ve sergi merkezi",
+    "B": "Gastronomi tesisi",
+    "C": "Butik otel",
+    "D": "Personel eğitim tesisi",
+    "E": "Mola noktası"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Osmanlı İmparatorluğu döneminde İstanbul'da kurulan __ilk__ otel aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Hilton",
+    "B": "TURBAN",
+    "C": "Pera Palas",
+    "D": "Divan",
+    "E": "Abant Oteli"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Aşağıdakilerden hangisi 900'lü yılların sonlarında Orta Asya'da han ve kervansarayların __ilk__ ortaya çıkma amaçlarından biri __değildir__?",
+   "options": {
+    "A": "Askerlerin korunması",
+    "B": "Askerlerin yeme-içmesi",
+    "C": "Fetih sırasında atların bakımı",
+    "D": "Yeni kültürlerin keşfedilmesi",
+    "E": "Askerlerin barınması"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Konaklama işletmeleri, bireylerin ikamet ettiği yerler dışında yaptıkları seyahatlerde birincil olarak \"-------\" olmak üzere işlevlerine göre yeme-içme, eğlenme, spor yapma gibi faaliyetlerini gerçekleştirdikleri ticari işletmelerdir.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "options": {
+    "A": "Alışveriş",
+    "B": "Konaklama",
+    "C": "Rekreasyon",
+    "D": "Eğitim",
+    "E": "Animasyon"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Aşağıdakilerden hangisi konaklama işletmelerinin yapısal özelliklerinden biri __değildir__?",
+   "options": {
+    "A": "Bulunduğu bölgeye ve işlevlerine göre iklimsel talep farklılığından etkilenmektedir.",
+    "B": "Sermaye, kâr ve riski az olan işletmelerdir.",
+    "C": "Hizmet, hizmeti verenden, müşteriden ve mevcut durumdan kaynaklı değişkenlik göstermektedir.",
+    "D": "Hizmet sürecine müşteriler katılım göstermektedir.",
+    "E": "Üretim ve hizmet süreci, içe içe ve eş zamanlı olarak gerçekleşmektedir."
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Örgütlerde aynı amaca hizmet eden faaliyetlerin bir plana bağlı olarak bir yönetici tarafından yürütülmesi hangi örgütleme ilkesini ifade eder?",
+   "options": {
+    "A": "Disiplin ilkesi",
+    "B": "Genel çıkarların üstünlüğü ilkesi",
+    "C": "Yönetim birliği ilkesi",
+    "D": "Hiyerarşi ilkesi",
+    "E": "Düzen ilkesi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Aşağıdakilerden hangisi yöneticinin işletmenin finansal performansı ile ilgili sorumluluklarından biridir?",
+   "options": {
+    "A": "İşletmede toplam getiriyi ve kârlılığı artırmak",
+    "B": "Çalışanların koşullarını iyileştirmek",
+    "C": "Müşteri memnuniyeti sağlamak için diğer şefleri harekete geçirmek",
+    "D": "Müşterilerin işletmeyi tekrar tercih etmelerini sağlamak",
+    "E": "Tesiste rutin bakımların yapılmasını sağlamak"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Yöneticinin iyileştirici projelere girme ve yeni fikirleri ortaya çıkarma faaliyetleri aşağıdaki hangi grup ve rolün içinde yer alır?",
+   "options": {
+    "A": "Anlaşmazlık Çözme - Karar Almaya İlişkin Rol",
+    "B": "Sözcülük-Bilgi Sağlama Rolü",
+    "C": "Kontrol-Bilgi Sağlama Rolü",
+    "D": "Girişimci-Karar Almaya İlişkin Rol",
+    "E": "Lider-Bireylerarası Roller"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Aşağıdakilerden hangisi yönetim işlevleri sürecinin sonunda elde edilen performanslardan biridir?",
+   "options": {
+    "A": "Emek",
+    "B": "Verimlilik",
+    "C": "Bilgi",
+    "D": "Teknoloji",
+    "E": "Sermaye"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Aşağıdakilerden hangisi denetim faaliyetlerinin araçlarından biridir?",
+   "options": {
+    "A": "Ödüllendirme gücü",
+    "B": "Merkezileşme derecesi",
+    "C": "Biçimleşme",
+    "D": "Çapraşıklık derecesi",
+    "E": "Finansal denetim"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "İskandinav ülkelerinden yüksek gelir düzeyine mensup turistleri kendisine çekmek için pazarlama çabalarına girişen bir konaklama işletmesi, pazarı bölümlendirmede hangi kriterleri kullanmış olmaktadır?",
+   "options": {
+    "A": "Coğrafi-Demografik",
+    "B": "Coğrafi-Davranışçı",
+    "C": "Psikografik-Davranışçı",
+    "D": "Psikografik-Coğrafi",
+    "E": "Demografik-Davranışçı"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Konaklama işletmelerinin pazarlanmasında medya ve seyahat profesyonellerinin işletmeye davet edilerek farkındalığın artırılmasını ve ilgi yaratılmasını sağlayan teknik aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Haber bültenleri",
+    "B": "Konuşmalar",
+    "C": "Bülten panoları",
+    "D": "Açık işletme turları",
+    "E": "Kamusal görünümler"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Aşağıdakilerden hangisi pazarlama departmanının görevlerinden biri __değildir__?",
+   "options": {
+    "A": "İş gücü devir hızını düşürmek",
+    "B": "Tutundurma faaliyetleri ile pazar payını artırmak",
+    "C": "Fikir mal ve hizmetlerinin tanıtımını ve dağıtımını yapmak",
+    "D": "Mal ve hizmetleri değiştirmek",
+    "E": "Pazarlama programlarını planlamak"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Aşağıdakilerden hangisi konaklama işletmelerinde iç pazarlama kapsamında personele yönelik hedeflenen konulardan biri __değildir__?",
+   "options": {
+    "A": "Ekip olarak çalışmak",
+    "B": "Hizmet kültürü yaratmak",
+    "C": "Motivasyonu sağlamak",
+    "D": "Kârlılığı artırmak",
+    "E": "Ödüllendirmek"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Satışçılar ve pazarlamacıların düşünce yapıları karşılaştırıldığında, aşağıdakilerden hangisi pazarlamacıların düşünce yapısına __daha__ uygun bir ifadedir?",
+   "options": {
+    "A": "Satış miktarını önemsemek",
+    "B": "Bireysel müşterilere yönelmek",
+    "C": "İşin kısa dönemli sonuçlarına odaklanmak",
+    "D": "Sahada çalışmak",
+    "E": "Kârlılığı planlayıp pazar bölümlerine yönelmek"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Konaklama işletmelerinin personel seçiminde kullandığı sistematik seçim süreci yöntemlerinden __enfazla__ rağbet gören yöntem aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Görüşme (Mülakat)",
+    "B": "Test (Sınav)",
+    "C": "Biodata",
+    "D": "Referanslar",
+    "E": "Psikodrama"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Aşağıdakilerden hangisi konaklama işletmesinin yürüttüğü eğitim çalışmaları sonucunda ekonomik amaçlarına ulaştığını gösterir?",
+   "options": {
+    "A": "Yaratıcılıkta gelişme",
+    "B": "İşgücü piyasasında değer artışı",
+    "C": "Terfi olanakları",
+    "D": "Moral ve özgüvende yükselme",
+    "E": "Harcanan malzemede azalma"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Aşağıdakilerden hangisi turizm ve ağırlama endüstrisinde çalışan personele dair olumsuzluklardan biri __değildir__?",
+   "options": {
+    "A": "Gayriresmî işe alım yöntemleri",
+    "B": "Genellikle düşük ücretli olmaları",
+    "C": "Sendikal varlığın yetersizliği",
+    "D": "Mesai sisteminden kaynaklanan zorlu çalışma saatleri",
+    "E": "Mevsimlik istihdamın azlığı"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Bir otel işletmesinde insan kaynağı gereksinimlerinin tanımlanmasını ve bu gereksinimleri karşılamaya yönelik planların yapılmasını içeren insan kaynakları işlevi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "İşe alma",
+    "B": "İnsan kaynakları planlaması",
+    "C": "Performans değerleme",
+    "D": "İş analizi",
+    "E": "Personel eğitimi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "İnsan Kaynakları Yönetimi, örgütsel öğrenme süreçlerinin sonucu olan işletmeye özgü bilgi ve becerilerin geliştirilmesini desteklemeyi amaçlar.\n\nYukarıdaki cümlede, insan kaynakları yönetiminin ulaşmak istediği hedeflerden hangisi konu edilmektedir?",
+   "options": {
+    "A": "Ödül yönetimi",
+    "B": "Örgütsel etkinlik",
+    "C": "Bilgi yönetimi",
+    "D": "Personel ilişkisi",
+    "E": "İnsan yönetimi"
+   },
+   "answer": "C",
+   "cancelled": false
+  }
+ ]
+}

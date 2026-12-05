@@ -1,0 +1,266 @@
+{
+ "header": "2025-2026 GÜZ ARA",
+ "key": "CCAAEBECEAABCBDDBEDD",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Girişimcinin üretim faktörlerini bir araya getirmek suretiyle gerçekleştirdiği üretim sonucunda elde ettiği paya ne ad verilir?",
+   "options": {
+    "A": "Ücret",
+    "B": "Faiz",
+    "C": "Kâr",
+    "D": "Rant",
+    "E": "Etkinlik"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Belirli bir bölgede arz edilen turizm ürünü hakkında yeterli bilgisi olmayan ve bilgilendirildiğinde satın alabileceklerin oluşturduğu talebe ne ad verilir?",
+   "options": {
+    "A": "Potansiyel talep",
+    "B": "Gerçek talep",
+    "C": "Çarpıtılmış talep",
+    "D": "Toplam talep",
+    "E": "Turizm ürünü"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "------- insanların daimî olarak ikamet ettikleri yerlerden, geçici sürelerle, gezmek, görmek, dinlenmek, eğlenmek vb. amaçlarla yaptıkları seyahatlerdir.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "options": {
+    "A": "Turizm",
+    "B": "Konaklama",
+    "C": "Hizmet",
+    "D": "Ticaret",
+    "E": "Lojistik"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Aşağıdakilerden hangisi turizm talebinin özelliklerinden biri __değildir__?",
+   "options": {
+    "A": "Bireysel gelirin harcanabilir kısmının düşük olması",
+    "B": "İnsanların bulunduğu yerden ayrılma isteği",
+    "C": "İklim, coğrafya, manzara gibi çevresel faktörler",
+    "D": "Ekonomideki mali, siyasi, sosyal faktörler",
+    "E": "Reel faiz oranı"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Aşağıdakilerden hangisi fiziksel, zihinsel, duygusal, mesleki, entelektüel ve ruhsal gibi insan yaşamının tüm ana bileşenlerini iyileştirmeyi ve dengelemeyi amaçlayan turizm türü olarak kabul edilir?",
+   "options": {
+    "A": "Kırsal turizm",
+    "B": "Gastronomi turizmi",
+    "C": "Medikal turizm",
+    "D": "Macera turizmi",
+    "E": "Wellness turizmi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Kıt kaynakların etkin kullanımını sağlamaya çalışan bilim dalı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Lojistik",
+    "B": "İktisat",
+    "C": "Finans",
+    "D": "Maliye",
+    "E": "İşletme"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Miktardaki nispi değişim fiyattaki nispi değişimden daha küçük olması durumunda arz esnekliği aşağıdakilerden hangisi ile ifade edilir?",
+   "options": {
+    "A": "Es=1",
+    "B": "Es=",
+    "C": "Es=0",
+    "D": "Es>1",
+    "E": "Es<1"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Hedef pazarlama karmasının çekirdeğini temsil eden ve genel bir ziyaretçi oluşturan doğal, kültürel ve insan yapımı kaynaklar, turistik yerler, tesisler, hizmetler ve faaliyetler gibi belirli bir ilgi merkezi etrafında somut ve somut olmayan unsurların bir bileşene ne ad verilir?",
+   "options": {
+    "A": "Turizm hizmeti",
+    "B": "Turizm pazarlaması",
+    "C": "Turizm ürünü",
+    "D": "Turizm planlaması",
+    "E": "Turizm yatırımı"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Aşağıdakilerden hangisi turizm talebini etkileyen sosyal faktörlerden biridir?",
+   "options": {
+    "A": "Döviz kurları",
+    "B": "Gelir dağılımı",
+    "C": "Reklam",
+    "D": "İmaj",
+    "E": "Meslek"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Fiyat ne olursa olsun arz esnekliğinin değişmediği durumda arzın fiyat esnekliği değeri (E) aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "E = 0",
+    "B": "E < 0",
+    "C": "E < 1",
+    "D": "E = sonsuz",
+    "E": "E = 1"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Bütçe doğrusuyla ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Bütçe doğrusunun eğimi malların üretim miktarının oranına denktir.",
+    "B": "Tüketicinin iki mal veya hizmete ilişkin farklı bileşimleri tercih etmesine olanak tanıyan sınır eğrisidir.",
+    "C": "Tüketicinin, bütün gelirini harcaması koşuluyla, satın alabileceği mal veya hizmet bileşimlerinin geometrik yerini ifade eder.",
+    "D": "Tüketicinin gelirinde meydana gelecek bir artış bütçe doğrusunun eğimini etkilemese de bütçe doğrusunu sağa doğru kaydırır.",
+    "E": "Mallardan birinin fiyatında meydana gelecek bir değişme bütçe doğrusunun ayaklarından birini kaydırır."
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Azalan Marjinal Fayda Kanunu teorisi aşağıdaki hangi iktisatçıya aittir?",
+   "options": {
+    "A": "Adam Smith",
+    "B": "Alfred Marshall",
+    "C": "James Mill",
+    "D": "John Maynard Keynes",
+    "E": "Nicholas Kaldor"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Genişleme ve daralma gibi ekonomik dalgalanma dönemlerinde ortaya çıkan işsizlik türüne ne ad verilir?",
+   "options": {
+    "A": "Yapısal işsizlik",
+    "B": "Mevsimsel işsizlik",
+    "C": "Konjonktürel işsizlik",
+    "D": "Gizli işsizlik",
+    "E": "Friksiyonel işsizlik"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Bir turizm destinasyonunda yaşayanların yararlandıkları enerji, ulaştırma, su ve kanalizasyon sistemi, otoparklar, spor tesisleri, kongre ve kültür merkezleri, haberleşme sistemlerine ne ad verilir?",
+   "options": {
+    "A": "Finansal yatırım",
+    "B": "Fiziksel altyapı",
+    "C": "Haberleşme altyapısı",
+    "D": "Dolaylı yatırım",
+    "E": "Doğrudan yatırım"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Bir mal veya hizmetin her ilave biriminden daha az fayda elde edilmesi durumuna ne ad verilir?",
+   "options": {
+    "A": "Artan marjinal fayda",
+    "B": "Sabit fayda",
+    "C": "Marjinal fayda",
+    "D": "Azalan marjinal fayda",
+    "E": "Toplam fayda"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "“Dış ticaret gelir ve giderleri” Ödemeler dengesi Bilançosunun aşağıdaki hangi kaleminde yer alır?",
+   "options": {
+    "A": "Sermaye hareketleri",
+    "B": "Dış ticaret dengesi",
+    "C": "Doğrudan yatırım",
+    "D": "Hizmetler",
+    "E": "Portföy yatırımları"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Aşağıdakilerden hangisi turizmin olumsuz makro ekonomik etkileri arasında __yer__ __almaz__?",
+   "options": {
+    "A": "Enflasyonist etki",
+    "B": "Deflasyonist etki",
+    "C": "İthalat etkisi",
+    "D": "Fırsat maliyeti etkisi",
+    "E": "Yabancı işgücü etkisi"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Bir malın çok sayıda alıcı ve satıcısının olduğu piyasa türü aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Oligopol",
+    "B": "Monopollü rekabet",
+    "C": "Monopol",
+    "D": "Monopson",
+    "E": "Tam rekabet"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Üretim olsa da olmasa da işletmenin katlanmak zorunda kaldığı maliyet aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Ortalama toplam maliyet",
+    "B": "Marjinal maliyet",
+    "C": "Ortalama değişken maliyet",
+    "D": "Toplam sabit maliyet",
+    "E": "Ortalama sabit maliyet"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Aşağıdakilerden hangisi turizmin olumsuz makroekonomik etkilerinden biridir?",
+   "options": {
+    "A": "Fiziksel üst yapı etkisi",
+    "B": "Kurumsal altyapıya etkisi",
+    "C": "Fiziksel altyapı etkisi",
+    "D": "Yabancı işgücü etkisi",
+    "E": "İstihdam etkisi"
+   },
+   "answer": "D",
+   "cancelled": false
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "header": "2023 GÜZ ARA",
+ "key": "EADEAABBDDECDABECBCC",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Kamu hukukunun __alt__ dalları arasında aşağıdakilerden hangisi __gösterilemez__?",
+   "options": {
+    "A": "Anayasa Hukuku",
+    "B": "Ceza Hukuku",
+    "C": "İdare Hukuku",
+    "D": "Vergi Hukuku",
+    "E": "MedeniHukuk"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Seyahatin turizm hareketliliği kapsamında değerlendirilebilmesi, aşağıdaki kriterlerden hangisine göre belirlenir?",
+   "options": {
+    "A": "Seyahatin amacı",
+    "B": "Katılımcı sayısı",
+    "C": "Başlangıç destinasyonu",
+    "D": "Varış destinasyonu",
+    "E": "Seyahatin maliyeti"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "\"Seyahat acentesi, tur operatörü ve turist arasındaki ilişkilerin temel dayanağını sözleşmeler oluşturmaktadır.\"\n\nYukarıdaki ifadeyle turizm hukukun yakından ilişkili olduğu hukuk dalı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Uluslararası Hukuk",
+    "B": "Tüketici Hukuku",
+    "C": "Medeni Hukuk",
+    "D": "Borçlar Hukuku",
+    "E": "Fikri Mülkiyet Hukuku"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Hukuki ilişkinin tarafları arasında statü farklılığı yok ise yani taraflar eşit statüde olup aralarında ast-üst ilişkisi bulunmuyor ise bu ilişkiye uygulanan kural özel hukuk kuralıdır. Aksi takdirde kural kamu hukukuna dahildir.\n\nYukarıda yer alan açıklama hukukun dallara ayrılmasında kullanılan ölçütlerden hangisine ilişkindir?",
+   "options": {
+    "A": "Kuralların mahiyeti teorisi",
+    "B": "Menfaat teorisi",
+    "C": "Sübjektif katılım teorisi",
+    "D": "İçeriğin nesnelliği teorisi",
+    "E": "Egemenlik teorisi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Uluslararası Seyehat Konferansına göre bir ülkeye başka bir ülkeden gelen ve geldiği ülkede konaklama süresi 24 saatten __fazla__ olan ya da __en__ __az__ bir geceleme yapan kişiye ne ad verilir?",
+   "options": {
+    "A": "Yabancı turist",
+    "B": "Transit turist",
+    "C": "Günübirlikçi",
+    "D": "Yerli turist",
+    "E": "Yabancı ziyaretçi"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Uluslararası Turizm Birliği'nde Türkiye'yi asil üye olarak aşağıdaki kurumlardan hangisi temsil etmektedir?",
+   "options": {
+    "A": "Türkiye Turing ve Otomobil Kurumu",
+    "B": "Türkiye Otelciler Federasyonu",
+    "C": "Turizm Otel Yöneticileri Derneği",
+    "D": "Turist Rehberleri Birliği",
+    "E": "Türkiye Turizm Yatırımcıları Derneği"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Sürdürülebilir ve evrensel olarak erişilebilir turizmin tanıtımından sorumlu kuruluş aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Uluslararası Turizm Birliği",
+    "B": "Birleşmiş Milletler Dünya Turizm Örgütü",
+    "C": "Uluslararası Hava Yolu Taşımacılığı Örgütü",
+    "D": "Dünya Seyahat Acentaları Derneği",
+    "E": "Uluslararası SKAL Dernekleri Federasyonu"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Kültür ve Turizm Bakanlığı’nın görevleri arasında aşağıdakilerden hangisi yeralmaz?",
+   "options": {
+    "A": "Ülkede turizme elverişli bütün imkânlarını değerlendirmek",
+    "B": "Seyahat acentesi olan üyelerinin mesleki gelişimine destek sağlamak",
+    "C": "Tarihî ve kültürel varlıkları korumak",
+    "D": "Kültür ve turizmle ilgili tanıtma hizmetlerini yürütmek",
+    "E": "Kültür ve turizm alanlarında her türlü yatırım potansiyelini yönlendirmek"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Ülkemizde seyahat sektöründe faaliyet yürüten acentelerin, faaliyetlerinden doğan sorumluluklarını gidermek ve mesleki dayanışmayı sağlamak amacıyla kurulan örgüt aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "TURİNG",
+    "B": "TÜROB",
+    "C": "UNWTO",
+    "D": "TÜRSAB",
+    "E": "TUGEV"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Türkiye’de kamu sektörü ve özel sektör eliyle yapılacak turizm yatırımlarını gerçekleştirecek tüm girişimci, yatırımcı ve yöneticileri bir araya getirmek amacıyla çalışmalar yapan kurum aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "TÜRSAB",
+    "B": "TUREB",
+    "C": "TUGEV",
+    "D": "Türkiye Turizm Yatırımcıları Derneği",
+    "E": "TURİNG"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Emekli bir Alman vatandaşının, Türkiye'de bir termal otelde tatilini geçirmesi aşağıdaki hangi turizme örnektir?",
+   "options": {
+    "A": "Spor Turizmi",
+    "B": "İç Turizm",
+    "C": "Dış Pasif Turizm",
+    "D": "Sosyal Turizm",
+    "E": "Üçüncü Yaş Turizmi"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "46 yaşında, yıl boyunca çalıştıktan sonra ailesi ile birlikte Marmaris'te butik bir otele tatile giden bireyin yaşı dikkate alındığında katıldığı turizm türü aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "GençlikTurizmi",
+    "B": "Kitle Turizmi",
+    "C": "Yetişkin Turizmi",
+    "D": "Spor Turizmi",
+    "E": "Sağlık Turizmi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Yüzen otel özelliğinde olup, konaklama, yeme-içme, eğlence, spor gibi birçok faktörün oluşturduğu tatilin, paket olarak turiste sunulan turizm türü aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Lüks turizm",
+    "B": "Sosyal turizm",
+    "C": "Bireysel turizm",
+    "D": "Kruvaziyer turizmi",
+    "E": "Kıyı turizmi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Açık ve temiz havanın şifa verici etkisinden yararlanmak için dağ istasyonlarında ve deniz kenarlarında uygulanan tedavi yöntemi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Klimatizm",
+    "B": "Termalizm",
+    "C": "Hidroterapi",
+    "D": "Balneoterapi",
+    "E": "Jeotermal turizm"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Aşağıdakilerden hangisi, inanç turizmi kapsamında ülkemizdeki Hristiyanlık açısından önemli yerleri ziyaret etmek isteyen bir turistin ziyaret edeceği yerler arasında yer __almamaktadır__?",
+   "options": {
+    "A": "Alaşehir Kilisesi",
+    "B": "Göbekli tepe",
+    "C": "Meryem Ana Evi",
+    "D": "Pisidia Antik Kenti",
+    "E": "Ayasofya Cami"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Turizm Teşvik Kanunu’na göre belgeli turizm işletmelerinin fiyat tarifelerine ilişkin aşağıdaki ifadelerden hangisi doğru __değildir__?",
+   "options": {
+    "A": "Yeme-içme tesislerinde uygulanan fiyatlar liste hâlinde müşteriye sunulur",
+    "B": "Onaylı tarifeler istendiği takdirde müşteriye verilmelidir",
+    "C": "Fiyat listelerinde şikayetlerin yapılacağı mercilerin adres, telefon numaraları ve elektronik posta adresleri belirtilir",
+    "D": "Eğlence tesislerinin fiyatları liste hâlinde müşteriye sunulur",
+    "E": "Konaklama işletmelerinin oda fiyatlarını müşteriye bildirme zorunluluğu yoktur"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "1982 Anayasası kapsamında turistin anayasal hakları arasında aşağıdakilerden hangisi yer almaktadır?",
+   "options": {
+    "A": "Hizmetin yeniden görülmesi",
+    "B": "Sözleşmeden dönme hakkı",
+    "C": "Kişi hürriyeti ve güvenliği",
+    "D": "Paket tur sözleşmesi hakkı",
+    "E": "Uzun süreli tatil hizmeti sözleşmesi hakkı"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Bir turistin Türkiye’de suç işlemesi durumunda uygulanacak hükümler hangi kanun kapsamında belirlenmiştir?",
+   "options": {
+    "A": "Rekabetin Korunması Hakkında Kanun",
+    "B": "Türk Ceza Kanunu",
+    "C": "Turizm Teşvik Kanunu",
+    "D": "Tüketicinin Korunması Hakkındaki Kanun",
+    "E": "Borçlar Kanunu"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Tüketicinin Korunması Hakkında Kanun kapsamında, turist açısından bir konaklama işletmesinin web sitesinde ve diğer görsel ilanlarda yer alan nitelik ve niceliğe aykırı olan eksiklikler aşağıdakilerden hangisi ile tanımlanmaktadır?",
+   "options": {
+    "A": "Kusurlu mal",
+    "B": "Eksik hizmet",
+    "C": "Ayıplı hizmet",
+    "D": "Kusurlu hizmet",
+    "E": "Ayıplı mal"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Tüketicilere, devre tatil sözleşmesinden doğan haklarından diğer kişilerin geçici olarak yararlanmasına izin vermesi karşılığında gecelik konaklama veya diğer hizmetlere geçici olarak erişim imkânı veren bir sisteme katılma hakkı tanıyan sözleşme aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Uzun Süreli Tatil Hizmeti Sözleşmesi",
+    "B": "Ön Ödemeli Devre Tatil Sözleşmesi",
+    "C": "Değişim Sözleşmesi",
+    "D": "Sınırsız Devre Tatil Sözleşmesi",
+    "E": "Karşılıklı Devre Tatil Sözleşmesi"
+   },
+   "answer": "C",
+   "cancelled": false
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "2022-2023-guz-ara",
+  "courseId": "turizm-ekonomisi",
+  "title": "2022-2023 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Aşağıdakilerden hangisi turizm talebini etkileyen sosyal faktörlerden biridir?",
+      "options": {
+        "A": "Zevk ve tercihler",
+        "B": "Milli gelir",
+        "C": "Gelir dağılımı",
+        "D": "Döviz kurları",
+        "E": "Ulaşım"
+      },
+      "answer": "A",
+      "explanation": "Turizm talebini etkileyen faktörler gruplanır:\n• **Ekonomik:** gelir, gelir dağılımı, fiyatlar, döviz kurları, faiz\n• **Sosyal:** kentleşme düzeyi, meslek, kültür, eğitim, zevk ve tercihler\n• **Pazarlama/psikolojik:** reklam, tanıtım, imaj\n• **Fiziksel/coğrafi:** uzaklık, iklim, ulaşım\n\nSeçeneklerdeki sosyal faktör **zevk ve tercihlerdir**; millî gelir, gelir dağılımı ve döviz kurları ekonomik, ulaşım fiziksel faktördür.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Bir şeyin seçilmesi nedeniyle vazgeçilen **__en iyi__** alternatifin değerine ne ad verilir?",
+      "options": {
+        "A": "Toplam maliyet",
+        "B": "Ortalama maliyet",
+        "C": "Marjinal maliyet",
+        "D": "Direkt maliyet",
+        "E": "Fırsat maliyeti"
+      },
+      "answer": "E",
+      "explanation": "**Fırsat maliyeti**: bir seçimi yaptığımızda **vazgeçtiğimiz en iyi alternatifin değeridir**. Turizme yatırım yapınca sanayiye yatırım yapmaktan ve oradan elde edilecek gelirden vazgeçmek buna örnektir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Spor organizasyonları turizm ürününü oluşturan unsurların hangisinde yer alır?",
+      "options": {
+        "A": "İmaj",
+        "B": "Ulaşılabilirlik",
+        "C": "Çekicilik",
+        "D": "Etkinlikler",
+        "E": "Turizm işletmeleri"
+      },
+      "answer": "D",
+      "explanation": "Turizm ürününü oluşturan unsurlar: çekicilikler, ulaşılabilirlik, imaj, turizm işletmeleri ve **etkinlikler**. **Spor organizasyonları**, festivaller ve kongreler gibi organizasyonlar **etkinlikler** unsurunda yer alır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Sermayenin üretime katılması karşılığında elde ettiği getiriye ne ad verilir?",
+      "options": {
+        "A": "Rant",
+        "B": "Kar",
+        "C": "Ücret",
+        "D": "Katkı payı",
+        "E": "Faiz"
+      },
+      "answer": "E",
+      "explanation": "Üretim faktörlerinin getirileri: **emek → ücret**, **sermaye → faiz**, **toprak (doğal kaynak) → rant**, **girişimci → kâr**.\n\nSermayenin üretime katılması karşılığında aldığı getiri **faizdir**.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Döviz talebinin artması, dövizi daha pahalı hale getirerek ev sahibi olan ülke parasının değerini nasıl etkiler?",
+      "options": {
+        "A": "Sabit kalır.",
+        "B": "Artar.",
+        "C": "Düşer.",
+        "D": "Önce artar sonra azalır.",
+        "E": "Önce azalır sonra artar."
+      },
+      "answer": "C",
+      "explanation": "Döviz talebi artınca döviz **pahalanır**; bu da ev sahibi ülkenin parasının yabancı paralar karşısında **değer kaybetmesi**, yani değerinin **düşmesi** demektir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Ziyaretçinin temel hedefinin ekosistemin bütünlüğünü korumak ve refahını artırmak olduğu, doğaya dayalı turizm faaliyetine ne ad verilir?",
+      "options": {
+        "A": "Gastronomi turizmi",
+        "B": "Kırsal turizm",
+        "C": "Medikal turizm",
+        "D": "Ekoturizm",
+        "E": "Wellness turizmi"
+      },
+      "answer": "D",
+      "explanation": "**Ekoturizm**: ziyaretçinin temel hedefinin **ekosistemin bütünlüğünü korumak** ve yerel halkın refahını artırmak olduğu, doğaya dayalı sorumlu turizm türüdür.\n\nKırsal turizm ise daha çok kırsal yaşam ve tarımsal faaliyetlere odaklanır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Aşağıdakilerden hangisi turizm talebini artırarak turizm talep eğrisini sağa doğru kaydırır?",
+      "options": {
+        "A": "Tüketici gelirinin azalması",
+        "B": "Rakip malların fiyatının azalması",
+        "C": "Reel faiz oranlarının artması",
+        "D": "Nüfusun artması",
+        "E": "Geleceğe yönelik beklentilerin olumsuz olması"
+      },
+      "answer": "D",
+      "explanation": "Talep eğrisini **sağa kaydıran** etkenler: gelirin artması, **nüfusun artması**, tercihlerin ürün lehine değişmesi, rakip ürün fiyatlarının artması, olumlu beklentiler.\n\nGelirin azalması, rakip fiyatların düşmesi, faizin artması ve olumsuz beklentiler talebi azaltıp eğriyi sola kaydırır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Talebin gelir esnekliği birden büyük ise bu ne tür bir maldır?",
+      "options": {
+        "A": "İhtiyaç",
+        "B": "Lüks mal",
+        "C": "Normal mal",
+        "D": "Düşük mal",
+        "E": "Serbest mal"
+      },
+      "answer": "B",
+      "explanation": "Talebin gelir esnekliği **birden büyükse (Ey > 1)** mal **lüks maldır**: gelir arttığında talep, gelirden daha hızlı artar. Turizm ürünleri çoğunlukla bu gruptadır.\n\n0 < Ey < 1 ihtiyaç malı, Ey < 0 düşük maldır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Turizm ürününü satın almaya istekli olduğu halde boş zamanın olmayışı, gelir yetersizliği gibi çeşitli nedenlerden dolayı satın alamayanların oluşturduğu talebe ne ad verilir?",
+      "options": {
+        "A": "Potansiyel talep",
+        "B": "Çarpıtılmış talep",
+        "C": "Gerçek talep",
+        "D": "Ertelenmiş talep",
+        "E": "Aşırı talep"
+      },
+      "answer": "A",
+      "explanation": "**Potansiyel talep**: turizm ürününü satın almaya **istekli olduğu hâlde** boş zaman yokluğu, gelir yetersizliği gibi nedenlerle **satın alamayanların** oluşturduğu taleptir.\n\nKarıştırılan kavram: **Çarpıtılmış talep**, ürün hakkında yeterli bilgisi olmayan ama bilgilendirilirse satın alabilecek kişilerin talebidir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Bilgi edinme ve dinlenme amacıyla seyahat eden öğrencilerin ya da az gelirlilerin konakladıkları ucuz konaklama tesislerine ne ad verilir?",
+      "options": {
+        "A": "Motel",
+        "B": "Tatil köyü",
+        "C": "Hostel",
+        "D": "Oberj",
+        "E": "Otel"
+      },
+      "answer": "C",
+      "explanation": "**Hostel**: bilgi edinme ve dinlenme amacıyla seyahat eden **öğrencilerin ve az gelirlilerin** konakladığı, genellikle ortak odalı **ucuz** konaklama tesisidir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Turistik ürünün fiyatı (P) ile turistik ürünün miktarının (Q) çarpılması sonucu aşağıdakilerden hangisi elde edilir?",
+      "options": {
+        "A": "Kâr",
+        "B": "Toplam hasılat",
+        "C": "Marjinal hasılat",
+        "D": "Üretim fonksiyonu",
+        "E": "Toplam maliyet"
+      },
+      "answer": "B",
+      "explanation": "**Toplam hasılat (TR) = fiyat (P) × satılan miktar (Q)**.\n\nKâr ise toplam hasılattan toplam maliyetin çıkarılmasıyla bulunur (Kâr = TR − TC).",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Neo-klasik iktisat görüşüne göre bir tüketicinin amacı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Faydasını maksimum yapmak",
+        "B": "Karını maksimum yapmak",
+        "C": "Maliyetini minimum yapmak",
+        "D": "Gelirinin bir bölümünü harcamadan tasarruf etmek",
+        "E": "Gelir ve giderlerini eşitlemek"
+      },
+      "answer": "A",
+      "explanation": "Neo-klasik iktisada göre tüketici **rasyoneldir** ve sınırlı geliriyle **faydasını maksimum** yapmaya çalışır.\n\nKârı maksimize etmek ise **üreticinin (firmanın)** amacıdır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdakilerden hangisi kayıtsızlık eğrilerinin eğimini ölçmek için kullanılan ve tüketicinin aynı fayda düzeyinde kalması kaydıyla, bir mal veya hizmetten bir birim daha fazla tüketmek karşılığında diğer maldan vazgeçmesi gereken miktarı ifade eder?",
+      "options": {
+        "A": "Getiri oranı",
+        "B": "Marjinal ikame oranı",
+        "C": "Farksızlık eğrisi",
+        "D": "Doyum noktası",
+        "E": "Fedakârlık oranı"
+      },
+      "answer": "B",
+      "explanation": "**Marjinal ikame oranı (MRS)**: tüketicinin **aynı fayda düzeyinde kalarak** bir maldan bir birim fazla tüketmek için diğer maldan vazgeçmesi gereken miktardır; **kayıtsızlık eğrisinin eğimini** ölçer.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Bir işi olduğu hâlde emeğinin marjinal verimliliği sıfır olan, çalışır göründüğü halde toplam üretime hiç katkısı olmayanların oluşturduğu işsizliğe ne ad verilir?",
+      "options": {
+        "A": "Gizli işsizlik",
+        "B": "Açık işsizlik",
+        "C": "Friksiyonel işsizlik",
+        "D": "Konjonktürel işsizlik",
+        "E": "Mevsimsel işsizlik"
+      },
+      "answer": "A",
+      "explanation": "**Gizli işsizlik**: kişi çalışıyor gibi görünür ama **emeğinin marjinal verimliliği sıfırdır**; üretime hiç katkısı yoktur. Özellikle tarımda, gerekenden fazla aile bireyinin aynı tarlada çalışması tipik örnektir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Üretimde kullanılan bütün üretim faktörleri birlikte ve aynı oranda değiştirildiğinde üretim miktarındaki değişme oranının **__daha fazla__** olmasına ne ad verilir?",
+      "options": {
+        "A": "Ölçeğe göre sabit getiri",
+        "B": "Toplam faktör verimliliği",
+        "C": "Ölçeğe göre artan getiri",
+        "D": "Ölçeğe göre azalan getiri",
+        "E": "Azalan verim kanunu"
+      },
+      "answer": "C",
+      "explanation": "Tüm üretim faktörleri **aynı oranda** artırıldığında üretim:\n• **daha fazla** oranda artıyorsa → **ölçeğe göre artan getiri**\n• aynı oranda artıyorsa → ölçeğe göre sabit getiri\n• daha az oranda artıyorsa → ölçeğe göre azalan getiri",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Aşağıdakilerden hangisi ödemeler dengesi bilançosunda yer alan hizmetlerden(görünmeyen kalemler) biridir?",
+      "options": {
+        "A": "Doğrudan yatırımlar",
+        "B": "Portföy yatırımları",
+        "C": "Diğer uzun vadeli sermaye yatırımları",
+        "D": "Faiz gelir ve giderleri",
+        "E": "Kısa vadeli sermaye yatırımları"
+      },
+      "answer": "D",
+      "explanation": "Ödemeler dengesinde **hizmetler (görünmeyen kalemler)**; turizm gelir-giderleri, taşımacılık, sigorta, **faiz gelir ve giderleri** gibi fiziksel mal hareketi içermeyen işlemleri kapsar.\n\nDoğrudan yatırımlar, portföy yatırımları ve uzun/kısa vadeli sermaye hareketleri ise **sermaye hesabında** yer alır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "15 yaşını doldurmuş işgücüne yeni katılan gençler ile mevcut işini bırakıp yeni iş arayanların oluşturduğu işsizlik türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Konjonktürel işsizlik",
+        "B": "Genç işsizliği",
+        "C": "Gizli işsizlik",
+        "D": "Mevsimsel işsizlik",
+        "E": "Friksiyonel işsizlik"
+      },
+      "answer": "E",
+      "explanation": "**Friksiyonel (geçici) işsizlik**: işgücüne **yeni katılan gençler** ile mevcut işini bırakıp **yeni iş arayanların** oluşturduğu, iş arama sürecinden kaynaklanan kısa süreli işsizliktir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Bir ekonomide belli bir dönemde hesaplanan brüt büyüme hızı sıfırdan büyükse aşağıdakilerden hangisi meydana gelir?",
+      "options": {
+        "A": "Nötr büyüme",
+        "B": "Ekonomik genişleme",
+        "C": "Resesyon",
+        "D": "Ekonomik daralma",
+        "E": "Potansiyel üstü büyüme"
+      },
+      "answer": "B",
+      "explanation": "Brüt büyüme hızı **sıfırdan büyükse** ekonomi büyüyordur, buna **ekonomik genişleme** denir.\n\nSıfıra eşitse **nötr büyüme**, sıfırdan küçükse **ekonomik daralma** söz konusudur.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Bireylerin günlük yaşam içinde üretim, tüketim, bölüşüm, yatırım, tasarruf gibi alanlardaki davranışlarını anlamaya ve analiz etmeye çalışan bilim dalına ne ad verilir?",
+      "options": {
+        "A": "Refah ekonomisi",
+        "B": "Makroekonomi",
+        "C": "Mikroekonomi",
+        "D": "İktisadi büyüme",
+        "E": "İktisadi kalkınma"
+      },
+      "answer": "C",
+      "explanation": "**Mikroekonomi**: bireylerin, hanehalklarının ve firmaların üretim, tüketim, bölüşüm, tasarruf gibi alanlardaki **davranışlarını** inceler.\n\n**Makroekonomi** ise ekonominin bütününü (millî gelir, enflasyon, işsizlik, büyüme) ele alır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Bir turizm işletmesinin turistik ürün üretimini bir birim arttırması durumunda toplam maliyette meydana gelen değişmeye ne ad verilir?",
+      "options": {
+        "A": "Ekonomik maliyet",
+        "B": "Ortalama sabit maliyet",
+        "C": "Toplam değişken maliyet",
+        "D": "Örtülü maliyet",
+        "E": "Marjinal maliyet"
+      },
+      "answer": "E",
+      "explanation": "**Marjinal maliyet (MC)**: üretimi **bir birim artırmanın** toplam maliyette yarattığı değişmedir (MC = ΔTC / ΔQ).",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

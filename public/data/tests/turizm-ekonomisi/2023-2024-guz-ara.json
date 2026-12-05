@@ -1,0 +1,287 @@
+{
+  "id": "2023-2024-guz-ara",
+  "courseId": "turizm-ekonomisi",
+  "title": "2023-2024 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "İktisat biliminde birbiri yerine kullanılabilen mallara ne ad verilir?",
+      "options": {
+        "A": "Tamamlayıcı mal",
+        "B": "Dayanıklı mal",
+        "C": "İkame mal",
+        "D": "Serbest mal",
+        "E": "Ekonomik mal"
+      },
+      "answer": "C",
+      "explanation": "**İkame mallar**, birbirinin yerine kullanılabilen mallardır (tereyağı-margarin, çay-kahve). Birinin fiyatı artınca diğerine talep artar.\n\n**Tamamlayıcı mallar** ise birlikte kullanılır (otomobil-benzin).",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Aşağıdakilerden hangisi turizm talebini arttırarak talep eğrisini sağa doğru kaydırır?",
+      "options": {
+        "A": "Tüketici zevk ve tercihlerinin turizm ürünü aleyhine gelişmesi",
+        "B": "Rakip mal veya hizmetlerin fiyatının azalması",
+        "C": "Nüfusun azalması",
+        "D": "Reel faiz oranlarının artması",
+        "E": "Tüketicinin gelirinin artması"
+      },
+      "answer": "E",
+      "explanation": "Talep eğrisini **sağa kaydıran** (talebi artıran) etkenler: **gelirin artması**, nüfusun artması, zevk ve tercihlerin ürün lehine değişmesi, rakip (ikame) ürünlerin fiyatının artması.\n\nDiğer seçenekler (tercihlerin aleyhe değişmesi, rakip fiyatın düşmesi, nüfusun azalması, faizin artması) talebi azaltır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Turistlerin bir toplumun, bölgenin, grubun ya da topluluğun tarihi, bilimsel, sanatsal, teolojik, yaşam biçimlerini veya kalıntılarını yerinde görsel deneyimleme güdüsü ile gerçekleştirdikleri turistik faaliyetlerin tümüne ne ad verilir?",
+      "options": {
+        "A": "Kırsal turizm",
+        "B": "Ekoturizm",
+        "C": "Sağlık turizmi",
+        "D": "Gastronomi turizmi",
+        "E": "Kültür turizmi"
+      },
+      "answer": "E",
+      "explanation": "**Kültür turizmi**: bir toplumun ya da bölgenin tarihî, bilimsel, sanatsal, dinî ve yaşam biçimlerini veya kalıntılarını **yerinde görme ve deneyimleme** güdüsüyle yapılan turizm faaliyetleridir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Aşağıdakilerden hangisi turizm talebini etkileyen sosyal faktörlerden biridir?",
+      "options": {
+        "A": "Milli gelir",
+        "B": "Meslek",
+        "C": "Ürünün fiyatı",
+        "D": "Döviz kurları",
+        "E": "Gelir dağılımı"
+      },
+      "answer": "B",
+      "explanation": "Turizm talebini etkileyen faktörler gruplanır:\n• **Ekonomik:** gelir, gelir dağılımı, fiyatlar, döviz kurları, faiz\n• **Sosyal:** kentleşme düzeyi, meslek, kültür, eğitim, zevk ve tercihler\n• **Pazarlama/psikolojik:** reklam, tanıtım, imaj\n• **Fiziksel/coğrafi:** uzaklık, iklim, ulaşım\n\nSeçeneklerdeki sosyal faktör **meslektir**; döviz kurları ve gelir dağılımı ekonomik, reklam ve imaj pazarlama faktörüdür.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Doğada her istenildiğinde bulunabilen ve hiçbir çaba sarf etmeden ya da bedel ödenmeden elde edilebilen mallara ne ad verilir?",
+      "options": {
+        "A": "Tüketim malı",
+        "B": "Serbest mal",
+        "C": "Ekonomik mal",
+        "D": "Dayanıklı mal",
+        "E": "Dayanıksız mal"
+      },
+      "answer": "B",
+      "explanation": "**Serbest mallar**: doğada bol bulunan, **hiçbir çaba ve bedel ödemeden** elde edilebilen mallardır (hava, güneş ışığı).\n\n**Ekonomik mallar** ise kıt olan ve elde edilmesi için bedel ödenen mallardır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Belirli bir bölgede arz edilen turizm ürünü hakkında yeterli bilgisi olmayan ve bilgilendirildiğinde satın alabileceklerin oluşturduğu talep aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sanal talep",
+        "B": "Gerçek talep",
+        "C": "Potansiyel talep",
+        "D": "Çarpıtılmış talep",
+        "E": "Yetersiz talep"
+      },
+      "answer": "D",
+      "explanation": "**Çarpıtılmış talep**: bölgede sunulan turizm ürünü hakkında **yeterli bilgisi olmayan**, ancak **bilgilendirildiğinde** satın alabilecek kişilerin oluşturduğu taleptir.\n\n**Potansiyel talep** ise istekli olduğu hâlde zaman/gelir yetersizliği gibi nedenlerle satın alamayanların talebidir; **gerçek talep** fiilen turizme katılanlardır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Aşağıdakilerden hangisi emek, sermaye ve doğal kaynaklar gibi üretimde kullanılan bir birim girdi başına düşen mal ve hizmet miktarını ifade eder?",
+      "options": {
+        "A": "Verimlilik",
+        "B": "Hasılat",
+        "C": "Fayda",
+        "D": "Üretim faktörü",
+        "E": "Fırsat maliyeti"
+      },
+      "answer": "A",
+      "explanation": "**Verimlilik**: emek, sermaye, doğal kaynak gibi **bir birim girdi başına düşen** mal ve hizmet miktarıdır (çıktı / girdi).\n\nEkonomik etkinlik ise kıt kaynakların refahı en yükseğe çıkaracak şekilde kullanılması ve adil dağıtılmasıdır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Diğer faktörler sabit kalmak koşuluyla, arz edilen turistik ürün miktarı ile fiyat arasında pozitif bir ilişkinin olması durumuna ne ad verilir?",
+      "options": {
+        "A": "Azalan fayda kanunu",
+        "B": "Kâr maksimizasyonu kanunu",
+        "C": "Artan verimler kanunu",
+        "D": "Ekonomik davranış kanunu",
+        "E": "Arz kanunu"
+      },
+      "answer": "E",
+      "explanation": "**Arz kanunu**: diğer faktörler sabitken, bir ürünün **fiyatı arttıkça arz edilen miktar da artar** (pozitif ilişki). Bu yüzden arz eğrisi pozitif eğimlidir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Talebinin gelir esnekliği sıfırdan küçük (EY<0) olan turistik ürünlere ne ad verilir?",
+      "options": {
+        "A": "İhtiyaç Malı",
+        "B": "Lüks Mal",
+        "C": "Düşük Mal",
+        "D": "Normal Mal",
+        "E": "Snop Mal"
+      },
+      "answer": "C",
+      "explanation": "Talebinin gelir esnekliği **sıfırdan küçük (Ey < 0)** olan mallar **düşük mallardır**: gelir arttıkça bu mallara olan talep **azalır**.\n\n0 < Ey < 1 ihtiyaç malı, Ey > 1 lüks maldır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Sermayenin üretime katılması karşılığında elde ettiği getiriye ne ad verilir?",
+      "options": {
+        "A": "Rant",
+        "B": "Temettü",
+        "C": "Kâr",
+        "D": "Faiz",
+        "E": "Ücret"
+      },
+      "answer": "D",
+      "explanation": "Üretim faktörlerinin getirileri: **emek → ücret**, **sermaye → faiz**, **toprak (doğal kaynak) → rant**, **girişimci → kâr**.\n\nSermayenin üretime katılması karşılığında aldığı getiri **faizdir**.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Üretimde kullanılan bir birim değişken faktöre isabet eden üretim miktarına ne ad verilir?",
+      "options": {
+        "A": "Ortalama ürün",
+        "B": "Üretim fonksiyonu",
+        "C": "Stoklanan ürün",
+        "D": "Marjinal ürün",
+        "E": "Toplam ürün"
+      },
+      "answer": "A",
+      "explanation": "**Ortalama ürün (AP)**: toplam ürünün değişken faktör miktarına bölünmesiyle bulunur; **bir birim değişken faktöre düşen** üretim miktarıdır (AP = TP / L).\n\n**Marjinal ürün** ise değişken faktördeki bir birimlik artışın toplam üretimde yarattığı değişimdir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Marjinal fayda eğrisinin negatif eğimli olması ------- ilkesinin yansımasıdır.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+      "options": {
+        "A": "azalan marjinal fayda",
+        "B": "artan verimlilik",
+        "C": "geçişlilik",
+        "D": "sabit fayda etkisi",
+        "E": "tüketici dengesi"
+      },
+      "answer": "A",
+      "explanation": "Marjinal fayda eğrisinin **negatif eğimli** olması, tüketim arttıkça her ek birimin faydasının azalması, yani **azalan marjinal fayda** ilkesinin yansımasıdır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Kayıtsızlık eğrilerinin özellikleri ile ilgili aşağıdaki ifadelerden hangisi **__yanlıştır__**?",
+      "options": {
+        "A": "Tüketicinin gelirinde meydana gelebilecek bir artış kayıtsızlık eğrisini sağa kaydırır.",
+        "B": "Pozitif eğimlidir.",
+        "C": "Daha sağdaki bir kayıtsızlık eğrisi daha fazla fayda anlamına gelmektedir.",
+        "D": "Genellikle orijine dış bükeydir.",
+        "E": "Birbirleri ile kesişmezler."
+      },
+      "answer": "B",
+      "explanation": "Kayıtsızlık eğrileri **negatif eğimlidir**: bir maldan fazla tüketmek için diğerinden vazgeçmek gerekir. Bu yüzden \"**pozitif eğimlidir**\" ifadesi **yanlıştır**.\n\nDiğer özellikler: orijine göre dış bükeydir, birbirini kesmez ve daha sağdaki eğri daha yüksek faydayı gösterir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Aşağıdakilerden hangisi tüketicinin, bütün gelirini harcaması koşuluyla, satın alabileceği mal veya hizmet bileşimlerinin geometrik yerini ifade eder?",
+      "options": {
+        "A": "Kayıtsızlık eğrisi",
+        "B": "Marjinal gelir eğrisi",
+        "C": "Bütçe doğrusu",
+        "D": "Toplam fayda eğrisi",
+        "E": "Talep doğrusu"
+      },
+      "answer": "C",
+      "explanation": "**Bütçe doğrusu**: tüketicinin **tüm gelirini harcadığında** satın alabileceği mal bileşimlerinin geometrik yeridir. Eğimi **malların fiyatlarının oranına** (Px / Py) eşittir.\n\nKayıtsızlık eğrisi ise tüketiciye **aynı faydayı** sağlayan mal bileşimlerini gösterir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Aşağıdakilerden hangisi kayıtsızlık eğrilerinin eğimini ölçmek için kullanılan ve tüketicinin aynı fayda düzeyinde kalması kaydıyla, bir mal veya hizmetten bir birim daha fazla tüketmek karşılığında diğer maldan vazgeçmesi gereken miktarı ifade eder?",
+      "options": {
+        "A": "Doyum noktası",
+        "B": "Marjinal ikame oranı",
+        "C": "Fedakârlık oranı",
+        "D": "Getiri oranı",
+        "E": "Farksızlık eğrisi"
+      },
+      "answer": "B",
+      "explanation": "**Marjinal ikame oranı (MRS)**: tüketicinin **aynı fayda düzeyinde kalarak** bir maldan bir birim fazla tüketmek için diğer maldan vazgeçmesi gereken miktardır; **kayıtsızlık eğrisinin eğimini** ölçer.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "-------; belirli bir dönemde (genellikle 1 yılda) üretim kapasitesindeki artışa bağlı olarak mal ve hizmet üretiminde ve milli gelirde meydana gelen artış olarak tanımlanmaktadır.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+      "options": {
+        "A": "Faktör verimlilik artışı",
+        "B": "Brüt yatırım",
+        "C": "Kapasite kullanım oranı",
+        "D": "Ekonomik büyüme",
+        "E": "Refah artışı"
+      },
+      "answer": "D",
+      "explanation": "**Ekonomik büyüme**: belirli bir dönemde (genellikle 1 yıl) üretim kapasitesindeki artışa bağlı olarak mal-hizmet üretiminde ve **millî gelirde meydana gelen artıştır**.\n\nEkonomik kalkınma ise büyümeye ek olarak sosyal ve kültürel yapının da değişmesini kapsar.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Bir ülkede üretimin ve kişi başına düşen gelirin artırılmasının yanında ekonomik, sosyal ve kültürel yapının da değiştirilmesi ve yenileştirilmesi sürecine ne ad verilir?",
+      "options": {
+        "A": "Ekonomik kalkınma",
+        "B": "Ekonomik büyüme",
+        "C": "Ekonomik kırılganlık",
+        "D": "Stabilizasyon",
+        "E": "Modernizasyon"
+      },
+      "answer": "A",
+      "explanation": "**Ekonomik kalkınma**: üretim ve kişi başı gelir artışının **yanında** ekonomik, sosyal ve kültürel yapının da **değişmesi ve yenileşmesi** sürecidir.\n\n**Ekonomik büyüme** ise yalnızca üretim ve millî gelirdeki nicel artıştır. Kalkınma büyümeden daha geniş bir kavramdır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Gelir dağılımındaki eşitsizliğin derecesini ortaya koyan eğri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Toplam fayda eğrisi",
+        "B": "Talep eğrisi",
+        "C": "Laffer eğrisi",
+        "D": "Kayıtsızlık eğrisi",
+        "E": "Lorenz eğrisi"
+      },
+      "answer": "E",
+      "explanation": "**Lorenz eğrisi**, gelir dağılımındaki **eşitsizliğin derecesini** gösterir. Eğri tam eşitlik doğrusundan ne kadar uzaksa eşitsizlik o kadar fazladır (Gini katsayısı bu eğriden hesaplanır).\n\nLaffer eğrisi vergi oranı-vergi geliri ilişkisini, kayıtsızlık eğrisi tüketici tercihlerini gösterir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Aşağıdakilerden hangisi turizmin olumsuz makroekonomik etkilerinden biri **__değildir__**?",
+      "options": {
+        "A": "Enflasyonist etki",
+        "B": "Fırsat maliyeti etkisi",
+        "C": "Gelir etkisi",
+        "D": "İthalat etkisi",
+        "E": "Yabancı işgücü etkisi"
+      },
+      "answer": "C",
+      "explanation": "Turizmin **olumsuz makroekonomik etkileri**: **enflasyonist etki**, **ithalat etkisi** (turistlerin talep ettiği ithal mallar), **fırsat maliyeti etkisi** ve **yabancı işgücü etkisi**.\n\n**Gelir etkisi** ise olumludur: turizm harcamaları ülkede gelir yaratır ve çarpan etkisiyle ekonomiye yayılır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Bir ekonomide turizm sektörüne yatırım yaparak karşılığında sanayi sektörüne yatırım yapmaktan vazgeçmek ve sanayi üretiminden elde edilecek geliri kaybetmek aşağıdakilerden hangisi ile ifade edilir?",
+      "options": {
+        "A": "Kâr maksimizasyonu",
+        "B": "Üretici dengesi",
+        "C": "Marjinal maliyet",
+        "D": "Fırsat maliyeti",
+        "E": "Arz esnekliği"
+      },
+      "answer": "D",
+      "explanation": "**Fırsat maliyeti**: bir seçimi yaptığımızda **vazgeçtiğimiz en iyi alternatifin değeridir**. Turizme yatırım yapınca sanayiye yatırım yapmaktan ve oradan elde edilecek gelirden vazgeçmek buna örnektir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

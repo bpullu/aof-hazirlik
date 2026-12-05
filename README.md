@@ -1,6 +1,8 @@
 # AÖF Hazırlık
 
 Açık öğretim sınavlarına hazırlık için mobil uyumlu test uygulaması (PWA).
+
+**Uygulama:** https://bpullu.github.io/aof-hazirlik/
 Kurulum gerektirmez; telefonda tarayıcıdan açılır, istenirse "Ana Ekrana Ekle" ile uygulama gibi kullanılır.
 
 ## Özellikler

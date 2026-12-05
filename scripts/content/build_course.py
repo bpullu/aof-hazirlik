@@ -15,6 +15,9 @@ COURSES = {
 }
 
 def fmt(text):
+    text = text.replace(' \u0327', '').replace('\u0327', '')
+    text = text.replace('birideğildir', 'biri __değildir__').replace('__enfazla__', '__en fazla__')
+    text = re.sub(r'\s+([?.,])', r'\1', text) if False else text
     # bitişik altı çizili kelimeleri birleştir, kalın yap
     text = re.sub(r'__([^_]+)__(\s+)__([^_]+)__', r'__\1\2\3__', text)
     text = re.sub(r'__([^_]+)__(\s+)__([^_]+)__', r'__\1\2\3__', text)

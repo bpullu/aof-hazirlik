@@ -1,0 +1,287 @@
+{
+  "id": "2024-2025-guz-ara",
+  "courseId": "konaklama-isletmeciligi",
+  "title": "2024-2025 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "“Turizm Tesislerinin Niteliklerine İlişkin Yönetmelik”e göre eğlence merkezlerinin bünyesinde konaklama tesisi yer alması halinde tesisin **__en az__** kaç yataklı otel olarak düzenlenmesi gereklidir?",
+      "options": {
+        "A": "100",
+        "B": "200",
+        "C": "300",
+        "D": "400",
+        "E": "500"
+      },
+      "answer": "E",
+      "explanation": "Ders kitabına göre yönetmelikte, eğlence merkezlerinin bünyesinde konaklama tesisi bulunacaksa bu tesisin **en az 500 yataklı** otel olarak düzenlenmesi gerekir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Türkiye’de konaklama işletmelerinin İstanbul haricinde Anadolu’ya yayılmasını sağlayan gelişme aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Turizm Bankası TURBAN’ın kurulması",
+        "B": "Konaklama işletmelerinin yatak sayılarının artırılması",
+        "C": "Herşey dahil sistemine geçilmesi",
+        "D": "Konaklama işletmelerinin sınıflandırılması",
+        "E": "Pera Palas otelinin inşa edilmesi"
+      },
+      "answer": "A",
+      "explanation": "**Turizm Bankası (TURBAN)**, 1955'te kurulup turizm yatırımlarına kredi verdi ve kendisi de birçok otel işletti. Bu sayede konaklama işletmeleri **İstanbul dışına, Anadolu'ya** yayılmaya başladı.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Aşağıdakilerden hangisi “Turizm Tesislerinin Niteliklerine İlişkin Yönetmelik”e göre konaklama işletmelerinin sınıflandırılmasında bileşik tesisler kapsamında yer almaktadır?",
+      "options": {
+        "A": "Günübirlik tesisler",
+        "B": "Tatil merkezleri",
+        "C": "Butik oteller",
+        "D": "Mola noktaları",
+        "E": "Apart oteller"
+      },
+      "answer": "B",
+      "explanation": "Yönetmeliğe göre **bileşik tesisler** birden çok tesis türünü bir arada barındırır: **tatil merkezleri**, turizm kompleksleri gibi.\n\nButik ve apart oteller konaklama tesisi, günübirlik tesisler ve mola noktaları ise ayrı tesis türleridir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Osmanlı İmparatorluğu’nda oteller **__ilk__** olarak ne zaman ortaya çıkmıştır?",
+      "options": {
+        "A": "19. yüzyıl",
+        "B": "18. yüzyıl",
+        "C": "17. yüzyıl",
+        "D": "16. yüzyıl",
+        "E": "15. yüzyıl"
+      },
+      "answer": "A",
+      "explanation": "Osmanlı İmparatorluğu'nda oteller ilk olarak **19. yüzyılda**, özellikle Avrupalı seyyahların artmasıyla İstanbul'da (Pera/Beyoğlu) ortaya çıkmıştır. Pera Palas da bu dönemde (1892) açılmıştır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Bireylerin ikamet ettiği yerler dışına yaptıkları seyahatlerde birincil olarak konaklama olmak üzere işlevlerine göre yeme-içme, eğlenme, spor yapma gibi faaliyetlerini gerçekleştirdikleri ticari işletmelere ne ad verilmektedir?",
+      "options": {
+        "A": "Rekreasyon işletmeleri",
+        "B": "Yeme-içme işletmeleri",
+        "C": "Konaklama işletmeleri",
+        "D": "Havayolu işletmeleri",
+        "E": "Seyahat işletmeleri"
+      },
+      "answer": "C",
+      "explanation": "Seyahat edenlere **birincil olarak konaklama**, ayrıca yeme-içme, eğlenme, spor gibi hizmetler sunan ticari işletmelere **konaklama işletmeleri** denir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Bir konaklama işletmesinde kat hizmetleri yöneticisi, işletme amaçlarına ulaşmak için çalışanlarını etkilemede \"ücret artışı sağlama, terfi ettirme, sorumluluk vermek\" gibi kaynakları kullanmaktadır.\n\nBu yönetici, aşağıdaki güç kaynaklarından hangisine başvurmuş olmaktadır?",
+      "options": {
+        "A": "Zorlayıcı güç",
+        "B": "Yasal güç",
+        "C": "Karizmatik güç",
+        "D": "Ödüllendirme gücü",
+        "E": "Uzmanlık gücü"
+      },
+      "answer": "D",
+      "explanation": "**Ödüllendirme gücü**: yöneticinin **ücret artışı, terfi, sorumluluk verme**, prim gibi ödüller sunarak çalışanları etkileyebilmesidir.\n\nZorlayıcı güç ceza ve yaptırıma, yasal güç makama, uzmanlık gücü bilgi ve beceriye, karizmatik güç kişisel çekiciliğe dayanır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Konaklama işletmelerinde rakiplerin takip edilmesi, çevrim içi kanalların yönetilmesi, talep analizi ve yönetimi gibi iş süreçlerini kolaylıkla yapalabilen bilgi teknolojisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Konaklama Yönetim Sistemi",
+        "B": "Getiri Yönetim Sistemi",
+        "C": "Fiyat Araştırma Programı",
+        "D": "Dağıtım Kanalları Yönetim Programı",
+        "E": "Çevrimiçi İmaj Yönetim Programı"
+      },
+      "answer": "B",
+      "explanation": "**Getiri (gelir) yönetim sistemi**: rakip fiyatlarının takibi, çevrim içi satış kanallarının yönetimi, **talep analizi ve tahmini** gibi süreçlerle doğru odayı doğru fiyata satmayı amaçlar.\n\nKonaklama yönetim sistemi (PMS) ise rezervasyon, giriş-çıkış gibi temel operasyonları yönetir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Konaklama işletmelerinde, yöneticilerin sözlü konuşmalarla, raporlarla ve mesajlarla dış örgütlere bilgi aktarması; yöneticilerin hangi rolünü ön plana çıkarmaktadır?",
+      "options": {
+        "A": "Dağıtma",
+        "B": "Lider",
+        "C": "Müzakerecilik",
+        "D": "Sözcülük",
+        "E": "İlişki"
+      },
+      "answer": "D",
+      "explanation": "Mintzberg'e göre yöneticinin rolleri üç gruptur:\n• **Bireylerarası:** temsil, lider, ilişki\n• **Bilgi sağlama:** kontrol (izleme), dağıtma (yayma), sözcülük\n• **Karar alma:** girişimci, anlaşmazlık çözme, kaynak dağıtma, müzakerecilik\n\nSözlü konuşmalar, raporlar ve mesajlarla **dış örgütlere** bilgi aktarmak **sözcülük** rolüdür. (İçerideki çalışanlara bilgi aktarmak ise dağıtma rolüdür.)",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Konaklama işletmelerinde gelecek dönemlerde tahmini oda talebinin ne kadar olacağına ilişkin analiz (forecasting) işlemlerinin yapılması, planlamanın hangi özelliği ile ilgilidir?",
+      "options": {
+        "A": "Planlamanın bir karar verme süreci olmasıyla",
+        "B": "Planlamanın geleceğe dönük bir süreç olmasıyla",
+        "C": "Planlamanın bir seçim süreci olmasıyla",
+        "D": "Planlamanın varsayımlar ile ilişkili olmasıyla",
+        "E": "Planlamanın risk ile ilişkili olmasıyla"
+      },
+      "answer": "B",
+      "explanation": "Gelecek dönemlerin oda talebinin tahmin edilmesi (**forecasting**), planlamanın **geleceğe dönük bir süreç** olmasıyla ilgilidir. Planlama bugünden geleceğe yönelik kararlar almayı gerektirir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Bir tatil beldesinde bulunan butik otelin işletmesi aile üyeleri tarafından gerçekleştirildiğine göre, buranın yönetim şekli aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Keyfi",
+        "B": "Özerk",
+        "C": "Patrimonyal",
+        "D": "Profesyonel",
+        "E": "Siyasal"
+      },
+      "answer": "C",
+      "explanation": "**Patrimonyal (ailesel) yönetim**: işletmenin **mülkiyeti ve yönetiminin aile üyelerinde** olduğu yönetim biçimidir; kilit görevler aile bireylerince yürütülür.\n\n**Profesyonel yönetimde** ise işletme, bürokratik kurallara dayalı olarak uzman/profesyonel yöneticilerce yönetilir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Aşağıdakilerden hangisi pazarlama departmanının, hizmetlerin ziyaretçi algılarında somutlaştırılması amacıyla kullandığı tekniklerden biri **__değildir__**?",
+      "options": {
+        "A": "Haber bültenleri",
+        "B": "Fotoğraflar",
+        "C": "Konuşmalar ve kamusal görünümler",
+        "D": "Dağıtım kanalları",
+        "E": "Afişler ve sergiler"
+      },
+      "answer": "D",
+      "explanation": "Hizmetler soyut olduğu için pazarlamacılar onları **somutlaştırmaya** çalışır: haber bültenleri, **fotoğraflar**, konuşmalar ve kamusal görünümler, afiş ve sergiler, açık işletme turları.\n\n**Dağıtım kanalları** bir somutlaştırma tekniği değil, hizmetin müşteriye ulaştırılma yoludur.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Bir otel zinciri, müşterilerinin sessiz ve sigara içilmeyen oda tercihleriyle ilgili bilgilerini sistematik olarak depolamakta ve bir sonraki satışında bu tercihlere özen göstermektedir.\n\nBu otel işletmesi, aşağıdaki pazarlama stratejilerinden hangisini uygulamaktadır?",
+      "options": {
+        "A": "Yeşil pazarlama",
+        "B": "E-pazarlama",
+        "C": "Farklılaştırılmamış pazarlama",
+        "D": "Gerilla pazarlama",
+        "E": "İlişkisel pazarlama"
+      },
+      "answer": "E",
+      "explanation": "**İlişkisel pazarlama**: müşterilerle **uzun dönemli ilişki** kurmayı amaçlar. Müşteri tercihlerini (sessiz oda, sigarasız oda gibi) **kaydedip** sonraki konaklamada bunlara göre hizmet vermek tipik bir ilişkisel pazarlama uygulamasıdır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Eko-etiketleri sıklıkla kullanan pazarlama stratejisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gerilla pazarlama",
+        "B": "Yeşil pazarlama",
+        "C": "İlişkisel pazarlama",
+        "D": "E-pazarlama",
+        "E": "Deneyimsel pazarlama"
+      },
+      "answer": "B",
+      "explanation": "**Yeşil pazarlama**, çevreye duyarlı ürün ve hizmetleri öne çıkarır; çevre dostu olduğunu belgeleyen **eko-etiketleri** (ör. Yeşil Anahtar, Mavi Bayrak, Yeşil Yıldız) sıkça kullanır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Konaklama işletmelerinde stratejik planlama sürecinin **__ilk__** aşaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Strateji seçimi",
+        "B": "Durum analizi",
+        "C": "İşletme hedefleri ve misyonu",
+        "D": "SWOT analizi",
+        "E": "Uygulama ve ölçüm"
+      },
+      "answer": "C",
+      "explanation": "Stratejik planlama sürecinin aşamaları: **1) işletme misyonu ve hedeflerinin belirlenmesi → 2) durum analizi (SWOT) → 3) strateji seçimi → 4) uygulama ve ölçüm (kontrol)**.\n\nYani **ilk aşama** misyon ve hedeflerin belirlenmesidir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Etkin pazarlamada uygulanan 80/20 kuralına ne ad verilir?",
+      "options": {
+        "A": "Sürdürebilirlik prensibi",
+        "B": "Denge prensibi",
+        "C": "Pareto prensibi",
+        "D": "AIDA prensibi",
+        "E": "Karlılık frekansı prensibi"
+      },
+      "answer": "C",
+      "explanation": "**Pareto prensibi (80/20 kuralı)**: gelirin yaklaşık **%80'inin müşterilerin %20'sinden** geldiğini ifade eder. Etkin pazarlamada çabaların bu değerli müşteri kesimine yoğunlaştırılmasını önerir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Aşağıdakilerden hangisi konaklama işletmelerinde personel bulmada iç kaynaklardan yararlanmanın sağladığı avantajlardan biri **__değildir__**?",
+      "options": {
+        "A": "Daha yüksek maliyetli olması",
+        "B": "Örgüt kültürüne kolay adaptasyon sağlanması",
+        "C": "Moralin yükselmesi",
+        "D": "İyi performansın teşvik edilmesi",
+        "E": "Yükseltmelerin daha etkili olması"
+      },
+      "answer": "A",
+      "explanation": "Personeli **iç kaynaklardan** (işletme içinden) bulmanın avantajları: örgüt kültürüne kolay uyum, moralin yükselmesi, iyi performansın teşvik edilmesi, terfilerin etkili olması ve **daha düşük maliyet**.\n\nBu yüzden \"daha **yüksek** maliyetli olması\" bir avantaj değildir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Aşağıdaki iş değerleme yöntemlerinden hangisinde işin parçalarının incelenmesi yerine işin bütünü ele alınmakta ve en kolay işten en zor işe doğru bir sıralama yapılmaktadır?",
+      "options": {
+        "A": "Sıralama yöntemi",
+        "B": "Sınıflandırma yöntemi",
+        "C": "Faktör karşılaştırma yöntemi",
+        "D": "Puanlama yöntemi",
+        "E": "Yüzde yöntemi"
+      },
+      "answer": "A",
+      "explanation": "**Sıralama yöntemi**: işler parçalara ayrılmadan **bütün olarak** değerlendirilir ve **en kolaydan en zora** doğru sıralanır. En basit iş değerleme yöntemidir.\n\nPuanlama ve faktör karşılaştırma yöntemlerinde ise iş, faktörlerine ayrılarak değerlendirilir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "İş tanımı ve işe alım, eğitim, iş değerlendirmesi ve performans yönetimi verileri için temel sağlamak amacıyla işlerin içeriği hakkında bilgi toplama, analiz etme ve düzenleme sürecine ne ad verilir?",
+      "options": {
+        "A": "İnsan kaynakları planlaması",
+        "B": "Personel eğitimi",
+        "C": "İşe alma",
+        "D": "İş analizi",
+        "E": "Performans değerleme"
+      },
+      "answer": "D",
+      "explanation": "**İş analizi**: işlerin içeriği, gerektirdiği bilgi-beceri ve çalışma koşulları hakkında **bilgi toplama, analiz etme ve düzenleme** sürecidir. İş tanımları ve iş gereklerinin hazırlanmasına; işe alım, eğitim, iş değerleme ve performans yönetimine temel oluşturur.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Aşağıdakilerden hangisi eğitim çalışmalarından beklenen sosyal-insancıl amaçlara bir örnektir?",
+      "options": {
+        "A": "Kalite artışı",
+        "B": "Maliyetlerde düşme",
+        "C": "Zamandan tasarruf",
+        "D": "Üretim artışı",
+        "E": "Yaratıcılıkta gelişme"
+      },
+      "answer": "E",
+      "explanation": "Eğitimin amaçları ikiye ayrılır:\n• **Ekonomik amaçlar:** üretim ve kalite artışı, zamandan tasarruf, maliyet ve malzeme israfının azalması\n• **Sosyal-insancıl amaçlar:** **yaratıcılıkta gelişme**, moral ve özgüvenin yükselmesi, terfi olanakları, işgücü piyasasında değer artışı\n\nSeçeneklerden **yaratıcılıkta gelişme** sosyal-insancıl bir amaçtır; diğerleri ekonomik amaçlardır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "İKY; insanlara yaptıkları, elde ettikleri ve ulaştıkları beceri ve yeterlilik düzeyleri için değer verilmesini sağlayan politikalar ve süreçler getirerek; motivasyonu, işe katılımı ve bağlılığı artırmasıyla hangi yönetim hedefine ulaşmayı amaçlamaktadır?",
+      "options": {
+        "A": "Bilgi yönetimi",
+        "B": "Personel ilişkisi",
+        "C": "İnsan yönetimi",
+        "D": "Örgütsel etkinlik",
+        "E": "Ödül yönetimi"
+      },
+      "answer": "E",
+      "explanation": "İKY'nin **ödül yönetimi** hedefi: çalışanlara yaptıkları, başardıkları ve ulaştıkları beceri düzeyleri için **değer verildiğini gösteren** politikalar geliştirerek motivasyonu, işe katılımı ve bağlılığı artırmaktır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

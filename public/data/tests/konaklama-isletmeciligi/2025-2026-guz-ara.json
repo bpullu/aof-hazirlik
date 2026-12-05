@@ -1,0 +1,287 @@
+{
+  "id": "2025-2026-guz-ara",
+  "courseId": "konaklama-isletmeciligi",
+  "title": "2025-2026 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Aşağıdakilerden hangisi \"Turizm Tesislerinin Niteliklerine İlişkin Yönetmeliği\"ne göre, turizm tesisleri sınıflandırmasında konaklama işletmeleri kapsamında yer alır?",
+      "options": {
+        "A": "Kongre ve sergi merkezi",
+        "B": "Gastronomi tesisi",
+        "C": "Butik otel",
+        "D": "Personel eğitim tesisi",
+        "E": "Mola noktası"
+      },
+      "answer": "C",
+      "explanation": "Yönetmeliğe göre konaklama tesisleri kapsamında oteller, **butik oteller**, tatil köyleri, apart oteller, pansiyonlar, kampingler gibi tesisler yer alır.\n\nKongre ve sergi merkezi, gastronomi tesisi, personel eğitim tesisi ve mola noktası konaklama tesisi değildir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Osmanlı İmparatorluğu döneminde İstanbul'da kurulan **__ilk__** otel aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hilton",
+        "B": "TURBAN",
+        "C": "Pera Palas",
+        "D": "Divan",
+        "E": "Abant Oteli"
+      },
+      "answer": "C",
+      "explanation": "Osmanlı döneminde İstanbul'da kurulan **ilk otel Pera Palas**'tır (1892). Avrupa'dan Orient Express ile gelen yolcuları ağırlamak için yapılmıştır.\n\nHilton ve Divan cumhuriyet döneminde açılmıştır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Aşağıdakilerden hangisi 900'lü yılların sonlarında Orta Asya'da han ve kervansarayların **__ilk__** ortaya çıkma amaçlarından biri **__değildir__**?",
+      "options": {
+        "A": "Askerlerin korunması",
+        "B": "Askerlerin yeme-içmesi",
+        "C": "Fetih sırasında atların bakımı",
+        "D": "Yeni kültürlerin keşfedilmesi",
+        "E": "Askerlerin barınması"
+      },
+      "answer": "D",
+      "explanation": "Orta Asya'da 900'lü yılların sonunda han ve kervansaraylar ilk olarak **askerî amaçlarla** ortaya çıktı: askerlerin korunması, barınması, yeme-içmesi ve fetih sırasında atların bakımı.\n\n**Yeni kültürlerin keşfedilmesi** bu ilk amaçlar arasında değildir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Konaklama işletmeleri, bireylerin ikamet ettiği yerler dışında yaptıkları seyahatlerde birincil olarak \"-------\" olmak üzere işlevlerine göre yeme-içme, eğlenme, spor yapma gibi faaliyetlerini gerçekleştirdikleri ticari işletmelerdir.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+      "options": {
+        "A": "Alışveriş",
+        "B": "Konaklama",
+        "C": "Rekreasyon",
+        "D": "Eğitim",
+        "E": "Animasyon"
+      },
+      "answer": "B",
+      "explanation": "Konaklama işletmeleri; bireylerin seyahatlerinde **birincil olarak konaklama**, ayrıca yeme-içme, eğlence, spor gibi ihtiyaçlarını karşıladıkları ticari işletmelerdir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Aşağıdakilerden hangisi konaklama işletmelerinin yapısal özelliklerinden biri **__değildir__**?",
+      "options": {
+        "A": "Bulunduğu bölgeye ve işlevlerine göre iklimsel talep farklılığından etkilenmektedir.",
+        "B": "Sermaye, kâr ve riski az olan işletmelerdir.",
+        "C": "Hizmet, hizmeti verenden, müşteriden ve mevcut durumdan kaynaklı değişkenlik göstermektedir.",
+        "D": "Hizmet sürecine müşteriler katılım göstermektedir.",
+        "E": "Üretim ve hizmet süreci, içe içe ve eş zamanlı olarak gerçekleşmektedir."
+      },
+      "answer": "B",
+      "explanation": "Konaklama işletmelerinin yapısal özellikleri: iklim ve bölgeye bağlı talep farklılığı, hizmetin değişkenliği, müşterinin hizmet sürecine katılması, üretim ve tüketimin eş zamanlı olması, **yüksek sermaye ve risk** gerektirmesi.\n\nBu yüzden \"sermaye, kâr ve riski **az** olan işletmelerdir\" ifadesi yanlıştır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Örgütlerde aynı amaca hizmet eden faaliyetlerin bir plana bağlı olarak bir yönetici tarafından yürütülmesi hangi örgütleme ilkesini ifade eder?",
+      "options": {
+        "A": "Disiplin ilkesi",
+        "B": "Genel çıkarların üstünlüğü ilkesi",
+        "C": "Yönetim birliği ilkesi",
+        "D": "Hiyerarşi ilkesi",
+        "E": "Düzen ilkesi"
+      },
+      "answer": "C",
+      "explanation": "**Yönetim birliği ilkesi**: aynı amaca hizmet eden faaliyetlerin **tek bir plana bağlı** olarak **tek bir yönetici** tarafından yürütülmesidir (Fayol'un örgütleme ilkelerinden).\n\nBunu \"emir-komuta birliği\" ile karıştırmayın: o ilkede her çalışanın tek bir amirden emir alması vurgulanır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Aşağıdakilerden hangisi yöneticinin işletmenin finansal performansı ile ilgili sorumluluklarından biridir?",
+      "options": {
+        "A": "İşletmede toplam getiriyi ve kârlılığı artırmak",
+        "B": "Çalışanların koşullarını iyileştirmek",
+        "C": "Müşteri memnuniyeti sağlamak için diğer şefleri harekete geçirmek",
+        "D": "Müşterilerin işletmeyi tekrar tercih etmelerini sağlamak",
+        "E": "Tesiste rutin bakımların yapılmasını sağlamak"
+      },
+      "answer": "A",
+      "explanation": "Yöneticinin **finansal performansla ilgili sorumluluğu**: işletmenin **toplam getirisini ve kârlılığını artırmaktır**.\n\nÇalışan koşullarını iyileştirmek çalışanlara, müşteri memnuniyeti ve tekrar tercih müşterilere, bakımların yapılması tesise karşı sorumluluktur.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Yöneticinin iyileştirici projelere girme ve yeni fikirleri ortaya çıkarma faaliyetleri aşağıdaki hangi grup ve rolün içinde yer alır?",
+      "options": {
+        "A": "Anlaşmazlık Çözme - Karar Almaya İlişkin Rol",
+        "B": "Sözcülük-Bilgi Sağlama Rolü",
+        "C": "Kontrol-Bilgi Sağlama Rolü",
+        "D": "Girişimci-Karar Almaya İlişkin Rol",
+        "E": "Lider-Bireylerarası Roller"
+      },
+      "answer": "D",
+      "explanation": "Mintzberg'e göre yöneticinin rolleri üç gruptur:\n• **Bireylerarası:** temsil, lider, ilişki\n• **Bilgi sağlama:** kontrol (izleme), dağıtma (yayma), sözcülük\n• **Karar alma:** girişimci, anlaşmazlık çözme, kaynak dağıtma, müzakerecilik\n\nİyileştirici projeler başlatmak ve yeni fikirler ortaya çıkarmak **karar almaya ilişkin rollerden girişimci rolüdür**.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Aşağıdakilerden hangisi yönetim işlevleri sürecinin sonunda elde edilen performanslardan biridir?",
+      "options": {
+        "A": "Emek",
+        "B": "Verimlilik",
+        "C": "Bilgi",
+        "D": "Teknoloji",
+        "E": "Sermaye"
+      },
+      "answer": "B",
+      "explanation": "Yönetim süreci; emek, sermaye, bilgi, teknoloji gibi **girdileri** kullanarak çıktılar üretir. Bu sürecin sonunda elde edilen performans göstergeleri **verimlilik**, etkinlik ve kârlılıktır.\n\nEmek, bilgi, teknoloji ve sermaye **girdidir**, performans değildir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Aşağıdakilerden hangisi denetim faaliyetlerinin araçlarından biridir?",
+      "options": {
+        "A": "Ödüllendirme gücü",
+        "B": "Merkezileşme derecesi",
+        "C": "Biçimleşme",
+        "D": "Çapraşıklık derecesi",
+        "E": "Finansal denetim"
+      },
+      "answer": "E",
+      "explanation": "Denetim faaliyetlerinin araçları: bütçeler, raporlar, istatistiksel veriler, **finansal denetim** (mali tablolar, oran analizleri) ve kişisel gözlem.\n\nMerkezileşme, biçimselleşme ve karmaşıklık örgüt yapısının boyutlarıdır; ödüllendirme gücü bir güç kaynağıdır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "İskandinav ülkelerinden yüksek gelir düzeyine mensup turistleri kendisine çekmek için pazarlama çabalarına girişen bir konaklama işletmesi, pazarı bölümlendirmede hangi kriterleri kullanmış olmaktadır?",
+      "options": {
+        "A": "Coğrafi-Demografik",
+        "B": "Coğrafi-Davranışçı",
+        "C": "Psikografik-Davranışçı",
+        "D": "Psikografik-Coğrafi",
+        "E": "Demografik-Davranışçı"
+      },
+      "answer": "A",
+      "explanation": "İskandinav ülkeleri **coğrafi**, yüksek gelir düzeyi ise **demografik** bir bölümlendirme kriteridir. Bu yüzden işletme **coğrafi-demografik** kriterleri kullanmıştır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Konaklama işletmelerinin pazarlanmasında medya ve seyahat profesyonellerinin işletmeye davet edilerek farkındalığın artırılmasını ve ilgi yaratılmasını sağlayan teknik aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Haber bültenleri",
+        "B": "Konuşmalar",
+        "C": "Bülten panoları",
+        "D": "Açık işletme turları",
+        "E": "Kamusal görünümler"
+      },
+      "answer": "D",
+      "explanation": "**Açık işletme turları (open house)**: medya mensupları ve seyahat profesyonelleri (acenteler, tur operatörleri) **işletmeye davet edilerek** tesisin tanıtılması; böylece farkındalık ve ilgi yaratılır.\n\nHaber bültenleri ise basına gönderilen yazılı duyurulardır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdakilerden hangisi pazarlama departmanının görevlerinden biri **__değildir__**?",
+      "options": {
+        "A": "İş gücü devir hızını düşürmek",
+        "B": "Tutundurma faaliyetleri ile pazar payını artırmak",
+        "C": "Fikir mal ve hizmetlerinin tanıtımını ve dağıtımını yapmak",
+        "D": "Mal ve hizmetleri değiştirmek",
+        "E": "Pazarlama programlarını planlamak"
+      },
+      "answer": "A",
+      "explanation": "Pazarlama departmanının görevleri: tutundurma ile pazar payını artırmak, fikir-mal-hizmetlerin tanıtımı ve dağıtımı, ürünleri pazara göre değiştirmek ve pazarlama programlarını planlamak.\n\n**İşgücü devir hızını düşürmek** insan kaynakları departmanının görevidir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Aşağıdakilerden hangisi konaklama işletmelerinde iç pazarlama kapsamında personele yönelik hedeflenen konulardan biri **__değildir__**?",
+      "options": {
+        "A": "Ekip olarak çalışmak",
+        "B": "Hizmet kültürü yaratmak",
+        "C": "Motivasyonu sağlamak",
+        "D": "Kârlılığı artırmak",
+        "E": "Ödüllendirmek"
+      },
+      "answer": "D",
+      "explanation": "**İç pazarlama**, çalışanları \"iç müşteri\" olarak görür. Personele yönelik hedefleri: ekip çalışması, **hizmet kültürü** yaratmak, **motivasyon** ve **ödüllendirme**.\n\n**Kârlılığı artırmak** işletmenin genel hedefidir; iç pazarlamada personele yönelik bir hedef değildir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Satışçılar ve pazarlamacıların düşünce yapıları karşılaştırıldığında, aşağıdakilerden hangisi pazarlamacıların düşünce yapısına **__daha__** uygun bir ifadedir?",
+      "options": {
+        "A": "Satış miktarını önemsemek",
+        "B": "Bireysel müşterilere yönelmek",
+        "C": "İşin kısa dönemli sonuçlarına odaklanmak",
+        "D": "Sahada çalışmak",
+        "E": "Kârlılığı planlayıp pazar bölümlerine yönelmek"
+      },
+      "answer": "E",
+      "explanation": "Satışçılar kısa dönemli sonuçlara, satış miktarına ve bireysel müşterilere odaklanır. **Pazarlamacılar** ise uzun dönemli düşünür; **kârlılığı planlar ve pazar bölümlerine yönelir**.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Konaklama işletmelerinin personel seçiminde kullandığı sistematik seçim süreci yöntemlerinden **__en fazla__** rağbet gören yöntem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Görüşme (Mülakat)",
+        "B": "Test (Sınav)",
+        "C": "Biodata",
+        "D": "Referanslar",
+        "E": "Psikodrama"
+      },
+      "answer": "A",
+      "explanation": "Sistematik personel seçim sürecindeki yöntemler: başvuru formu, **biodata**, testler, referanslar ve **görüşme (mülakat)**.\n\nKonaklama işletmelerinde **en çok rağbet gören** yöntem **görüşmedir (mülakat)**; adayın iletişim becerisi ve kişiliği doğrudan gözlenebilir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Aşağıdakilerden hangisi konaklama işletmesinin yürüttüğü eğitim çalışmaları sonucunda ekonomik amaçlarına ulaştığını gösterir?",
+      "options": {
+        "A": "Yaratıcılıkta gelişme",
+        "B": "İşgücü piyasasında değer artışı",
+        "C": "Terfi olanakları",
+        "D": "Moral ve özgüvende yükselme",
+        "E": "Harcanan malzemede azalma"
+      },
+      "answer": "E",
+      "explanation": "Eğitimin amaçları ikiye ayrılır:\n• **Ekonomik amaçlar:** üretim ve kalite artışı, zamandan tasarruf, maliyet ve malzeme israfının azalması\n• **Sosyal-insancıl amaçlar:** **yaratıcılıkta gelişme**, moral ve özgüvenin yükselmesi, terfi olanakları, işgücü piyasasında değer artışı\n\n**Harcanan malzemede azalma** (israfın azalması) eğitimin **ekonomik** amaçlarına ulaşıldığını gösterir; diğer seçenekler sosyal-insancıl amaçlardır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Aşağıdakilerden hangisi turizm ve ağırlama endüstrisinde çalışan personele dair olumsuzluklardan biri **__değildir__**?",
+      "options": {
+        "A": "Gayriresmî işe alım yöntemleri",
+        "B": "Genellikle düşük ücretli olmaları",
+        "C": "Sendikal varlığın yetersizliği",
+        "D": "Mesai sisteminden kaynaklanan zorlu çalışma saatleri",
+        "E": "Mevsimlik istihdamın azlığı"
+      },
+      "answer": "E",
+      "explanation": "Turizm ve ağırlama endüstrisindeki personelle ilgili olumsuzluklar: gayriresmî işe alım, düşük ücretler, sendikal örgütlenmenin zayıflığı, düzensiz ve uzun mesai, **mevsimlik istihdamın yaygınlığı**.\n\nYani sorun mevsimlik istihdamın **azlığı** değil, **fazlalığıdır**.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Bir otel işletmesinde insan kaynağı gereksinimlerinin tanımlanmasını ve bu gereksinimleri karşılamaya yönelik planların yapılmasını içeren insan kaynakları işlevi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İşe alma",
+        "B": "İnsan kaynakları planlaması",
+        "C": "Performans değerleme",
+        "D": "İş analizi",
+        "E": "Personel eğitimi"
+      },
+      "answer": "B",
+      "explanation": "**İnsan kaynakları planlaması**: işletmenin gelecekteki **insan kaynağı gereksinimlerinin** (sayı ve nitelik) **belirlenmesi** ve bu ihtiyaçları karşılamaya yönelik planların yapılmasıdır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "İnsan Kaynakları Yönetimi, örgütsel öğrenme süreçlerinin sonucu olan işletmeye özgü bilgi ve becerilerin geliştirilmesini desteklemeyi amaçlar.\n\nYukarıdaki cümlede, insan kaynakları yönetiminin ulaşmak istediği hedeflerden hangisi konu edilmektedir?",
+      "options": {
+        "A": "Ödül yönetimi",
+        "B": "Örgütsel etkinlik",
+        "C": "Bilgi yönetimi",
+        "D": "Personel ilişkisi",
+        "E": "İnsan yönetimi"
+      },
+      "answer": "C",
+      "explanation": "İKY'nin **bilgi yönetimi** hedefi: örgütsel öğrenme süreçleri sonucunda oluşan, **işletmeye özgü bilgi ve becerilerin geliştirilmesini** desteklemektir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

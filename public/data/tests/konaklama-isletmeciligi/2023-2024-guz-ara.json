@@ -1,0 +1,287 @@
+{
+  "id": "2023-2024-guz-ara",
+  "courseId": "konaklama-isletmeciligi",
+  "title": "2023-2024 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Aşağıdakilerden hangisi konaklama işletmelerinin yapısal özelliklerinden biri **__değildir__**?",
+      "options": {
+        "A": "Üretim ve hizmet süreci, içe içe ve eş zamanlı olarak gerçekleşmektedir.",
+        "B": "Bulunduğu bölgeye ve işlevlerine göre iklimsel talep farklılığından etkilenmektedir.",
+        "C": "Hizmet sürecine müşteriler katılım göstermektedir.",
+        "D": "Hizmet, hizmeti verenden, müşteriden ve mevcut durumdan kaynaklı değişkenlik göstermektedir.",
+        "E": "Sermaye, kâr ve riski az olan işletmelerdir."
+      },
+      "answer": "E",
+      "explanation": "Konaklama işletmelerinin yapısal özellikleri: iklim ve bölgeye bağlı talep farklılığı, hizmetin değişkenliği, müşterinin hizmet sürecine katılması, üretim ve tüketimin eş zamanlı olması, **yüksek sermaye ve risk** gerektirmesi.\n\nBu yüzden \"sermaye, kâr ve riski **az** olan işletmelerdir\" ifadesi yanlıştır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Aşağıdakilerden hangisi konaklama işletmelerinin sınıflandırılmasında sağlık tesisleri kategorisi içinde yer alır?",
+      "options": {
+        "A": "Pansiyonlar",
+        "B": "Gastronomi tesisleri",
+        "C": "Termal işletmeler",
+        "D": "Apart oteller",
+        "E": "Golf tesisleri"
+      },
+      "answer": "C",
+      "explanation": "Konaklama işletmelerinin sınıflandırılmasında **sağlık tesisleri** kategorisinde **termal işletmeler** (kaplıca/termal oteller) yer alır.\n\nPansiyon ve apart oteller konaklama, golf tesisleri spor, gastronomi tesisleri yeme-içme kategorisindedir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "İlk Çağda hanların önemli konaklama birimleri olduğu görülmektedir. ------- döneminde yol üzerinde inşa edilen hanlar, askerlerle korunan, yüksek duvarlı ve kare planlı yapılardır.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+      "options": {
+        "A": "Britanya İmparatorluğu",
+        "B": "Roma İmparatorluğu",
+        "C": "Babil İmparatorluğu",
+        "D": "Mısır İmparatorluğu",
+        "E": "Osmanlı İmparatorluğu"
+      },
+      "answer": "B",
+      "explanation": "**Roma İmparatorluğu** döneminde yollar üzerinde yapılan hanlar **askerlerle korunan, yüksek duvarlı ve kare planlı** yapılardı. Roma'nın geniş yol ağı bu konaklama birimlerinin yaygınlaşmasını sağladı.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "------- turizm tesisleri ve konaklama tesisleri için belirlenmiş olan asgari nitelikleri sağlayan, deneyimli, konusunda eğitimli veya sertifikalı personel ile kişiye özel standartta hizmet verilen, en az 10, en fazla 60 odalı otellerdir.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Özel konaklama tesisleri",
+        "B": "Butik oteller",
+        "C": "Tatil köyleri",
+        "D": "Moteller",
+        "E": "Pansiyonlar"
+      },
+      "answer": "B",
+      "explanation": "**Butik oteller**: asgari nitelikleri sağlayan, deneyimli ve eğitimli personelle **kişiye özel standartta** hizmet veren, **en az 10, en fazla 60 odalı** otellerdir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Osmanlı İmparatorluğu döneminde İstanbul'da kurulan **__ilk__** otel aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "TURBAN",
+        "B": "Divan",
+        "C": "Pera Palas",
+        "D": "Abant Oteli",
+        "E": "Hilton"
+      },
+      "answer": "C",
+      "explanation": "Osmanlı döneminde İstanbul'da kurulan **ilk otel Pera Palas**'tır (1892). Avrupa'dan Orient Express ile gelen yolcuları ağırlamak için yapılmıştır.\n\nHilton ve Divan cumhuriyet döneminde açılmıştır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Bürokratik ilişkilerin esas kılındığı ve modern işletmelerin örgütlenme biçimi olarak ele alındığı yönetim biçimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ailesel yönetim",
+        "B": "Siyasal yönetim",
+        "C": "Getiri yönetimi",
+        "D": "Ekonomik yönetim",
+        "E": "Profesyonel yönetim"
+      },
+      "answer": "E",
+      "explanation": "**Profesyonel yönetim**: **bürokratik ilişkilerin** (yazılı kurallar, hiyerarşi, uzmanlaşma) esas alındığı ve modern işletmelerin örgütlenme biçimi kabul edilen yönetimdir.\n\nAilesel (patrimonyal) yönetimde ise yönetim aile bireylerindedir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Amaçlar ile bunlara ulaştıracak araçların ve imkânların seçimi veya belirlenmesi, yönetimin hangi fonksiyonunu ifade eder?",
+      "options": {
+        "A": "Planlama",
+        "B": "Örgütleme",
+        "C": "Yöneltme",
+        "D": "Koordinasyon",
+        "E": "Kontrol"
+      },
+      "answer": "A",
+      "explanation": "**Planlama**: amaçların ve bu amaçlara ulaştıracak **araç ve imkânların önceden belirlenmesidir**. Yönetimin ilk fonksiyonudur; \"ne, nasıl, ne zaman, kim tarafından yapılacak?\" sorularını yanıtlar.\n\nÖrgütleme kaynakları düzenler, yöneltme harekete geçirir, kontrol sonuçları planla karşılaştırır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Örgütlerde aynı amaca hizmet eden faaliyetlerin bir plana bağlı olarak bir yönetici tarafından yürütülmesi hangi örgütleme ilkesini ifade eder?",
+      "options": {
+        "A": "Düzen ilkesi",
+        "B": "Hiyerarşi ilkesi",
+        "C": "Genel çıkarların üstünlüğü ilkesi",
+        "D": "Disiplin ilkesi",
+        "E": "Yönetim birliği ilkesi"
+      },
+      "answer": "E",
+      "explanation": "**Yönetim birliği ilkesi**: aynı amaca hizmet eden faaliyetlerin **tek bir plana bağlı** olarak **tek bir yönetici** tarafından yürütülmesidir (Fayol'un örgütleme ilkelerinden).\n\nBunu \"emir-komuta birliği\" ile karıştırmayın: o ilkede her çalışanın tek bir amirden emir alması vurgulanır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Müşterilerin otele giriş, konaklama ve çıkış sürecinde müşterileri iyi bir şekilde ağırlamak, onların tekrar işletmeyi tercih etmelerini sağlamak yöneticinin sorumluluklarından hangisi ile açıklanabilir?",
+      "options": {
+        "A": "Konaklama tesisinin bakımı ile ilgili sorumluluk",
+        "B": "İşletmenin finansal performansı ile ilgili sorumluluk",
+        "C": "İşletmenin riskleri ile ilgili sorumluluk",
+        "D": "Müşterilere karşı sorumluluk",
+        "E": "Çalışanlarla ilgili sorumluluk"
+      },
+      "answer": "D",
+      "explanation": "Müşterileri girişten çıkışa kadar iyi ağırlamak ve **işletmeyi tekrar tercih etmelerini sağlamak** yöneticinin **müşterilere karşı sorumluluğudur**.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Tartışma ve kriz ortamlarını düzeltici çabalarla önlemek, çatışmaları çözmek, yöneticinin rollerinden hangisi ile ifade edilebilir?",
+      "options": {
+        "A": "Dağıtma",
+        "B": "Temsil",
+        "C": "Anlaşmazlık çözme",
+        "D": "Girişimci",
+        "E": "Sözcülük"
+      },
+      "answer": "C",
+      "explanation": "Mintzberg'e göre yöneticinin rolleri üç gruptur:\n• **Bireylerarası:** temsil, lider, ilişki\n• **Bilgi sağlama:** kontrol (izleme), dağıtma (yayma), sözcülük\n• **Karar alma:** girişimci, anlaşmazlık çözme, kaynak dağıtma, müzakerecilik\n\nTartışma ve krizleri önlemek, çatışmaları çözmek **anlaşmazlık çözme** rolüdür.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Toplam potansiyel pazarın içinde pazarlama karmasına farklı tepki veren müşterilerin alt kümelere ayrıldığı bir pazarlama stratejisi izlenmesi anlamına gelen kavram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hedef pazar",
+        "B": "Pazar bölümlendirme",
+        "C": "Pazarlama karması",
+        "D": "Potansiyel pazar",
+        "E": "Makro pazar"
+      },
+      "answer": "B",
+      "explanation": "**Pazar bölümlendirme**: toplam pazarın, pazarlama karmasına **benzer tepki veren** müşterilerden oluşan **alt gruplara ayrılmasıdır**.\n\nBu bölümlerden işletmenin hizmet etmeyi seçtiğine **hedef pazar** denir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Pazarlamanın **__temel__** amacı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Talebi yönetmek",
+        "B": "Personeli yönetmek",
+        "C": "Riski yönetmek",
+        "D": "Dağıtım kanallarını yönetmek",
+        "E": "Arzı yönetmek"
+      },
+      "answer": "A",
+      "explanation": "Pazarlamanın **temel amacı talebi yönetmektir**: talebi yaratmak, artırmak, dengelemek ya da gerektiğinde azaltmak (demarketing).",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Pazarlamanın tarihsel gelişim aşamalarından \"-------\" aşamasında, mal ve hizmetler kıttır ve talep arzdan daha fazladır. Tüketiciler, bütçelerine uygun ürünlere yönelmektedir.\n\nYukarıda cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+      "options": {
+        "A": "Modern pazarlama",
+        "B": "Satış",
+        "C": "Ürün",
+        "D": "Pareto",
+        "E": "Üretim"
+      },
+      "answer": "E",
+      "explanation": "Pazarlama anlayışının tarihsel gelişimi: **üretim anlayışı → ürün anlayışı → satış anlayışı → modern pazarlama anlayışı** (→ toplumsal/ilişkisel pazarlama).\n\n**Üretim anlayışı** döneminde mal ve hizmetler kıttır, **talep arzdan fazladır**; üretilen her şey satılabilir, tüketiciler bütçelerine uygun ürünlere yönelir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Aşağıdakilerden hangisiyle agresif satış anlayışı tamamen ortadan kalkmıştır?",
+      "options": {
+        "A": "Ürün anlayışının gelişmesi",
+        "B": "Modern pazarlama anlayışı",
+        "C": "Üretim potansiyelinin yükselmesi",
+        "D": "Kaynakların artması",
+        "E": "Arzın talebi aşması"
+      },
+      "answer": "B",
+      "explanation": "Pazarlama anlayışının tarihsel gelişimi: **üretim anlayışı → ürün anlayışı → satış anlayışı → modern pazarlama anlayışı** (→ toplumsal/ilişkisel pazarlama).\n\n**Modern pazarlama anlayışında** müşteri ihtiyaçları merkeze alındığı için \"ne üretirsem satarım\" anlayışına dayanan **agresif satış** yaklaşımı ortadan kalkmıştır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Bir otel odasının 24 saatlik süre içinde satılamaması ya da yiyecek-içecek departmanında masanın boş kalması durumunda buralardan elde edilecek kâr yok olur.\n\nYukarıdaki durum, konaklama işletmelerinde pazarlamanın özellikleriyle ilgili olarak aşağıdakilerden hangine bir örnektir?",
+      "options": {
+        "A": "Pareto prensibi",
+        "B": "Hizmetlerin soyut olması",
+        "C": "Mevsimsel dalgalanma",
+        "D": "Talep tahmininin zor olması",
+        "E": "Dağıtım kanalının tersine işlemesi"
+      },
+      "answer": "D",
+      "explanation": "Bir otel odası o gün satılamazsa geliri **kalıcı olarak kaybolur**; hizmet stoklanamaz. Bu yüzden talebi doğru tahmin etmek kritik ama zordur. Ders kitabı bu durumu **talep tahmininin zor olması** özelliğine örnek verir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Aşağıdakilerden hangisi sistematik personel seçim sürecinin aşama ve yöntemlerinden biridir?",
+      "options": {
+        "A": "Anket",
+        "B": "Kişisel karar",
+        "C": "Gözlem",
+        "D": "Biodata",
+        "E": "Talep tahmini"
+      },
+      "answer": "D",
+      "explanation": "Sistematik personel seçim sürecinin aşama ve yöntemleri: başvuru formu, **biodata** (adayın geçmişine ilişkin standart biyografik bilgiler), testler, görüşme (mülakat) ve referans kontrolü.\n\nGözlem ve anket iş analizinde bilgi toplama yöntemleridir; talep tahmini ise planlama aracıdır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Aşağıdakilerden hangisi otel işletmelerinde iş analizinin kullanım alanlarından biri **__değildir__**?",
+      "options": {
+        "A": "Personel değerleme ölçütlerinin belirlenmesi",
+        "B": "İşe yerleştirme",
+        "C": "İnsan kaynakları planlaması",
+        "D": "Yeni işgörenleri işe alıştırma",
+        "E": "Eğitilecek personelin belirlenmesi"
+      },
+      "answer": "D",
+      "explanation": "İş analizinin kullanım alanları: personel değerleme ölçütlerinin belirlenmesi, **işe yerleştirme**, **insan kaynakları planlaması**, eğitim ihtiyacının belirlenmesi, ücret yönetimi.\n\n**Yeni işgörenleri işe alıştırma (oryantasyon)** iş analizinin doğrudan kullanım alanı sayılmaz.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Bir otel işletmesinde insan kaynağı gereksinimlerinin tanımlanmasını ve bu gereksinimleri karşılamaya yönelik planların yapılmasını içeren insan kaynakları işlevi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İnsan kaynakları planlaması",
+        "B": "İşe alma",
+        "C": "İş analizi",
+        "D": "Performans değerleme",
+        "E": "Personel eğitimi"
+      },
+      "answer": "A",
+      "explanation": "**İnsan kaynakları planlaması**: işletmenin gelecekteki **insan kaynağı gereksinimlerinin** (sayı ve nitelik) **belirlenmesi** ve bu ihtiyaçları karşılamaya yönelik planların yapılmasıdır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Bir otel işletmesi işgörenine aylık olarak değişmez bir maaş ödemesi yapmakta, ayrıca satışlar belirli bir düzeyi geçtiğinde elde edilen gelirin bir kısmını işgörene ek olarak vermektedir.\n\nYukarıdaki örnekte, aşağıdaki ücret sistemlerinden hangileri kullanılmaktadır?",
+      "options": {
+        "A": "Sabit ücret-kar paylaşımı",
+        "B": "Kar paylaşımı-primli ücret",
+        "C": "Sabit ücret-primli ücret",
+        "D": "Kar paylaşımı-yüzde yöntemi",
+        "E": "Sabit ücret-yüzde yöntemi"
+      },
+      "answer": "C",
+      "explanation": "Aylık **değişmez maaş** → **sabit ücret**; satışlar belli düzeyi aşınca gelirin bir kısmının ek olarak verilmesi → **primli ücret**.\n\nBu yüzden cevap **sabit ücret-primli ücret**tir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Kuruluşun ihtiyaç duyduğu vasıflı, kararlı ve iyi motive edilmiş işgücünü elde etmesini ve korumasını sağlamayı amaçlaması, İKY’nin ulaşmak istediği hangi hedefle örtüşmektedir?",
+      "options": {
+        "A": "İnsan yönetimi",
+        "B": "Farklı ihtiyaçların karşılanması",
+        "C": "Bilgi yönetimi",
+        "D": "Ödül yönetimi",
+        "E": "Personel ilişkisi"
+      },
+      "answer": "A",
+      "explanation": "İKY'nin hedeflerinden **insan yönetimi**: kuruluşun ihtiyaç duyduğu **vasıflı, kararlı ve iyi motive edilmiş işgücünü elde etmek ve elde tutmaktır**.\n\nDiğer hedefler: örgütsel etkinlik, bilgi yönetimi, ödül yönetimi, personel ilişkileri ve farklı ihtiyaçların karşılanması.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

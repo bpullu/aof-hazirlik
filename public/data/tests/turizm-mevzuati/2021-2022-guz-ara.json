@@ -1,0 +1,287 @@
+{
+  "id": "2021-2022-guz-ara",
+  "courseId": "turizm-mevzuati",
+  "title": "2021-2022 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Aşağıdakilerden hangisi Türkiye Otelciler Birliği’nin (TÜROB) **__temel__** amaçlarından biri **__değildir__**?",
+      "options": {
+        "A": "Turizmle ilgili konular, sorunlar ve çözümler üzerinde bilimsel ve pratik çalışmalar yapmak",
+        "B": "Yol haritaları yapmak ve yollara Karayolları Genel Müdürlüğü ve belediyelerle ortaklaşa uluslararası yol işaretleri koymak",
+        "C": "Üyeleri arasında ve turizmle ilgisi bulunan daire, kurum, kuruluş ve kişilerle eşgüdümü sağlamak",
+        "D": "Turizmin ve turistik tesislerin turizmin gereklerine ve değişen eğilimlere uygun olarak gelişimini sağlamak",
+        "E": "Üyelerini sektör içinde ve dışında temsil etmek"
+      },
+      "answer": "B",
+      "explanation": "**TÜROB'un** amaçları: üyelerini temsil etmek, turizmle ilgili kurumlarla eşgüdüm sağlamak, bilimsel ve pratik çalışmalar yapmak, turistik tesislerin gelişimini sağlamak.\n\n**Yol haritaları yapmak ve yollara uluslararası yol işaretleri koymak** ise **Türkiye Turing ve Otomobil Kurumu'nun (TURİNG)** faaliyetidir.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Aşağıdaki konulardan hangisi hakkında Cumhurbaşkanlığı kararnamesi **__çıkarılamaz__**?",
+      "options": {
+        "A": "Yerleşme ve seyahat hürriyeti",
+        "B": "Eğitim ve öğretim hakkı",
+        "C": "Sendika kurma hakkı",
+        "D": "Çalışma hakkı",
+        "E": "Sosyal güvenlik hakkı"
+      },
+      "answer": "A",
+      "explanation": "Anayasa'nın 104. maddesine göre **temel haklar, kişi hakları ve ödevleri** ile **siyasi haklar** Cumhurbaşkanlığı kararnamesiyle düzenlenemez.\n\n**Yerleşme ve seyahat hürriyeti** bir **kişi hakkıdır** (md. 23), bu yüzden kararname çıkarılamaz. Eğitim, sendika, çalışma ve sosyal güvenlik hakları ise sosyal ve ekonomik haklardır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "I. Turistleri ve turizm sektörü kuruluşlarını ilgilendirmektedir.\nII. Ekonomik kurallarını piyasanın belirlediği bir alandır.\nIII. Uluslararası nitelik taşıyan bir alandır.\nIV. Sadece özel hukuk kurallarının uygulandığı bir alandır.\nV. Devletleri ilgilendirmediği için evrensel nitelikte kurallar içermesi mümkün olmayan bir alandır.\n\nYukarıdaki turizm hukukunun genel özellikleri ile ilgili ifadelerden hangisi/hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "IV ve V",
+        "D": "I, II ve III",
+        "E": "II, III ve IV"
+      },
+      "answer": "D",
+      "explanation": "Turizm hukukunun genel özellikleri: turistleri ve sektör kuruluşlarını ilgilendirir, ekonomik kurallarını piyasa belirler, **uluslararası nitelik** taşır, **dinamiktir ve kolay değiştirilebilir**, ve hem kamu hem özel hukuk kurallarını içeren **karma** bir hukuk dalıdır.\n\nIV (sadece özel hukuk) ve V (evrensel kural içeremez) yanlıştır; doğru olanlar **I, II ve III**'tür.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Aşağıdakilerden hangisi kamu hukukunun **__alt__** dallarından biri **__değildir__**?",
+      "options": {
+        "A": "Vergi hukuku",
+        "B": "Anayasa hukuku",
+        "C": "İdare hukuku",
+        "D": "Ticaret hukuku",
+        "E": "Ceza hukuku"
+      },
+      "answer": "D",
+      "explanation": "**Kamu hukukunun alt dalları:** anayasa hukuku, idare hukuku, ceza hukuku, vergi hukuku, devletler genel hukuku.\n**Özel hukukun alt dalları:** medeni hukuk, borçlar hukuku, ticaret hukuku, devletler özel hukuku.\n\n**Ticaret hukuku** özel hukukun dalıdır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Turizm kavramını **__ilk__** olarak tanımlayan kişi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Vanhove",
+        "B": "Medlik",
+        "C": "Guyer - Feuler",
+        "D": "Katsumi",
+        "E": "Burkart"
+      },
+      "answer": "C",
+      "explanation": "Turizm kavramını **ilk tanımlayan** kişi **Guyer-Feuler**'dir (1905). Turizmi, değişen hava ve çevre ihtiyacı, doğa güzelliklerinden zevk alma isteği gibi nedenlere dayanan çağımıza özgü bir olay olarak tanımlamıştır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Aşağıdakilerden hangisi hukukun özelliklerinden biri **__değildir__**?",
+      "options": {
+        "A": "Devletler arasındaki ilişkileri düzenlemesi",
+        "B": "Kişilerin kendi aralarındaki ilişkileri düzenlemesi",
+        "C": "Herkes için bağlayıcı niteliğe sahip olması",
+        "D": "Toplumdaki egemen güç tarafından belirlenmesi",
+        "E": "Kamu gücü ile desteklenmiş maddi bir yaptırımının bulunmaması"
+      },
+      "answer": "E",
+      "explanation": "Hukukun özellikleri: **herkes için bağlayıcıdır**, kişiler arası, kişi-toplum ve devletler arası ilişkileri düzenler, toplumdaki **egemen güç** tarafından belirlenir ve **kamu gücüyle desteklenmiş maddi bir yaptırıma** sahiptir.\n\nBu yüzden \"kamu gücüyle desteklenmiş maddi yaptırımının **bulunmaması**\" hukukun özelliği değildir; ahlak ve görgü kurallarını hukuktan ayıran tam da bu yaptırım farkıdır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Aşağıdakilerden hangisi karma hukuk dallarından biri **__değildir__**?",
+      "options": {
+        "A": "Tüketici hukuku",
+        "B": "Medeni hukuk",
+        "C": "Turizm hukuku",
+        "D": "Sağlık hukuku",
+        "E": "İş hukuku"
+      },
+      "answer": "B",
+      "explanation": "**Karma hukuk dalları** hem kamu hem özel hukuk kurallarını içerir: **iş hukuku**, **tüketici hukuku**, **turizm hukuku**, sağlık hukuku, sosyal güvenlik hukuku.\n\n**Medeni hukuk** ise tamamen **özel hukuk** dalıdır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Belgesiz seyahat acenteliği faaliyetlerinin dolayısıyla haksız rekabetin önlenmesi amacıyla TÜRSAB tarafından hazırlanarak uygulamaya konulan proje aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "TÜRSAB Tatil Cenneti Projesi",
+        "B": "TÜRSAB Mavi Ay Projesi",
+        "C": "TÜRSAB Beyaz Yıldız Projesi",
+        "D": "TÜRSAB Tatil Meleği Projesi",
+        "E": "TÜRSAB Yaz Güneşi Projesi"
+      },
+      "answer": "D",
+      "explanation": "**TÜRSAB Tatil Meleği** projesi, **belgesiz (kaçak) seyahat acenteliği** faaliyetlerini ve bunun yarattığı **haksız rekabeti** önlemek amacıyla hazırlanmıştır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Turizm sektöründe yatırımcı- işletmeci olarak faaliyet gösteren kişi ve kuruluşların ekonomik çıkarlarını korumak, yurt turizminin gelişip güçlenmesi ve ülke ekonomisine katkıda bulunmak için mevcut ve gelecekte yapılacak plan, program ve girişimlere yardımcı olmak amacıyla faaliyet gösteren ulusal turizm örgütü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Türkiye Seyahat Acenteleri Birliği",
+        "B": "Türkiye Otelciler Federasyonu",
+        "C": "Türkiye Turizm Yatırımcıları Derneği",
+        "D": "Turizm Geliştirme ve Eğitim Vakfı",
+        "E": "Türkiye Turing ve Otomobil Derneği"
+      },
+      "answer": "C",
+      "explanation": "**Türkiye Turizm Yatırımcıları Derneği (TTYD)**: kamu ve özel sektör eliyle yapılacak turizm yatırımlarını gerçekleştirecek **girişimci, yatırımcı ve yöneticileri bir araya getirir**; yatırımcıların ekonomik çıkarlarını korur ve turizm plan ve programlarına destek verir.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Aşağıdaki Uluslararası Anlaşmalarla ilgili verilen bilgilerden hangisi **__yanlıştır__**?",
+      "options": {
+        "A": "Uluslararası anlaşmalar Cumhurbaşkanı tarafından onaylanır.",
+        "B": "Uluslararası anlaşmanın yürürlüğe girebilmesi için Resmi Gazete ’de yayımlanması gerekir.",
+        "C": "Usulüne uygun olarak onaylanmış ve yürürlüğe konulmuş uluslararası anlaşmalar, Anayasa hükmüne eş değerdir.",
+        "D": "Uluslararası anlaşmanın onaylanmasını uygun bulma TBMM tarafından kabul edilen bir kanunla gerçekleşir.",
+        "E": "Uluslararası anlaşmalar işlevleri bakımından akit antlaşma ve kurucu antlaşma olarak iki türden oluşur."
+      },
+      "answer": "C",
+      "explanation": "Anayasa'nın 90. maddesine göre usulüne uygun onaylanıp yürürlüğe konulmuş uluslararası anlaşmalar **kanun hükmündedir**, Anayasa hükmüne eş değer **değildir**.\n\nAnlaşmalar TBMM'nin uygun bulma kanunuyla Cumhurbaşkanınca onaylanır ve Resmî Gazete'de yayımlanarak yürürlüğe girer.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "I. Yirminci yüzyılın ilk yarısında başlayan ve turizm sektöründe bir başlangıç olarak kabul edilen turizm türüdür.\nII. 1960’lardan sonra işçilerin ve orta gelirli insanların öncülük ettiği bir turizm türüdür.\nIII. Almanya ve İskandinav ülkelerinde başlayıp gelişmiştir.\nIV. Bu turizm türünün ön plana çıkan özelliği turistlerin daha çok paket tur tercih etmeleridir.\nV. Bu turizm türünün doğal kaynaklara verdiği zararı gidermek için alternatif turizm türleri ortaya çıkmıştır.\n\nYukarıda genel özellikleri verilen turizm türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kitle turizmi",
+        "B": "Yetişkin turizmi",
+        "C": "Üçüncü yaş turizmi",
+        "D": "Grup turizmi",
+        "E": "Gençlik turizmi"
+      },
+      "answer": "A",
+      "explanation": "Verilen özellikler **kitle turizmini** tanımlar: 20. yüzyılın ilk yarısında başladı, 1960'lardan sonra işçi ve orta gelirlilerle yaygınlaştı, Almanya ve İskandinav ülkelerinde gelişti, **paket turlar** tercih edilir. Doğal kaynaklara verdiği zarar nedeniyle **alternatif turizm** türleri ortaya çıktı.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "I. Sosyal turizm\nII. Kongre turizmi\nIII. Kültürel turizm\nIV. Mağara turizmi\nV. Lüks turizm\n\nYukarıdaki turizm türlerinden hangileri turizm faaliyetlerine katılanların sosyo ekonomik durumları bakımından yapılan ayrıma göre sınıflandırılır?",
+      "options": {
+        "A": "I ve III",
+        "B": "I ve V",
+        "C": "II ve IV",
+        "D": "I, II ve IV",
+        "E": "III, IV ve V"
+      },
+      "answer": "B",
+      "explanation": "Turistik faaliyetlere katılanların **sosyoekonomik durumlarına** göre turizm türleri: **sosyal turizm** (dar gelirlilerin devlet/işveren desteğiyle katıldığı) ve **lüks turizm** (yüksek gelirlilerin).\n\nKongre, kültür ve mağara turizmi ise **amaca/ilgi alanına** göre yapılan sınıflandırmadır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdaki hususlardan hangisi Deniz Turizmi Yönetmeliği kapsamında **__değildir__**?",
+      "options": {
+        "A": "Turizm yatırımı ve turizm işletmesi belgesi olan işletmelerin yönetim, personel ve işletme özelliklerini belirlemek",
+        "B": "Deniz turizmi tesislerine, turizm yatırımı ve turizm işletmesi belgelerinin verilmesini düzenlemek",
+        "C": "Türkiye’de kışlayan veya yabancı bir limandan gelen özel yat veya yabancı bayraklı yatların kendi karasularında uyması gereken kuralları belirlemek",
+        "D": "Türk ve yabancı bayraklı deniz araçlarının karasularımızdaki seyir esaslarını Türkiye’de kalış sürelerini ve kabotaj hakları ile deniz turizminin geliştirilmesi amacıyla alınacak diğer tedbirleri belirlemek",
+        "E": "Turizm yatırımı ve turizm işletmesi belgesi olan işletmelerin uymak zorunda oldukları fiziki şartları tespit etmek"
+      },
+      "answer": "C",
+      "explanation": "Ders kitabına göre Deniz Turizmi Yönetmeliği; deniz turizmi tesislerine belge verilmesini, işletmelerin yönetim-personel-fiziki şartlarını ve deniz araçlarının seyir, kalış süresi ve kabotaj esaslarını düzenler.\n\nÖzel yatların **kendi karasularında** uyacakları kuralları belirlemek bu yönetmeliğin kapsamında değildir.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Otel motel pansiyon ve tatil köyü gibi yerlerdeki konaklama bedelleri ile lokanta ve benzeri yerlerdeki yeme içme bedelleri kaç yıllık zaman aşımı süresine tabidir?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "E",
+      "explanation": "Türk Borçlar Kanunu'na (md. 147) göre otel, motel, pansiyon, tatil köyü gibi yerlerdeki **konaklama bedelleri** ile lokanta ve benzeri yerlerdeki **yeme-içme bedelleri** **5 yıllık** zamanaşımına tabidir.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "I. Özellikle üçüncü yaş turizmine dâhil yaş grubunun tercih ettiği bir turizm çeşididir.\nII. Bu turizm türünün aracı kuruluşu Seyahat Acenteleri ve Seyahat Acenteleri Birliği Kanunu uyarınca işletme belgesi alan A grubu seyahat acenteleri olabilir.\nIII. Bu turizm türü kapsamında faaliyette bulunacak tesislerin sağlık turizmi yetki belgesi alması zorunludur.\nIV. Bu turizm türünün alt dallarından biri de kaplıca turizmidir. Yukarıda genel özellikleri verilen alternatif turizm türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kongre turizmi",
+        "B": "Kruvaziyer turizmi",
+        "C": "Golf turizmi",
+        "D": "Sağlık turizmi",
+        "E": "Spor turizmi"
+      },
+      "answer": "D",
+      "explanation": "Verilen özellikler **sağlık turizmini** tanımlar: özellikle üçüncü yaş grubu tarafından tercih edilir, aracı kuruluşu A grubu seyahat acenteleri olabilir, tesislerin **sağlık turizmi yetki belgesi** alması zorunludur ve **kaplıca (termal) turizmi** alt dallarındandır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Seyahat Acentaları ve Seyahat Acentaları Birliği Kanunu gereğince seyahat acentesi turlarda veya sadece tek bir otelde konaklamayı ve konaklanacak otele ulaşımı içerenler hariç olmak üzere paket turlarda paket tur veya tur başına kaç kişiye kadar **__en az__** bir rehber bulundurmak zorundadır?",
+      "options": {
+        "A": "25",
+        "B": "30",
+        "C": "35",
+        "D": "40",
+        "E": "45"
+      },
+      "answer": "E",
+      "explanation": "Mevzuata göre seyahat acentesi; yalnızca tek bir otelde konaklama ve otele ulaşımı içerenler hariç, paket turlarda **her 45 kişiye kadar en az bir rehber** bulundurmak zorundadır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Kanunlarda veya taraflar arasındaki sözleşmede daha uzun bir süre belirlenmediği takdirde ayıplı hizmetten dolayı sorumluluk ayıp daha sonra ortaya çıkmış olsa bile ------- itibaren iki yıllık zaman aşımına tabidir.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "hizmetin ayıplı olduğunun anlaşıldığı tarihten",
+        "B": "hizmetin yerine getirildiği tarihten",
+        "C": "sözleşmede kararlaştırılan tarihten",
+        "D": "ayıp ihbarında bulunulduğu tarihten",
+        "E": "sözleşmenin yapıldığı tarihten"
+      },
+      "answer": "B",
+      "explanation": "TKHK'ya göre ayıplı hizmetten sorumluluk, ayıp daha sonra ortaya çıksa bile **hizmetin yerine getirildiği (ifa edildiği) tarihten** itibaren **iki yıllık** zamanaşımına tabidir. Ayıp ağır kusur veya hile ile gizlenmişse zamanaşımı uygulanmaz.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Aşağıdakilerden hangisi Birleşmiş Milletler Tüketici Hakları Evrensel Beyannamesi’nde yer alan ve tüketici olarak turistin karşılanması gereken ihtiyaçlarından biri **__değildir__**?",
+      "options": {
+        "A": "Turistin barınma temiz su ulaşım gibi temel ihtiyaçlarının karşılanması",
+        "B": "Turiste sunulan ürün ve hizmetler bakımından onların sağlık ve güvenliğinin korunması",
+        "C": "Turistin satın aldığı ürün ya da hizmetten dolayı uğramış olduğu zararın tazmininin sağlanması",
+        "D": "Turistin ekonomik çıkarlarının korunması ve geliştirilmesi",
+        "E": "Yabancı turistin o ülke vatandaşının sahip olduğu tüm haklardan yararlandırılması"
+      },
+      "answer": "E",
+      "explanation": "BM Tüketici Hakları Evrensel Beyannamesi'ne göre turistin karşılanması gereken ihtiyaçlar: temel ihtiyaçların (barınma, temiz su, ulaşım) karşılanması, **sağlık ve güvenliğin korunması**, **ekonomik çıkarların korunması** ve **zararların tazmini**.\n\n\"Yabancı turistin o ülke vatandaşının sahip olduğu **tüm haklardan** yararlandırılması\" bu ihtiyaçlar arasında sayılmaz.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Aşağıdakilerden hangisi Türkiye'deki tüm kıyılarda imar planı kararı ile inşasına izin verilebilecek yapılardan biri **__değildir__**?",
+      "options": {
+        "A": "Sağlık tesisi",
+        "B": "Gemi söküm yeri",
+        "C": "Yat limanı",
+        "D": "Enerji iletim hattı",
+        "E": "Pompaj istasyonu"
+      },
+      "answer": "A",
+      "explanation": "Kıyı Kanunu'na göre kıyılarda, imar planı kararıyla ancak **kıyıyı kullanmayı gerektiren** yapılara izin verilebilir: iskele, liman, **yat limanı**, **gemi söküm yeri**, **enerji iletim hattı**, **pompaj istasyonu** gibi.\n\n**Sağlık tesisi** kıyıda olmayı gerektiren bir yapı olmadığından izin verilebilecek yapılar arasında değildir.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Üye ülkelere otellerde sembollere dayalı belirli bir bilgilendirme sistemi kurulması tavsiye edilmiş böylece turistlerin alacakları hizmetin düzeyini tahmin edebilmesi ve denetimlerin kolaylaştırılması amaçlanmıştır.\n\nYukarıdaki açıklamaya göre, Avrupa Birliğinde turist haklarına ilişkin olarak gerçekleştirilen uygulama aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Otellerde standart enformasyon oluşturulması",
+        "B": "Paket turlara ilişkin düzenleme yapılması",
+        "C": "Otellerde yangın güvenliğinin sağlanması",
+        "D": "Engelli kişilerin turizm faaliyetlerinden yararlanması",
+        "E": "Ekoturizmin canlandırılmasına yönelik girişimlerde bulunulması"
+      },
+      "answer": "A",
+      "explanation": "AB'nin üye ülkelere otellerde **sembollere dayalı** bilgilendirme sistemi önermesi, **otellerde standart enformasyon oluşturulması** uygulamasıdır. Amaç turistlerin hizmet düzeyini önceden tahmin edebilmesi ve denetimin kolaylaşmasıdır.",
+      "source": "2021-2022 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

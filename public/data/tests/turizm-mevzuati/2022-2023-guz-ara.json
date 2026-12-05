@@ -1,0 +1,287 @@
+{
+  "id": "2022-2023-guz-ara",
+  "courseId": "turizm-mevzuati",
+  "title": "2022-2023 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Kamu hukukunun **__alt__** dalları arasında aşağıdakilerden hangisi **__gösterilemez__**?",
+      "options": {
+        "A": "Anayasa Hukuku",
+        "B": "Ceza Hukuku",
+        "C": "İdare Hukuku",
+        "D": "Vergi Hukuku",
+        "E": "Medeni Hukuk"
+      },
+      "answer": "E",
+      "explanation": "**Kamu hukukunun alt dalları:** anayasa hukuku, idare hukuku, ceza hukuku, vergi hukuku, devletler genel hukuku.\n**Özel hukukun alt dalları:** medeni hukuk, borçlar hukuku, ticaret hukuku, devletler özel hukuku.\n\n**Medeni hukuk** özel hukukun dalıdır, kamu hukukunun alt dalı gösterilemez.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Seyahatin turizm hareketliliği kapsamında değerlendirilebilmesi, aşağıdaki kriterlerden hangisine göre belirlenir?",
+      "options": {
+        "A": "Seyahatin amacı",
+        "B": "Katılımcı sayısı",
+        "C": "Başlangıç destinasyonu",
+        "D": "Varış destinasyonu",
+        "E": "Seyahatin maliyeti"
+      },
+      "answer": "A",
+      "explanation": "Bir seyahatin turizm hareketi sayılıp sayılmayacağına genellikle **seyahatin amacına** bakılarak karar verilir: dinlenme, eğlenme, kültür, sağlık gibi amaçlar turizmdir; ancak çalışmak veya sürekli yerleşmek amacıyla yapılan seyahatler turizm sayılmaz.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "\"Seyahat acentesi, tur operatörü ve turist arasındaki ilişkilerin temel dayanağını sözleşmeler oluşturmaktadır.\"\n\nYukarıdaki ifadeyle turizm hukukun yakından ilişkili olduğu hukuk dalı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Uluslararası Hukuk",
+        "B": "Tüketici Hukuku",
+        "C": "Medeni Hukuk",
+        "D": "Borçlar Hukuku",
+        "E": "Fikri Mülkiyet Hukuku"
+      },
+      "answer": "D",
+      "explanation": "Turizm işletmeleri, seyahat acenteleri, tur operatörleri ve turistler arasındaki ilişkiler **sözleşmelere** dayanır (paket tur, konaklama, devre tatil sözleşmeleri). Sözleşmeler **borçlar hukukunun** konusudur; bu yüzden turizm hukuku en yakından **borçlar hukukuyla** ilişkilidir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Hukuki ilişkinin tarafları arasında statü farklılığı yok ise yani taraflar eşit statüde olup aralarında ast-üst ilişkisi bulunmuyor ise bu ilişkiye uygulanan kural özel hukuk kuralıdır. Aksi takdirde kural kamu hukukuna dahildir.\n\nYukarıda yer alan açıklama hukukun dallara ayrılmasında kullanılan ölçütlerden hangisine ilişkindir?",
+      "options": {
+        "A": "Kuralların mahiyeti teorisi",
+        "B": "Menfaat teorisi",
+        "C": "Sübjektif katılım teorisi",
+        "D": "İçeriğin nesnelliği teorisi",
+        "E": "Egemenlik teorisi"
+      },
+      "answer": "E",
+      "explanation": "**Egemenlik (tabiiyet/ast-üst) teorisi**: hukuki ilişkinin tarafları **eşit statüde** ise kural **özel hukuk**, taraflardan biri (devlet) **üstün konumda** ise **kamu hukuku** kuralıdır.\n\nMenfaat teorisinde ölçüt korunan menfaatin kamuya mı kişiye mi ait olduğudur.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Uluslararası Seyehat Konferansına göre bir ülkeye başka bir ülkeden gelen ve geldiği ülkede konaklama süresi 24 saatten **__fazla__** olan ya da **__en az__** bir geceleme yapan kişiye ne ad verilir?",
+      "options": {
+        "A": "Yabancı turist",
+        "B": "Transit turist",
+        "C": "Günübirlikçi",
+        "D": "Yerli turist",
+        "E": "Yabancı ziyaretçi"
+      },
+      "answer": "A",
+      "explanation": "Uluslararası Seyahat Konferansı'na göre başka bir ülkeden gelip o ülkede **24 saatten fazla** kalan ya da **en az bir geceleme** yapan kişi **yabancı turisttir**.\n\n24 saatten az kalan ve geceleme yapmayan kişi ise **günübirlikçidir (ekskürsiyonist)**.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Uluslararası Turizm Birliği'nde Türkiye'yi asil üye olarak aşağıdaki kurumlardan hangisi temsil etmektedir?",
+      "options": {
+        "A": "Türkiye Turing ve Otomobil Kurumu",
+        "B": "Türkiye Otelciler Federasyonu",
+        "C": "Turizm Otel Yöneticileri Derneği",
+        "D": "Turist Rehberleri Birliği",
+        "E": "Türkiye Turizm Yatırımcıları Derneği"
+      },
+      "answer": "A",
+      "explanation": "Uluslararası Turizm Birliği'nde (**AIT**) Türkiye'yi asil üye olarak **Türkiye Turing ve Otomobil Kurumu (TURİNG)** temsil eder.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Sürdürülebilir ve evrensel olarak erişilebilir turizmin tanıtımından sorumlu kuruluş aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Uluslararası Turizm Birliği",
+        "B": "Birleşmiş Milletler Dünya Turizm Örgütü",
+        "C": "Uluslararası Hava Yolu Taşımacılığı Örgütü",
+        "D": "Dünya Seyahat Acentaları Derneği",
+        "E": "Uluslararası SKAL Dernekleri Federasyonu"
+      },
+      "answer": "B",
+      "explanation": "**BM Dünya Turizm Örgütü (UNWTO)**: **sürdürülebilir, sorumlu ve evrensel olarak erişilebilir** turizmin tanıtımından sorumludur. **Küresel Turizm Etik Kuralları**'nın uygulanmasını teşvik eder ve turizmi Sürdürülebilir Kalkınma Hedeflerine (yoksulluğun azaltılması vb.) ulaşmada bir araç olarak destekler.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Kültür ve Turizm Bakanlığı’nın görevleri arasında aşağıdakilerden hangisi yer **__almaz__**?",
+      "options": {
+        "A": "Ülkede turizme elverişli bütün imkânlarını değerlendirmek",
+        "B": "Seyahat acentesi olan üyelerinin mesleki gelişimine destek sağlamak",
+        "C": "Tarihî ve kültürel varlıkları korumak",
+        "D": "Kültür ve turizmle ilgili tanıtma hizmetlerini yürütmek",
+        "E": "Kültür ve turizm alanlarında her türlü yatırım potansiyelini yönlendirmek"
+      },
+      "answer": "B",
+      "explanation": "Kültür ve Turizm Bakanlığı'nın görevleri: turizme elverişli imkânları değerlendirmek, tarihî ve kültürel varlıkları korumak, tanıtım hizmetlerini yürütmek, yatırımları yönlendirmek.\n\n**Seyahat acentesi üyelerinin mesleki gelişimine destek** olmak Bakanlığın değil, bir meslek kuruluşu olan **TÜRSAB'ın** görevidir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Ülkemizde seyahat sektöründe faaliyet yürüten acentelerin, faaliyetlerinden doğan sorumluluklarını gidermek ve mesleki dayanışmayı sağlamak amacıyla kurulan örgüt aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "TURİNG",
+        "B": "TÜROB",
+        "C": "UNWTO",
+        "D": "TÜRSAB",
+        "E": "TUGEV"
+      },
+      "answer": "D",
+      "explanation": "**TÜRSAB (Türkiye Seyahat Acentaları Birliği)**: seyahat acentelerinin **mesleki dayanışmasını sağlamak**, meslek ahlakını korumak ve faaliyetlerinden doğan sorumluluklarını gidermek amacıyla kanunla kurulmuş meslek kuruluşudur. Tüm acentelerin üye olması zorunludur.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Türkiye’de kamu sektörü ve özel sektör eliyle yapılacak turizm yatırımlarını gerçekleştirecek tüm girişimci, yatırımcı ve yöneticileri bir araya getirmek amacıyla çalışmalar yapan kurum aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "TÜRSAB",
+        "B": "TUREB",
+        "C": "TUGEV",
+        "D": "Türkiye Turizm Yatırımcıları Derneği",
+        "E": "TURİNG"
+      },
+      "answer": "D",
+      "explanation": "**Türkiye Turizm Yatırımcıları Derneği (TTYD)**: kamu ve özel sektör eliyle yapılacak turizm yatırımlarını gerçekleştirecek **girişimci, yatırımcı ve yöneticileri bir araya getirir**; yatırımcıların ekonomik çıkarlarını korur ve turizm plan ve programlarına destek verir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Emekli bir Alman vatandaşının, Türkiye'de bir termal otelde tatilini geçirmesi aşağıdaki hangi turizme örnektir?",
+      "options": {
+        "A": "Spor Turizmi",
+        "B": "İç Turizm",
+        "C": "Dış Pasif Turizm",
+        "D": "Sosyal Turizm",
+        "E": "Üçüncü Yaş Turizmi"
+      },
+      "answer": "E",
+      "explanation": "**Üçüncü yaş turizmi**: genellikle **emekli** ve ileri yaştaki kişilerin katıldığı, sezon dışında da yapılabilen turizm türüdür. Emekli bir Alman'ın termal otelde tatil yapması buna örnektir (ayrıca Türkiye açısından dış aktif turizmdir).",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "46 yaşında, yıl boyunca çalıştıktan sonra ailesi ile birlikte Marmaris'te butik bir otele tatile giden bireyin yaşı dikkate alındığında katıldığı turizm türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gençlik Turizmi",
+        "B": "Kitle Turizmi",
+        "C": "Yetişkin Turizmi",
+        "D": "Spor Turizmi",
+        "E": "Sağlık Turizmi"
+      },
+      "answer": "C",
+      "explanation": "Yaşa göre turizm türleri: **gençlik turizmi** (yaklaşık 15-25 yaş), **yetişkin turizmi** (çalışan, orta yaş grubu) ve **üçüncü yaş turizmi** (emekliler, 60+ yaş).\n\n46 yaşındaki çalışan bir kişinin katıldığı turizm **yetişkin turizmidir**.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Yüzen otel özelliğinde olup, konaklama, yeme-içme, eğlence, spor gibi birçok faktörün oluşturduğu tatilin, paket olarak turiste sunulan turizm türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Lüks turizm",
+        "B": "Sosyal turizm",
+        "C": "Bireysel turizm",
+        "D": "Kruvaziyer turizmi",
+        "E": "Kıyı turizmi"
+      },
+      "answer": "D",
+      "explanation": "**Kruvaziyer turizmi**: \"yüzen otel\" niteliğindeki gemilerde **konaklama, yeme-içme, eğlence ve spor** gibi hizmetlerin bir paket olarak sunulduğu, birden çok limanı kapsayan lüks bir tatil türüdür.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Açık ve temiz havanın şifa verici etkisinden yararlanmak için dağ istasyonlarında ve deniz kenarlarında uygulanan tedavi yöntemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Klimatizm",
+        "B": "Termalizm",
+        "C": "Hidroterapi",
+        "D": "Balneoterapi",
+        "E": "Jeotermal turizm"
+      },
+      "answer": "A",
+      "explanation": "**Klimatizm (iklim tedavisi)**: açık ve temiz havanın şifa verici etkisinden yararlanmak için **dağ istasyonlarında ve deniz kenarlarında** uygulanan tedavi yöntemidir.\n\n**Termalizm** ve **balneoterapi** ise termal su ve kaplıcalarla yapılan tedavilerdir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Aşağıdakilerden hangisi, inanç turizmi kapsamında ülkemizdeki Hristiyanlık açısından önemli yerleri ziyaret etmek isteyen bir turistin ziyaret edeceği yerler arasında yer **__almamaktadır__**?",
+      "options": {
+        "A": "Alaşehir Kilisesi",
+        "B": "Göbekli tepe",
+        "C": "Meryem Ana Evi",
+        "D": "Pisidia Antik Kenti",
+        "E": "Ayasofya Cami"
+      },
+      "answer": "B",
+      "explanation": "Türkiye'de Hristiyanlık için önemli yerler: **Meryem Ana Evi** (Efes/Selçuk), **Alaşehir (Philadelphia) Kilisesi** (Yedi Kilise'den biri), **Pisidia Antiokheia'sı** (Aziz Pavlus'un ziyaret ettiği kent) ve **Ayasofya**.\n\n**Göbeklitepe** ise yaklaşık 12.000 yıllık **Neolitik** bir tapınak alanıdır; Hristiyanlıkla ilgisi yoktur.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Turizm Teşvik Kanunu’na göre belgeli turizm işletmelerinin fiyat tarifelerine ilişkin aşağıdaki ifadelerden hangisi doğru **__değildir__**?",
+      "options": {
+        "A": "Yeme-içme tesislerinde uygulanan fiyatlar liste hâlinde müşteriye sunulur",
+        "B": "Onaylı tarifeler istendiği takdirde müşteriye verilmelidir",
+        "C": "Fiyat listelerinde şikayetlerin yapılacağı mercilerin adres, telefon numaraları ve elektronik posta adresleri belirtilir",
+        "D": "Eğlence tesislerinin fiyatları liste hâlinde müşteriye sunulur",
+        "E": "Konaklama işletmelerinin oda fiyatlarını müşteriye bildirme zorunluluğu yoktur"
+      },
+      "answer": "E",
+      "explanation": "Turizm Teşvik Kanunu'na göre belgeli işletmeler fiyat tarifelerini müşteriye bildirmek zorundadır: yeme-içme ve eğlence tesisleri fiyatları liste hâlinde sunar, onaylı tarifeler istendiğinde verilir ve listelerde şikâyet mercilerinin iletişim bilgileri bulunur.\n\nBu yüzden \"konaklama işletmelerinin oda fiyatlarını müşteriye **bildirme zorunluluğu yoktur**\" ifadesi **yanlıştır**.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "1982 Anayasası kapsamında turistin anayasal hakları arasında aşağıdakilerden hangisi yer almaktadır?",
+      "options": {
+        "A": "Hizmetin yeniden görülmesi",
+        "B": "Sözleşmeden dönme hakkı",
+        "C": "Kişi hürriyeti ve güvenliği",
+        "D": "Paket tur sözleşmesi hakkı",
+        "E": "Uzun süreli tatil hizmeti sözleşmesi hakkı"
+      },
+      "answer": "C",
+      "explanation": "1982 Anayasası'nda turistin de yararlandığı temel haklardan biri **kişi hürriyeti ve güvenliğidir** (md. 19).\n\nSözleşmeden dönme, hizmetin yeniden görülmesi, paket tur ve uzun süreli tatil sözleşmeleri **Tüketicinin Korunması Hakkında Kanun** kapsamındaki haklardır, anayasal hak değildir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Bir turistin Türkiye’de suç işlemesi durumunda uygulanacak hükümler hangi kanun kapsamında belirlenmiştir?",
+      "options": {
+        "A": "Rekabetin Korunması Hakkında Kanun",
+        "B": "Türk Ceza Kanunu",
+        "C": "Turizm Teşvik Kanunu",
+        "D": "Tüketicinin Korunması Hakkındaki Kanun",
+        "E": "Borçlar Kanunu"
+      },
+      "answer": "B",
+      "explanation": "Türkiye'de suç işleyen bir turiste **Türk Ceza Kanunu** uygulanır (ülkesellik ilkesi): Türkiye'de işlenen suçlara, failin vatandaşlığına bakılmaksızın Türk kanunları uygulanır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Tüketicinin Korunması Hakkında Kanun kapsamında, turist açısından bir konaklama işletmesinin web sitesinde ve diğer görsel ilanlarda yer alan nitelik ve niceliğe aykırı olan eksiklikler aşağıdakilerden hangisi ile tanımlanmaktadır?",
+      "options": {
+        "A": "Kusurlu mal",
+        "B": "Eksik hizmet",
+        "C": "Ayıplı hizmet",
+        "D": "Kusurlu hizmet",
+        "E": "Ayıplı mal"
+      },
+      "answer": "C",
+      "explanation": "Tüketicinin Korunması Hakkında Kanun'a göre **ayıplı hizmet**: sözleşmede kararlaştırılana ya da reklam, ilan, web sitesi gibi tanıtımlarda bildirilen nitelik veya niceliğe **aykırı** olan hizmettir.\n\nKonaklama bir **hizmet** olduğu için \"ayıplı mal\" değil \"ayıplı hizmet\" söz konusudur.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Tüketicilere, devre tatil sözleşmesinden doğan haklarından diğer kişilerin geçici olarak yararlanmasına izin vermesi karşılığında gecelik konaklama veya diğer hizmetlere geçici olarak erişim imkânı veren bir sisteme katılma hakkı tanıyan sözleşme aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Uzun Süreli Tatil Hizmeti Sözleşmesi",
+        "B": "Ön Ödemeli Devre Tatil Sözleşmesi",
+        "C": "Değişim Sözleşmesi",
+        "D": "Sınırsız Devre Tatil Sözleşmesi",
+        "E": "Karşılıklı Devre Tatil Sözleşmesi"
+      },
+      "answer": "C",
+      "explanation": "**Değişim sözleşmesi**: devre tatil sahibine, kendi hakkından başkalarının geçici olarak yararlanmasına izin vermesi karşılığında **başka yerlerde konaklama** veya diğer hizmetlere erişim imkânı veren bir **sisteme katılma** hakkı tanır (ör. devre mülk takas sistemleri).",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

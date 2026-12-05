@@ -1,0 +1,287 @@
+{
+  "id": "2023-2024-guz-ara",
+  "courseId": "turizm-mevzuati",
+  "title": "2023-2024 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Kapadokya'yı ziyaret etmek isteyen iki turist tüm konaklama ve ulaşım rezervasyonlarını kendileri yaparak Norveç'ten Türkiye'ye seyahat etmişlerdir.\n\nYukarıdaki örnek dikkate alındığında, aşağıdaki turizm türlerinden hangisinden bahsedilebilir?",
+      "options": {
+        "A": "Bireysel turizm",
+        "B": "Sosyal turizm",
+        "C": "Üçüncü yaş turizmi",
+        "D": "Kongre turizmi",
+        "E": "Kitle turizmi"
+      },
+      "answer": "A",
+      "explanation": "**Bireysel turizm**: turistlerin seyahatlerini bir acente/paket tur olmadan, **konaklama ve ulaşımı kendileri ayarlayarak** yaptığı turizm türüdür.\n\nKitle turizminde ise çoğunlukla paket turlar kullanılır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Aşağıdakilerden hangisi hukukun özelliklerinden biri **__değildir__**?",
+      "options": {
+        "A": "Herkesi bağlayan bir niteliğe sahiptir.",
+        "B": "Devletler arasındaki ilişkileri düzenler.",
+        "C": "Kişiler ile toplum arasındaki ilişkileri düzenler.",
+        "D": "Toplumdaki egemen güç tarafından belirlenir.",
+        "E": "Siyasal bir mekanizmadan bağımsızdır."
+      },
+      "answer": "E",
+      "explanation": "Hukukun özellikleri: **herkes için bağlayıcıdır**, kişiler arası, kişi-toplum ve devletler arası ilişkileri düzenler, toplumdaki **egemen güç** tarafından belirlenir ve **kamu gücüyle desteklenmiş maddi bir yaptırıma** sahiptir.\n\nHukuk egemen güç tarafından konulduğu için **siyasal mekanizmadan bağımsız değildir**.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Uluslararası Seyahat Konferansına göre bir ülkeye başka bir ülkeden gelen ve geldiği ülkede konaklama süresi 24 saatten **__fazla__** olan ya da **__en az__** bir geceleme yapan kişiye ne ad verilir?",
+      "options": {
+        "A": "Yerli turist",
+        "B": "Yabancı turist",
+        "C": "Günübirlikçi",
+        "D": "Yabancı ziyaretçi",
+        "E": "Transit turist"
+      },
+      "answer": "B",
+      "explanation": "Uluslararası Seyahat Konferansı'na göre başka bir ülkeden gelip o ülkede **24 saatten fazla** kalan ya da **en az bir geceleme** yapan kişi **yabancı turisttir**.\n\n24 saatten az kalan ve geceleme yapmayan kişi ise **günübirlikçidir (ekskürsiyonist)**.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Aşağıdakilerden hangisi, inanç turizmi kapsamında ülkemizdeki Hristiyanlık açısından önemli yerleri ziyaret etmek isteyen bir turistin ziyaret edeceği yerler arasında yer **__almamaktadır__**?",
+      "options": {
+        "A": "Alaşehir Kilisesi",
+        "B": "Ayasofya Cami",
+        "C": "Pisidia Antik Kenti",
+        "D": "Meryem Ana Evi",
+        "E": "Göbekli tepe"
+      },
+      "answer": "E",
+      "explanation": "Türkiye'de Hristiyanlık için önemli yerler: **Meryem Ana Evi** (Efes/Selçuk), **Alaşehir (Philadelphia) Kilisesi** (Yedi Kilise'den biri), **Pisidia Antiokheia'sı** (Aziz Pavlus'un ziyaret ettiği kent) ve **Ayasofya**.\n\n**Göbeklitepe** ise yaklaşık 12.000 yıllık **Neolitik** bir tapınak alanıdır; Hristiyanlıkla ilgisi yoktur.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "I. Turistleri ve turizm sektörü kuruluşlarını ilgilendirmektedir.\nII. Ekonomik kurallarını piyasanın belirlediği bir alandır.\nIII. Uluslararası nitelik taşıyan bir alandır.\nIV. Sadece özel hukuk kurallarının uygulandığı bir alandır.\nV. Kolay değiştirilebilir bir yapıya sahip değildir.\n\nYukarıdaki turizm hukukunun **__genel__** özellikleri ile ilgili ifadelerden hangisi/ hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "IV ve V",
+        "D": "I, II ve III",
+        "E": "II, III ve IV"
+      },
+      "answer": "D",
+      "explanation": "Turizm hukukunun genel özellikleri: turistleri ve sektör kuruluşlarını ilgilendirir, ekonomik kurallarını piyasa belirler, **uluslararası nitelik** taşır, **dinamiktir ve kolay değiştirilebilir**, ve hem kamu hem özel hukuk kurallarını içeren **karma** bir hukuk dalıdır.\n\nIV (sadece özel hukuk) ve V (kolay değiştirilemez) yanlıştır; doğru olanlar **I, II ve III**'tür.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "I. Özellikle üçüncü yaş turizmine dâhil yaş grubunun tercih ettiği bir turizm çeşididir.\nII. Bu turizm türünün aracı kuruluşu Seyahat Acenteleri ve Seyahat Acenteleri Birliği Kanunu uyarınca işletme belgesi alan A grubu seyahat acenteleri olabilir.\nIII. Bu turizm türü kapsamında faaliyette bulunacak tesislerin sağlık turizmi yetki belgesi alması zorunludur.\nIV. Bu turizm türünün alt dallarından biri de kaplıca turizmidir. Yukarıda genel özellikleri verilen alternatif turizm türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Spor turizmi",
+        "B": "Sağlık turizmi",
+        "C": "Golf turizmi",
+        "D": "Kruvaziyer turizmi",
+        "E": "Kongre turizmi"
+      },
+      "answer": "B",
+      "explanation": "Verilen özellikler **sağlık turizmini** tanımlar: özellikle üçüncü yaş grubu tarafından tercih edilir, aracı kuruluşu A grubu seyahat acenteleri olabilir, tesislerin **sağlık turizmi yetki belgesi** alması zorunludur ve **kaplıca (termal) turizmi** alt dallarındandır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Paket tur sözleşmeleri aşağıdaki hangi özel hukuk dalı kapsamındadır?",
+      "options": {
+        "A": "Borçlar hukuku",
+        "B": "Vergi hukuku",
+        "C": "Medeni hukuk",
+        "D": "Ticaret hukuku",
+        "E": "Devletler Özel Hukuku"
+      },
+      "answer": "A",
+      "explanation": "**Paket tur sözleşmeleri**, taraflar arasında borç ilişkisi doğuran sözleşmelerdir ve özel hukukun **borçlar hukuku** dalının kapsamındadır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Ziyaret edilen yere göre turizm türleri dikkate alındığında, ABD'den Antalya'ya tatile gelen bir turist aşağıdaki kategorilerden hangisi kapsamında tanımlanabilir?",
+      "options": {
+        "A": "Dış pasif turizm",
+        "B": "İç turizm",
+        "C": "Dış aktif turizm",
+        "D": "Kitle turizmi",
+        "E": "Üçüncü yaş turizmi"
+      },
+      "answer": "C",
+      "explanation": "Ziyaret edilen yere göre turizm türleri:\n• **İç turizm:** vatandaşların kendi ülkelerinde yaptığı turizm\n• **Dış aktif turizm:** yabancıların **ülkemize gelmesi** (döviz girişi sağlar)\n• **Dış pasif turizm:** vatandaşların **yurt dışına gitmesi** (döviz çıkışı)\n\nABD'den Antalya'ya gelen turist Türkiye açısından **dış aktif turizmdir**.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "\"Kira sözleşmesinin tarafları olan kiracı ve kiralayan, emredici hukuk kurallarına aykırı olmamak koşuluyla sözleşme şartlarını belirlemekte aynı serbestliğe sahiptirler.\"\n\nYukarıdaki cümlede vurgulanan sözleşme serbestliği, hukukun sınıflandırılmasında kullanılan hangi ölçüt kapsamında ele alınmaktadır?",
+      "options": {
+        "A": "Karşılıklı Bağımlılık Teorisi",
+        "B": "Meşruluk Teorisi",
+        "C": "Baskınlık Teorisi",
+        "D": "Menfaat Teorisi",
+        "E": "Kuralların Mahiyeti Teorisi"
+      },
+      "answer": "E",
+      "explanation": "Sözleşme serbestliği, kuralların **emredici mi yoksa tamamlayıcı/yorumlayıcı mı** olduğuyla ilgilidir. Bu ayrım **kuralların mahiyeti teorisi** kapsamında ele alınır: özel hukukta taraflar emredici kurallara aykırı olmamak şartıyla serbestçe sözleşme yapabilir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Yüzen otel özelliğinde olup, konaklama, yeme-içme, eğlence, spor gibi birçok faktörün oluşturduğu tatilin, paket olarak turiste sunulan turizm türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sosyal turizm",
+        "B": "Kıyı turizmi",
+        "C": "Bireysel turizm",
+        "D": "Kruvaziyer turizmi",
+        "E": "Lüks turizm"
+      },
+      "answer": "D",
+      "explanation": "**Kruvaziyer turizmi**: \"yüzen otel\" niteliğindeki gemilerde **konaklama, yeme-içme, eğlence ve spor** gibi hizmetlerin bir paket olarak sunulduğu, birden çok limanı kapsayan lüks bir tatil türüdür.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "2634 sayılı Turizm Teşvik Kanunu’nun 10. maddesine göre belgeli işletmelerin uygulayacakları fiyat tarifelerinin hazırlanması ve onaylanmasına dair genel ilkeler ------- tarafından belirlenecektir.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar",
+      "options": {
+        "A": "Turizm Yatırımcıları Birliği",
+        "B": "Türkiye Otelciler Birliği",
+        "C": "Dünya Turizm Örgütü",
+        "D": "Türkiye Seyahat Acentaları Birliği",
+        "E": "Kültür ve Turizm Bakanlığı"
+      },
+      "answer": "E",
+      "explanation": "2634 sayılı Turizm Teşvik Kanunu'nun 10. maddesine göre belgeli işletmelerin fiyat tarifelerinin hazırlanması ve onaylanmasına dair genel ilkeler **Kültür ve Turizm Bakanlığı** tarafından belirlenir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Turizm Teşvik Kanunu’na göre belgeli turizm işletmelerinin fiyat tarifelerine ilişkin aşağıdaki ifadelerden hangisi doğru **__değildir__**?",
+      "options": {
+        "A": "Yeme-içme tesislerinde uygulanan fiyatlar liste hâlinde müşteriye sunulur.",
+        "B": "Konaklama işletmelerinin oda fiyatlarını müşteriye bildirme zorunluluğu yoktur.",
+        "C": "Eğlence tesislerinin fiyatları liste hâlinde müşteriye sunulur.",
+        "D": "Fiyat listelerinde şikayetlerin yapılacağı mercilerin adres, telefon numaraları ve elektronik posta adresleri belirtilir.",
+        "E": "Onaylı tarifeler istendiği takdirde müşteriye verilmelidir."
+      },
+      "answer": "B",
+      "explanation": "Turizm Teşvik Kanunu'na göre belgeli işletmeler fiyat tarifelerini müşteriye bildirmek zorundadır: yeme-içme ve eğlence tesisleri fiyatları liste hâlinde sunar, onaylı tarifeler istendiğinde verilir ve listelerde şikâyet mercilerinin iletişim bilgileri bulunur.\n\nBu yüzden \"konaklama işletmelerinin oda fiyatlarını müşteriye **bildirme zorunluluğu yoktur**\" ifadesi **yanlıştır**.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Kültür ve Turizm Bakanlığı’nın görevleri arasında aşağıdakilerden hangisi yer **__almaz__**?",
+      "options": {
+        "A": "Kültür ve turizm alanlarında her türlü yatırım potansiyelini yönlendirmek",
+        "B": "Kültür ve turizmle ilgili tanıtma hizmetlerini yürütmek",
+        "C": "Tarihî ve kültürel varlıkları korumak",
+        "D": "Seyahat acentesi olan üyelerinin mesleki gelişimine destek sağlamak",
+        "E": "Ülkede turizme elverişli bütün imkânlarını değerlendirmek"
+      },
+      "answer": "D",
+      "explanation": "Kültür ve Turizm Bakanlığı'nın görevleri: turizme elverişli imkânları değerlendirmek, tarihî ve kültürel varlıkları korumak, tanıtım hizmetlerini yürütmek, yatırımları yönlendirmek.\n\n**Seyahat acentesi üyelerinin mesleki gelişimine destek** olmak Bakanlığın değil, bir meslek kuruluşu olan **TÜRSAB'ın** görevidir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Aşağıdakilerden hangisi paket tur satın alan kişinin karşılaşabileceği seyahat **__sonrası__** sorunlardan biridir?",
+      "options": {
+        "A": "Şikayet makamının olmaması",
+        "B": "Aşırı cezalar",
+        "C": "Fiyat",
+        "D": "Otelin konumu",
+        "E": "Hizmet değişikliği"
+      },
+      "answer": "A",
+      "explanation": "Paket turda seyahat **sonrası** karşılaşılan sorunlardan biri **şikâyet makamının olmamasıdır**: tüketici yaşadığı sorun için başvuracağı bir merci bulamaz.\n\nAşırı cezalar, fiyat, otelin konumu ve hizmet değişikliği ise seyahat öncesi veya sırasındaki sorunlardır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Aşağıdakilerden hangisi Türkiye Otelciler Birliği’nin (TÜROB) **__temel__** amaçlarından biri **__değildir__**?",
+      "options": {
+        "A": "Üyelerini sektör içinde ve dışında temsil etmek",
+        "B": "Üyeleri arasında ve turizmle ilgisi bulunan daire, kurum, kuruluş ve kişilerle eşgüdümü sağlamak",
+        "C": "Turizmle ilgili konular, sorunlar ve çözümler üzerinde bilimsel ve pratik çalışmalar yapmak",
+        "D": "Yol haritaları yapmak ve yollara Karayolları Genel Müdürlüğü ve belediyelerle ortaklaşa uluslararası yol işaretleri koymak",
+        "E": "Turizmin ve turistik tesislerin turizmin gereklerine ve değişen eğilimlere uygun olarak gelişimini sağlamak"
+      },
+      "answer": "D",
+      "explanation": "**TÜROB'un** amaçları: üyelerini temsil etmek, turizmle ilgili kurumlarla eşgüdüm sağlamak, bilimsel ve pratik çalışmalar yapmak, turistik tesislerin gelişimini sağlamak.\n\n**Yol haritaları yapmak ve yollara uluslararası yol işaretleri koymak** ise **Türkiye Turing ve Otomobil Kurumu'nun (TURİNG)** faaliyetidir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "-----, turizmin sosyoekonomik katkısını en üst düzeye çıkarmak için Küresel Turizm Etik Kurallarının uygulanmasını teşvik etmekte ve yoksulluğu azaltmaya yönelik Sürdürülebilir Kalkınma Hedeflerine ulaşmada bir araç olarak turizmi teşvik etmeye çalışmaktadır.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "WATA",
+        "B": "AITA",
+        "C": "UNWTO",
+        "D": "BM",
+        "E": "AIT"
+      },
+      "answer": "C",
+      "explanation": "**BM Dünya Turizm Örgütü (UNWTO)**: **sürdürülebilir, sorumlu ve evrensel olarak erişilebilir** turizmin tanıtımından sorumludur. **Küresel Turizm Etik Kuralları**'nın uygulanmasını teşvik eder ve turizmi Sürdürülebilir Kalkınma Hedeflerine (yoksulluğun azaltılması vb.) ulaşmada bir araç olarak destekler.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Bir turistin Türkiye’de suç işlemesi durumunda uygulanacak hükümler hangi kanun kapsamında belirlenmiştir?",
+      "options": {
+        "A": "Türk Ceza Kanunu",
+        "B": "Tüketicinin Korunması Hakkındaki Kanun",
+        "C": "Rekabetin Korunması Hakkında Kanun",
+        "D": "Borçlar Kanunu",
+        "E": "Turizm Teşvik Kanunu"
+      },
+      "answer": "A",
+      "explanation": "Türkiye'de suç işleyen bir turiste **Türk Ceza Kanunu** uygulanır (ülkesellik ilkesi): Türkiye'de işlenen suçlara, failin vatandaşlığına bakılmaksızın Türk kanunları uygulanır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Aşağıdakilerden hangisi Birleşmiş Milletler Tüketici Hakları Evrensel Beyannamesi’nde yer alan ve tüketici olarak turistin karşılanması gereken ihtiyaçlarından biri **__değildir__**?",
+      "options": {
+        "A": "Turistin barınma, temiz su ve ulaşım gibi temel ihtiyaçlarının karşılanması",
+        "B": "Turiste sunulan ürün ve hizmetler bakımından onların sağlık ve güvenliğinin korunması",
+        "C": "Yabancı turistin o ülke vatandaşının sahip olduğu tüm haklardan yararlandırılması",
+        "D": "Turistin satın aldığı ürün ya da hizmetten dolayı uğramış olduğu zararın tazmininin sağlanması",
+        "E": "Turistin ekonomik çıkarlarının korunması ve geliştirilmesi"
+      },
+      "answer": "C",
+      "explanation": "BM Tüketici Hakları Evrensel Beyannamesi'ne göre turistin karşılanması gereken ihtiyaçlar: temel ihtiyaçların (barınma, temiz su, ulaşım) karşılanması, **sağlık ve güvenliğin korunması**, **ekonomik çıkarların korunması** ve **zararların tazmini**.\n\n\"Yabancı turistin o ülke vatandaşının sahip olduğu **tüm haklardan** yararlandırılması\" bu ihtiyaçlar arasında sayılmaz.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Turizm sektörünün gelişiminde ve sorunlarının çözümünde, \"turizm master planı, bölgesel teşvik, yatırım arazilerinin tahsisinde şeffaf sistem ve sürdürülebilir turizm projelerini\" **__ilk__** kez gündeme getiren ulusal turizm örgütü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Turizm Geliştirme ve Eğitim Vakfı",
+        "B": "Türkiye Turizm Yatırımcıları Derneği",
+        "C": "Türkiye Turing ve Otomobil Kurumu",
+        "D": "Türkiye Seyahat Acentaları Birliği",
+        "E": "Türkiye Otelciler Birliği"
+      },
+      "answer": "B",
+      "explanation": "**Türkiye Turizm Yatırımcıları Derneği (TTYD)**; turizm master planı, bölgesel teşvik, yatırım arazilerinin tahsisinde şeffaf sistem ve sürdürülebilir turizm projelerini **ilk kez gündeme getiren** ulusal turizm örgütüdür.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Türkiye’nin **__ilk__** turizm broşürleri, **__ilk__** afişleri, **__ilk__** kara yolu haritalarını bastırmış, **__ilk__** tercüman rehberlik sınavlarını yapmış, turizm ile ilgili **__ilk__** incelemelerini gerçekleştirmiş kurum aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Turizm Geliştirme ve Eğitim Vakfı",
+        "B": "Türkiye Otelciler Birliği",
+        "C": "Türkiye Turing ve Otomobil Kurumu",
+        "D": "Türkiye Seyahat Acentaları Birliği",
+        "E": "Kültür ve Turizm Bakanlığı"
+      },
+      "answer": "C",
+      "explanation": "Türkiye'nin ilk turizm broşürlerini, afişlerini ve kara yolu haritalarını bastıran, ilk tercüman-rehberlik sınavlarını yapan kurum **Türkiye Turing ve Otomobil Kurumu (TURİNG)**'dur (1923).",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

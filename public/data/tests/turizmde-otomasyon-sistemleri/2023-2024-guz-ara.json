@@ -1,0 +1,287 @@
+{
+  "id": "2023-2024-guz-ara",
+  "courseId": "turizmde-otomasyon-sistemleri",
+  "title": "2023-2024 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Aşağıdakilerden hangisi otel yönetim sistemlerinin temel amaçları arasında **__sayılamaz__**?",
+      "options": {
+        "A": "Yönetime zamanında ve kapsamlı rapor sunmak",
+        "B": "Gerekli olmayan kaynak dokümanlarının ve bilgi-işlem süreçlerinin sayısını azaltmak",
+        "C": "Otelin müşteri hizmetlerinin geliştirilmesi ve genişletilmesine katkıda bulunmak",
+        "D": "Tüketiceye, müşteri döngüsünü daha iyi izleme ve denetleme imkânı sağlamak",
+        "E": "Faaliyetler üzerinde daha iyi bir denetim sağlamak"
+      },
+      "answer": "D",
+      "explanation": "Otel yönetim sistemlerinin amaçları: yönetime zamanında ve kapsamlı rapor sunmak, gereksiz belge ve işlem sayısını azaltmak, müşteri hizmetlerini geliştirmek ve faaliyetler üzerinde daha iyi denetim sağlamak.\n\nSistem **işletmenin** kontrolünü güçlendirir; **tüketiciye** müşteri döngüsünü izleme ve denetleme imkânı sağlamak bir amaç değildir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Aşağıdakilerden hangisi akıllı sistemlerin hizmet kalitesine etki eden boyutlarından biridir?",
+      "options": {
+        "A": "İklimlendirme",
+        "B": "Somutlaştırma",
+        "C": "Sadakat",
+        "D": "Kaynak",
+        "E": "Sorumluluk"
+      },
+      "answer": "B",
+      "explanation": "Akıllı sistemlerin hizmet kalitesine etki eden boyutları, hizmet kalitesi (SERVQUAL) boyutlarına dayanır: **somutlaştırma (fiziksel özellikler)**, güvenilirlik, heveslilik/yanıt verebilirlik, güven ve empati.\n\nİklimlendirme, sadakat, kaynak ve sorumluluk bu boyutlar arasında yer almaz.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Ekonomik ve toplumsal yaşamda değişim dalgası olarak, entelektüel sermayenin fiziksel kaynakların önüne geçtiği, teknolojinin bilginin üretimi ve paylaşılması amacıyla kullanıldığı dönemdeki topluma ne ad verilir?",
+      "options": {
+        "A": "Bilgi toplumu",
+        "B": "Tarım toplumu",
+        "C": "Teknoloji toplumu",
+        "D": "İnternet toplumu",
+        "E": "Sanayi toplumu"
+      },
+      "answer": "A",
+      "explanation": "**Bilgi toplumu**: entelektüel sermayenin (bilgi, beceri) fiziksel kaynakların (toprak, makine) önüne geçtiği; teknolojinin bilginin **üretilmesi ve paylaşılması** için kullanıldığı toplumdur.\n\nTarım ve sanayi toplumlarından sonra gelen değişim dalgasıdır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Müşterilere yönelik gerçekleştirilmesi gereken özel uygulamalar hakkında departmanlar arası iletişimin sağlanması amacıyla listeler hazırlanması işine ne ad verilir?",
+      "options": {
+        "A": "Ön kasa işlemleri",
+        "B": "Muhasebe işlemleri",
+        "C": "Takip işlemleri",
+        "D": "Destek işlemler",
+        "E": "Gün sonu işlemleri"
+      },
+      "answer": "C",
+      "explanation": "**Takip işlemleri**: müşterilere yönelik özel uygulamalar (doğum günü, özel istekler, VIP uygulamaları vb.) hakkında departmanlar arasında iletişim sağlamak için listeler hazırlanmasıdır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "İşletmeler için sorun çözme ve karar almada ihtiyaç duyulan bilgileri sağlayan sisteme ne ad verilir?",
+      "options": {
+        "A": "Muhasebe bilgi sistemi",
+        "B": "Yönetim bilgi sistemi",
+        "C": "Pazarlama bilgi sistemi",
+        "D": "Analiz bilgi sistemi",
+        "E": "Maliyet bilgi sistemi"
+      },
+      "answer": "B",
+      "explanation": "**Yönetim bilgi sistemi (YBS)**: yöneticilerin **sorun çözme ve karar alma** süreçlerinde ihtiyaç duyduğu bilgileri doğru zamanda ve doğru biçimde sağlayan sistemdir.\n\nMuhasebe, pazarlama gibi bilgi sistemleri ise YBS'nin alt sistemleridir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Aşağıdakilerden hangisi satış noktasında kullanılan bilgi teknolojileri ile gerçekleştirilen uygulamalardan biri **__değildir__**?",
+      "options": {
+        "A": "Personel performansını belirleyebilme",
+        "B": "Stoklarda barkod kullanabilme",
+        "C": "Kasa takibi ve stok kontrol ile bağlantı sağlama",
+        "D": "Misafirlerin harcamalarındaki limitleri kontrol edebilme",
+        "E": "Otomatik adisyon basarak bedeli oda hesaplarına aktarabilme"
+      },
+      "answer": "A",
+      "explanation": "Satış noktasında (POS) kullanılan bilgi teknolojileriyle stoklarda barkod kullanma, kasa takibi ve stok bağlantısı, misafir harcama limitlerini kontrol etme ve adisyonu otomatik olarak oda hesabına aktarma yapılabilir.\n\n**Personel performansını belirlemek** satış noktası uygulaması değildir; insan kaynakları sürecinin konusudur.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Konaklama işletmelerinin ve konaklama hizmeti veren diğer tür kuruluşların bünyesindeki yönetim süreçlerinin yürütülmesinde faydalanılan yazılımlara ne ad verilir?",
+      "options": {
+        "A": "Bilgi teknolojileri",
+        "B": "Faaliyet yönetimi",
+        "C": "Rapor yönetimi",
+        "D": "Kurumsal kaynak planlama",
+        "E": "Otel yönetim sistemi"
+      },
+      "answer": "E",
+      "explanation": "**Otel (konaklama) yönetim sistemi**: konaklama işletmelerinde rezervasyon, resepsiyon, ön kasa, kat hizmetleri, muhasebe gibi yönetim süreçlerinin yürütülmesinde kullanılan yazılımlardır (ör. Opera, Elektra, Otello).",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Aşağıdakilerden hangisi satışla başlayıp tahsilatla biten hasılat döngüsü kapsamında kullanılan belgeler arasında **__sayılamaz__**?",
+      "options": {
+        "A": "Onaylı fiyat listesi",
+        "B": "Aylık müşteri borç raporu",
+        "C": "Pazarlama Listesi",
+        "D": "Özet satış raporu",
+        "E": "Satış faturası"
+      },
+      "answer": "C",
+      "explanation": "**Hasılat (gelir) döngüsü** satışla başlar, tahsilatla biter. Kullanılan belgeler: müşteri siparişi, **onaylı fiyat listesi**, **sevk irsaliyesi**, **satış faturası**, özet satış raporu, aylık müşteri borç raporu.\n\nÇek kayıtları ve teslim alma raporu **harcama döngüsüne**, mamul talep formu **üretim döngüsüne** aittir; F/K oranı ise bir finansal orandır.\n\n**Pazarlama listesi** bu döngünün belgelerinden değildir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Bilgi ekonomisinin, işe yaramayan araçların, süreçlerin yaratıcılık kullanılarak yeniden çözümlenmesi gerekliliğini ifade eden özelliği aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Üret-Tüketici",
+        "B": "Yakınlaşma",
+        "C": "Bütünleşme",
+        "D": "Sanallaşma",
+        "E": "Yenilikçilik"
+      },
+      "answer": "E",
+      "explanation": "Bilgi ekonomisinin **yenilikçilik** özelliği: işe yaramayan araçların ve süreçlerin **yaratıcılık** kullanılarak yeniden çözümlenmesi, sürekli yenilik yapılması gerekliliğidir.\n\nDiğer özellikler: dijitalleşme, sanallaşma, bütünleşme, aracısızlaşma, yakınlaşma, üret-tüketici, küreselleşme.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Müşteri tüketim tercihlerine ilişkin bilgilerin, garson, barmen gibi yiyecek içecek sunumu yapan personele iletilmesini sağlayan uygulamalara ne ad verilir?",
+      "options": {
+        "A": "Garson Asistanları",
+        "B": "Akıllı şefler",
+        "C": "Müşteri Kartları",
+        "D": "Kalite Geliştiriciler",
+        "E": "Akıllı Kiosklar"
+      },
+      "answer": "A",
+      "explanation": "**Garson asistanları**: garson, barmen gibi servis personelinin kullandığı mobil uygulamalardır. Müşterinin tüketim tercihleri gibi bilgileri personele iletir, siparişin hızlı alınmasını sağlar.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "I. Organizasyonun tarihi\nII. Konaklama gün sayısı\nIII. Masa planı\nIV. Organizasyonun akış programı\n\nYukarıdakilerden hangileri bir banket organizasyonu anlaşma aşamasında işletmenin kullandığı yönetim yazılım sistemine girilmesi gereken bilgilerdendir?",
+      "options": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "II, III ve IV",
+        "D": "I, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "D",
+      "explanation": "Banket organizasyonunda ilk anlaşma aşamasında sisteme girilen bilgiler: organizasyonun **tarihi**, başlangıç-bitiş saatleri, **cinsi**, garanti edilen kuver sayısı, **masa planı**, **akış programı**, menü vb.\n\n**Konaklama gün sayısı** banket organizasyonunun değil, konaklamanın bilgisidir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Aşağıdakilerden hangisi yiyecek içecek ve eğlence yönetim sistemlerinden biri **__değildir__**?",
+      "options": {
+        "A": "Satın alma, tedarik zinciri ve stok yönetim sistemleri",
+        "B": "Satış noktaları yönetim sistemleri",
+        "C": "Etkinlik, toplantı ve banket yönetim sistemleri",
+        "D": "SPA, spor vb. merkezler için geliştirilen yönetim sistemleri",
+        "E": "Kat hizmetleri yönetim sistemleri"
+      },
+      "answer": "E",
+      "explanation": "Yiyecek içecek ve eğlence yönetim sistemleri: satın alma-tedarik zinciri-stok yönetimi, **satış noktaları (POS)**, **etkinlik, toplantı ve banket** yönetimi, **SPA, spor** vb. merkezler için yönetim sistemleri.\n\n**Kat hizmetleri yönetim sistemi** ise konaklama (ön büro) yönetim sistemlerinin bir parçasıdır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdakilerden hangisi Otello Hospitality ERP kapsamında gerçekleştirilebilecek ana işlemlerden biri **__değildir__**?",
+      "options": {
+        "A": "Giriş-çıkış işlemleri",
+        "B": "Paket tur işlemleri",
+        "C": "Emniyet kimlik bildirimi",
+        "D": "Kayıp-bulundu takibi",
+        "E": "Gün sonu işlemleri"
+      },
+      "answer": "B",
+      "explanation": "Otello Hospitality ERP ile giriş-çıkış (check-in/out), emniyet kimlik bildirimi, kayıp-bulundu takibi, gün sonu işlemleri gibi **konaklama işletmesi** işlemleri yürütülür.\n\n**Paket tur işlemleri** bir otel yönetim sisteminin değil, seyahat acentesi/tur operatörü yazılımlarının konusudur.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "I. Satın alma emri\nII. Mahsup fişi\nIII. Kredi kullanım oranı\nIV. Çek kayıtları\n\nYukarıdakilerden hangileri harcama döngüsünün işleyişi sırasında kullanılan belgelerdendir?",
+      "options": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "III ve IV",
+        "D": "I, II ve IV",
+        "E": "II, III ve IV"
+      },
+      "answer": "D",
+      "explanation": "**Harcama döngüsü** (satın alma → ödeme) belgeleri: **satın alma emri**, teslim alma raporu, satıcı faturası, **mahsup fişi**, ödeme fişi, **çek kayıtları**.\n\nKredi kullanım oranı, ücret bordrosu, mamul reçeteleri gibi belgeler bu döngüye ait değildir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Aşağıdakilerden hangisi bilgi teknolojilerinin şimdiki ulaştığı noktaları temsil eden kavramlar arasında **__değerlendirilemez__**?",
+      "options": {
+        "A": "Bulut bilişim",
+        "B": "Nesnelerin interneti",
+        "C": "Kaydi para",
+        "D": "Yapay zekâ",
+        "E": "Arttırılmış gerçeklik"
+      },
+      "answer": "C",
+      "explanation": "Bilgi teknolojilerinin bugün ulaştığı noktayı temsil eden kavramlar: **bulut bilişim**, **nesnelerin interneti**, **yapay zekâ**, **artırılmış gerçeklik**, büyük veri.\n\n**Kaydi para** (banka hesaplarındaki para) bir bankacılık/ekonomi kavramıdır, bilgi teknolojisi kavramı değildir.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Aşağıdakilerden hangisi bilgisayar sisteminde **__temel__** olarak bulunan birimler arasında **__sayılamaz__**?",
+      "options": {
+        "A": "Çıkış birimleri",
+        "B": "Merkezi işlem birimi",
+        "C": "Kopyalama birimi",
+        "D": "Giriş birimleri",
+        "E": "İletişim birimleri"
+      },
+      "answer": "C",
+      "explanation": "Bir bilgisayar sisteminde temel olarak **giriş birimleri**, **merkezi işlem birimi (CPU)**, **çıkış birimleri**, bellek/depolama ve **iletişim birimleri** bulunur.\n\n**Kopyalama birimi** diye bir temel birim yoktur.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Artan rekabet koşulları altında günümüzün en değerli üretim faktörü aşağıdakilerden hangisi kabul edilir?",
+      "options": {
+        "A": "Toprak",
+        "B": "İnsan kaynağı",
+        "C": "Sermaye",
+        "D": "Bilgi",
+        "E": "Girişimci"
+      },
+      "answer": "D",
+      "explanation": "Günümüzde artan rekabet koşullarında en değerli üretim faktörü **bilgi** kabul edilir. Klasik üretim faktörleri (toprak, emek, sermaye, girişimci) bilgi ile birlikte kullanıldığında değer kazanır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Tüm konaklama yönetim sistemi içerisinde yer alan raporların ve grafik teknolojilerinin yürütüldüğü modül aşağıdakilerden hangisiyle ifade edilmektedir?",
+      "options": {
+        "A": "İş zekâsı modülü",
+        "B": "CRM modülü",
+        "C": "Sadakat yönetimi modülü",
+        "D": "Muhasebe modülü",
+        "E": "Demirbaş yönetimi"
+      },
+      "answer": "A",
+      "explanation": "**İş zekâsı (Business Intelligence) modülü**: konaklama yönetim sistemindeki verilerden **raporların ve grafiklerin** üretildiği, yöneticilere analiz ve karar desteği sağlayan modüldür.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Şirketin müşteri ve tedarikçileri ile arasında geçen tüm işlemlerin toplandığı hesap aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Muhasebe bilgi sistemi",
+        "B": "Cari hesap",
+        "C": "Yönetim bilgi sistemi",
+        "D": "Yevmiye maddeleri",
+        "E": "Gelir döngüsü"
+      },
+      "answer": "B",
+      "explanation": "**Cari hesap**: işletmenin **müşterileri ve tedarikçileri** ile arasında geçen tüm alacak-borç işlemlerinin toplandığı hesaptır.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "------- , işletmenin misyon ve vizyonunu gerçekleştirebilmek için çalışanlar ve yöneticiler tarafından sahip olunan ya da geliştirilen entelektüel sermayenin yönetimini ifade eder.\n\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Veri yönetimi",
+        "B": "Pazarlama yönetimi",
+        "C": "İşletme yönetimi",
+        "D": "Bilgi yönetimi",
+        "E": "Üstbilgi yönetimi"
+      },
+      "answer": "E",
+      "explanation": "Resmî cevap anahtarında bu sorunun cevabı **E (Üstbilgi yönetimi)** olarak verilmiştir.\n\nNot: Entelektüel sermayenin yönetimi genel literatürde çoğunlukla \"bilgi yönetimi\" olarak da anılır. Sınavda bu soru çıkarsa anahtardaki cevabı (**üstbilgi yönetimi**) esas alın.",
+      "source": "2023-2024 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

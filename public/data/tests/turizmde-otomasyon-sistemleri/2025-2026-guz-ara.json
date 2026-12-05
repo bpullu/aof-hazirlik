@@ -1,0 +1,287 @@
+{
+  "id": "2025-2026-guz-ara",
+  "courseId": "turizmde-otomasyon-sistemleri",
+  "title": "2025-2026 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Aşağıdakilerden hangisi üçüncü parti destek sistemlerinin **__temel__** fonksiyonlarından biri **__değildir__**?",
+      "options": {
+        "A": "Geçiş kontrolü ve denetimi işlemleri",
+        "B": "Otomatik kayıt işlemleri",
+        "C": "Raporlama",
+        "D": "Satış işlemleri",
+        "E": "Simultane tercüme hizmetleri"
+      },
+      "answer": "D",
+      "explanation": "Kongre, fuar vb. organizasyonlarda kullanılan üçüncü parti destek sistemlerinin işlevleri: geçiş kontrolü ve denetimi, **otomatik kayıt**, raporlama, ziyaret istatistikleri, **simultane tercüme** gibi destek hizmetleri.\n\n**Satış işlemleri** bu destek sistemlerinin temel fonksiyonu değildir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Ürünlerin, fikirlerin, kültürlerin ve dünya görüşlerinin alışverişinden doğan uluslararası bütünleşme sürecine ne ad verilir?",
+      "options": {
+        "A": "Yakınlaşma",
+        "B": "Küreselleşme",
+        "C": "Sanallaşma",
+        "D": "Aracısızlaşma",
+        "E": "Yenilikçilik"
+      },
+      "answer": "B",
+      "explanation": "**Küreselleşme**: ürünlerin, fikirlerin, kültürlerin ve dünya görüşlerinin alışverişinden doğan **uluslararası bütünleşme** sürecidir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Misafir deneyimi arttırma, misafir sadakat programı, misafir değerleme, misafirlere yönelik mobil uygulamalar ve üyelik sistemleri, konaklama işletmelerinde hangi yönetim sistemine örnek olarak verilebilir?",
+      "options": {
+        "A": "Muhasebe yönetimi sistemleri",
+        "B": "Getiri yönetimi sistemleri",
+        "C": "İnsan kaynakları yönetimi sistemleri",
+        "D": "Satış noktaları yönetim sistemi",
+        "E": "Müşteri ilişkileri yönetimi sistemleri"
+      },
+      "answer": "E",
+      "explanation": "**Müşteri ilişkileri yönetimi (CRM) sistemleri**: misafir deneyimini artırma, sadakat programları, misafir değerlendirme, mobil uygulamalar ve üyelik sistemleri gibi **müşteriyle uzun süreli ilişki** kurmaya yönelik uygulamaları kapsar.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "İnsan kaynakları döngüsünde kullanılan, İşverenlerin ödedikleri ücretlere ilişkin olarak tutmaya mecbur oldukları belgeye ne ad verilir?",
+      "options": {
+        "A": "Ücret bordrosu",
+        "B": "Mamul reçeteleri",
+        "C": "Ödeme fişi",
+        "D": "İşe giriş bildirgesi",
+        "E": "Personel sivil bilgileri formu"
+      },
+      "answer": "A",
+      "explanation": "**Ücret bordrosu**: işverenlerin ödedikleri ücretlere ilişkin olarak tutmak **zorunda** oldukları belgedir; insan kaynakları (personel) döngüsünde kullanılır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Aşağıdakilerden hangisi Opera OYS (Otel Yönetim Sistemi) **__temel__** işlevlerinden biri **__değildir__**?",
+      "options": {
+        "A": "Yeni rezervasyon",
+        "B": "Grup işlemleri",
+        "C": "Hızlı tuşlar",
+        "D": "Oda tahsisi",
+        "E": "İş zekâsı"
+      },
+      "answer": "E",
+      "explanation": "Opera OYS'nin temel işlevleri rezervasyon (yeni rezervasyon, grup işlemleri), resepsiyon (oda tahsisi), ön kasa, odalar yönetimi ve hızlı tuşlar gibi diğer işlemlerdir.\n\n**İş zekâsı** Opera'nın temel işlevleri arasında sayılmaz.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Konaklama yönetim sistemlerindeki satış noktası (POS) yönetimi en çok hangi alanda kullanılmaktadır?",
+      "options": {
+        "A": "İnsan kaynakları",
+        "B": "Müşteri ilişkileri",
+        "C": "Kat hizmetleri",
+        "D": "Yiyecek-içecek satışları",
+        "E": "Rezervasyon işlemleri"
+      },
+      "answer": "D",
+      "explanation": "Konaklama yönetim sistemlerindeki **satış noktası (POS) yönetimi** en çok **yiyecek-içecek satışlarında** (restoran, bar, oda servisi) kullanılır. Bu satışlar doğrudan misafirin oda hesabına aktarılabilir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "İşletmeler için sorun çözme ve karar almada ihtiyaç duyulan bilgileri sağlayan sisteme ne ad verilir?",
+      "options": {
+        "A": "Yönetim bilgi sistemi",
+        "B": "Analiz bilgi sistemi",
+        "C": "Muhasebe bilgi sistemi",
+        "D": "Pazarlama bilgi sistemi",
+        "E": "Maliyet bilgi sistemi"
+      },
+      "answer": "A",
+      "explanation": "**Yönetim bilgi sistemi (YBS)**: yöneticilerin **sorun çözme ve karar alma** süreçlerinde ihtiyaç duyduğu bilgileri doğru zamanda ve doğru biçimde sağlayan sistemdir.\n\nMuhasebe, pazarlama gibi bilgi sistemleri ise YBS'nin alt sistemleridir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Aşağıdakilerden hangisi muhasebe bilgi sisteminde yer alan alt döngülerden biridir?",
+      "options": {
+        "A": "Lojistik döngüsü",
+        "B": "Müşteri hizmetleri döngüsü",
+        "C": "Hasılat döngüsü",
+        "D": "Rekabet döngüsü",
+        "E": "Pazarlama döngüsü"
+      },
+      "answer": "C",
+      "explanation": "Muhasebe bilgi sisteminin alt döngüleri: **hasılat (gelir) döngüsü**, **harcama döngüsü**, **üretim döngüsü**, **insan kaynakları (personel) döngüsü** ve **finansman döngüsü**.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Aşağıdaki masa düzenlerinden hangisi az misafirli iş toplantıları için uygundur?",
+      "options": {
+        "A": "Dağınık masa düzeni",
+        "B": "U şeklinde masa düzeni",
+        "C": "Yuvarlak masa düzeni",
+        "D": "T şeklinde masa düzeni",
+        "E": "I şeklinde masa düzeni"
+      },
+      "answer": "B",
+      "explanation": "**U şeklinde masa düzeni**, katılımcıların birbirini ve sunum yapan kişiyi rahatça görebildiği bir düzendir. Bu yüzden **az misafirli iş toplantıları**, eğitim ve seminerler için uygundur.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Aşağıdakilerden hangisi bilgi yönetiminin **__temel__** unsurlarından biri **__değildir__**?",
+      "options": {
+        "A": "Kararlılık",
+        "B": "Liderlik",
+        "C": "Ölçüm",
+        "D": "Teknoloji",
+        "E": "Kültür"
+      },
+      "answer": "A",
+      "explanation": "Bilgi yönetiminin temel unsurları: **liderlik**, **kültür**, **teknoloji** ve **ölçüm**.\n\n**Kararlılık** bu unsurlar arasında yer almaz.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Aşağıdakilerden hangisi SPA, spor, güzellik vb. merkezlerde kullanılan otomasyon sistemlerinin **__temel__** bileşenlerinden biri **__değildir__**?",
+      "options": {
+        "A": "Satış noktaları yönetimi",
+        "B": "Üyelik yönetimi",
+        "C": "Stok yönetimi",
+        "D": "Araç yönetimi",
+        "E": "Rezervasyon yönetimi"
+      },
+      "answer": "D",
+      "explanation": "SPA, spor, güzellik merkezlerinde kullanılan otomasyon sistemlerinin bileşenleri: **üyelik yönetimi**, **rezervasyon (randevu) yönetimi**, **satış noktaları yönetimi**, **stok yönetimi**.\n\n**Araç yönetimi** bu bileşenlerden biri değildir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Aşağıdakilerden hangisi işletmelerde, muhasebe bilgi sisteminin oluşturulmasında dikkate alınması gereken ilkelerden biri **__değildir__**?",
+      "options": {
+        "A": "Uygun Maliyet İlkesi",
+        "B": "Raporlama İlkesi",
+        "C": "İnsan Etkeni İlkesi",
+        "D": "Örgüt Yapısı İlkesi",
+        "E": "İçe dönük olma İlkesi"
+      },
+      "answer": "E",
+      "explanation": "Muhasebe bilgi sisteminin oluşturulmasında dikkate alınan ilkeler: **uygun maliyet**, **raporlama**, **insan etkeni**, **örgüt yapısı**, veri biriktirme ve işleme, esneklik ve kontrol ilkeleri.\n\n**İçe dönük olma ilkesi** bu ilkelerden biri değildir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdakilerden hangisi konaklama işletmelerinde bulut teknolojilerinin sağladığı avantajlardan biridir?",
+      "options": {
+        "A": "İşgücünü tamamen ortadan kaldırması",
+        "B": "Oda fiyatlarını sabitlemesi",
+        "C": "İlk yatırım maliyetini ortadan kaldırması",
+        "D": "İnternet ihtiyacını azaltması",
+        "E": "Müşteri şikâyetlerinin azalması"
+      },
+      "answer": "C",
+      "explanation": "Bulut teknolojilerinde yazılım ve sunucular internet üzerinden **kiralanarak** kullanılır. Bu yüzden işletmenin pahalı sunucu ve lisans almasına gerek kalmaz; **ilk yatırım maliyeti ortadan kalkar**.\n\nİşgücünü tamamen kaldırmaz ve internet ihtiyacını azaltmaz, aksine artırır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Aşağıdakilerden hangisi satın alma, tedarik zinciri ve stok yönetimi sistemleri ile yürütülen sürecin aşamalarından biri **__değildir__**?",
+      "options": {
+        "A": "Üye cari hesabı oluşturma",
+        "B": "Satın alma sözleşmesi",
+        "C": "Tedarikçi belirleme",
+        "D": "İç istek",
+        "E": "İhtiyaçların tespiti"
+      },
+      "answer": "A",
+      "explanation": "Satın alma, tedarik zinciri ve stok yönetimi sürecinin aşamaları: **ihtiyaçların tespiti**, **iç istek**, **tedarikçi belirleme**, **satın alma sözleşmesi**, mal kabul ve stok takibi.\n\n**Üye cari hesabı oluşturma** bu sürecin aşaması değildir (üyelik yönetiminin konusudur).",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Aşağıdakilerden hangisi yapılan işlere göre, tek bir iş için kullanılan donanımlardan biri **__değildir__**?",
+      "options": {
+        "A": "Deprem tanıma sistemi",
+        "B": "Araç takip sistemi",
+        "C": "Plaka tanıma sistemi",
+        "D": "Güvenlik ve kamera sistemleri",
+        "E": "Otomatik kapılar"
+      },
+      "answer": "D",
+      "explanation": "Yapılan işlere göre donanımlar ikiye ayrılır:\n• **Tek bir iş için kullanılanlar**: plaka tanıma, araç takip, otomatik kapılar, deprem tanıma sistemleri.\n• **Birden çok iş yapabilenler**: sunucu ve terminal bilgisayarlar, güvenlik ve kamera sistemleri gibi çok amaçlı donanımlar.\n\nBu yüzden **güvenlik ve kamera sistemleri** tek bir iş için kullanılan donanımlardan sayılmaz.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Aşağıdakilerden hangisi ön kasa işlemlerinde gerçekleştirilen faaliyetlerden biridir?",
+      "options": {
+        "A": "Oda temizliği",
+        "B": "Oda doluluk raporu hazırlama",
+        "C": "Döviz işlemleri",
+        "D": "Rezervasyon kaydı",
+        "E": "Personel seçimi"
+      },
+      "answer": "C",
+      "explanation": "**Ön kasa işlemleri**: misafir hesaplarının tutulması, ödeme alma, faturalandırma, **döviz işlemleri**, kasa kapanışı gibi finansal işlemlerdir.\n\nOda temizliği kat hizmetlerinin, rezervasyon kaydı rezervasyon biriminin işidir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Turizm işletmelerinde muhasebe bilgi sisteminin yöneticilere sağladığı **__en önemli__** katkı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İşletmenin finansal durumunu sadece dış kullanıcılara aktarmak",
+        "B": "Pazarlama faaliyetlerinin doğrudan yürütülmesini sağlamak",
+        "C": "Üretim sürecinde sadece harcamaları kaydetmek",
+        "D": "Müşteri memnuniyetini ölçmek için anket uygulamalarını yapmak",
+        "E": "Karar alma sürecinde kullanılacak maliyet ve finansal verileri sunmak"
+      },
+      "answer": "E",
+      "explanation": "Muhasebe bilgi sisteminin yöneticilere en önemli katkısı, **karar alma sürecinde** kullanılacak **maliyet ve finansal verileri** zamanında ve doğru biçimde sunmasıdır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Ağırlama tesislerinde snack bar, lobi bar, Amerikan Bar, restoranlar gibi yiyecek içecek hizmeti sunulan mekânların kasiyer bölümünde, çoğunlukla kasanın bulunduğu noktada bulunan, tüm menünün bir arada görülebileceği, sipariş alma, adisyon yazdırma, fatura yazdırma, hesap kesme ve hesap tahsilatı gibi işlemlerin bir arada gerçekleştirilebildiği bilgisayarlardır.\n\nYukarıda verilen tanımda hangi satış noktası (POS) sistemi donanımı açıklanmaktadır?",
+      "options": {
+        "A": "İletişim Birimi",
+        "B": "Sabit Terminal",
+        "C": "Makbuz Yazıcılar",
+        "D": "El Terminali",
+        "E": "Sipariş Yazıcısı"
+      },
+      "answer": "B",
+      "explanation": "**Sabit terminal**: kasanın bulunduğu noktada duran, tüm menünün görülebildiği bilgisayardır. Sipariş alma, adisyon ve fatura yazdırma, hesap kesme ve tahsilat gibi işlemler burada bir arada yapılır.\n\n**El terminali** ise garsonun masada sipariş aldığı taşınabilir cihazdır.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Aşağıdakilerden hangisi bilgi teknolojilerinin gelişim süreci dönemleri arasında **__yer almaz__**?",
+      "options": {
+        "A": "Mikro dönem",
+        "B": "Veri işleme dönemi",
+        "C": "İcat dönemi",
+        "D": "Büyük Veri dönemi",
+        "E": "Ağ dönemi"
+      },
+      "answer": "C",
+      "explanation": "Bilgi teknolojilerinin gelişim süreci dört dönemde incelenir: **veri (bilgi) işleme dönemi**, **mikro dönem**, **ağ dönemi** ve **büyük veri dönemi**.\n\n**İcat dönemi** bu dönemler arasında yer almaz.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Aşağıdakilerden hangisi bilgi toplumu olarak adlandırılan dönemi şekillendiren teknolojik sistem unsurları içinde sayılabilir?",
+      "options": {
+        "A": "İş gücünü ikame eden makineler",
+        "B": "Beyin gücünü takviye eden bilgisayarlar",
+        "C": "Görsel ve yazılı kitle iletişim araçları",
+        "D": "Mekanik teknoloji devrimi",
+        "E": "Montaj hattına dayalı üretim teknikleri"
+      },
+      "answer": "B",
+      "explanation": "Bilgi toplumunu şekillendiren teknolojik unsurlar: **beyin gücünü takviye eden bilgisayarlar**, bilgi teknolojileri devrimi, bilgi ve yönetim teknolojilerine dayalı üretim teknikleri.\n\nMakineler, mekanik teknoloji ve montaj hattı **sanayi toplumuna** aittir.",
+      "source": "2025-2026 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

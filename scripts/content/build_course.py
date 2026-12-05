@@ -18,7 +18,8 @@ def fmt(text):
     text = text.replace(' \u0327', '').replace('\u0327', '')
     for a, b in (('birideğildir', 'biri __değildir__'), ('__enfazla__', '__en fazla__'), ('zorunludeğildir', 'zorunlu __değildir__'),
                  ('yeralmaz', 'yer __almaz__'), ("__projelerini''__", "projelerini\""), ('refahdesteklemesi', 'refahı desteklemesi'),
-                 ('aşağidakilerden', 'aşağıdakilerden')):
+                 ('aşağidakilerden', 'aşağıdakilerden'), ('ekonomisitemel', 'ekonomisi temel'),
+                 ('(POS)sistemi', '(POS) sistemi'), ('\nII. Açık üretim', '\nIII. Açık üretim')):
         text = text.replace(a, b)
     text = re.sub(r'\s+([?.,])', r'\1', text) if False else text
     # bitişik altı çizili kelimeleri birleştir, kalın yap
@@ -45,7 +46,7 @@ def main(cid):
                     for k, v in patch.items():
                         if k == 'options': q['options'].update(v)
                         else: q[k] = v
-            q['options'] = {k: re.sub(r'([a-zçğıöşü])([A-ZÇĞİÖŞÜ])', r'\1 \2', v) for k, v in q['options'].items()}
+            q['options'] = {k: re.sub(r'([a-zçğıöşü]{2})([A-ZÇĞİÖŞÜ])', r'\1 \2', v).replace('Elektra Phone', 'ElektraPhone') for k, v in q['options'].items()}
             i = qid(q, q['answer'])
             assert q['answer'] in q['options'], (src, q['n'], q['answer'])
             assert len(q['options']) == 5 and all(q['options'].values()), (src, q['n'])

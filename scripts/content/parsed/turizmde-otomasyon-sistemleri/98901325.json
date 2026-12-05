@@ -82,13 +82,13 @@
   },
   {
    "n": 7,
-   "text": "",
+   "text": "İşletmeler için sorun çözme ve karar almada ihtiyaç duyulan bilgileri sağlayan sisteme ne ad verilir?",
    "options": {
-    "A": "",
-    "B": "",
-    "C": "",
-    "D": "",
-    "E": ""
+    "A": "Yönetim bilgi sistemi",
+    "B": "Analiz bilgi sistemi",
+    "C": "Muhasebe bilgi sistemi",
+    "D": "Pazarlama bilgi sistemi",
+    "E": "Maliyet bilgi sistemi"
    },
    "answer": "A",
    "cancelled": false

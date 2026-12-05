@@ -81,3 +81,21 @@ Kullanıcı uygulama içinden kişisel olarak da arşivleyip silebilir; bu local
   `python3 -I scripts/content/kkp_build.py` ile JSON'ları yeniden üret.
 - PDF'lerde B kitapçığı varsa A ile aynı soruların karışık sırasıdır; yalnızca A eklenir (B anahtarı A'yı doğrulamak için kullanılabilir).
 - Sınav PDF'leri görüntü tabanlıdır (metin katmanı yok): `pdftoppm -r 110 -png` ile sayfalara çevirip görsel olarak oku.
+
+## Metin tabanlı sınav PDF'leri (Turizm dersleri) — otomatik hat
+Bu PDF'lerde metin katmanı var ama üzerinde gri filigran bulunur. Adımlar:
+1. `python3 -I scripts/content/parse_exam.py kaynak/<ders>/<x>.pdf > scripts/content/parsed/<ders-id>/<x>.json`
+   (`pdf_extract.py`: yalnızca siyah karakterleri alır, sütunları ayırır, altı çizili kelimeleri `__…__` yapar;
+   cevap anahtarı "1 2 … 10" satırları + harf satırlarından okunur; iptal edilen soru atlanır; yalnız A kitapçığı).
+   Parser'ın kaçırdığı/yanlış okuduğu yerleri (görsel soru, boş anahtar hücresi) parsed JSON'da elle düzelt.
+2. `python3 -I scripts/content/dump_unique.py scripts/content/parsed/<ders-id>` → tekrar eden soruları birleştirip
+   `[qid] soru || şıklar => cevap` listeler. qid = md5(normalize(soru) | normalize(doğru şık))[:6].
+3. `scripts/content/explanations/<mod>.py`: `TESTS` (kaynak → test id, başlık), `E` (qid → açıklama), opsiyonel `PATCHES`
+   (`(kaynak, soru no) → {'options': {...}}` vb.).
+4. `python3 -I scripts/content/build_course.py <ders-id>` → test JSON'larını ve index.json'daki ders kaydını yazar,
+   eksik açıklamaları listeler. Metin temizlikleri (`fmt`) ve bitişik kelime ayırma bu betikte.
+5. `node scripts/validate.mjs`.
+
+Eklenenler: Turizm Ekonomisi (6 test), Konaklama İşletmeciliği (5), Turizm Mevzuatı (5), Turizmde Otomasyon Sistemleri (5).
+Aynı PDF iki kez gönderildiyse (md5 aynı) bir kez eklenir.
+Bilinen notlar: Konaklama 2021-22'de bir soru iptal (19 soru); Otomasyon 2023-24 s.20'nin resmî cevabı "Üstbilgi yönetimi".

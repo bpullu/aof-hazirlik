@@ -1,0 +1,287 @@
+{
+  "id": "2022-2023-guz-ara",
+  "courseId": "turizmde-otomasyon-sistemleri",
+  "title": "2022-2023 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Aşağıdaki seçeneklerden hangisi bilgisayarı oluşturan donanım parçalarından biri **__değildir__**?",
+      "options": {
+        "A": "Veri İşleme Donanımları",
+        "B": "Giriş Donanımları",
+        "C": "İç Donanımlar",
+        "D": "Çıkış Donanımları",
+        "E": "Dış Donanımlar"
+      },
+      "answer": "A",
+      "explanation": "Bilgisayarı oluşturan donanım parçaları: **giriş donanımları**, **çıkış donanımları**, **iç donanımlar** (anakart, işlemci, bellek vb.) ve **dış donanımlar**.\n\n\"Veri işleme donanımları\" bu sınıflandırmada yer almaz.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Aşağıdaki modüllerden hangisi aracılığıyla iş tanımları yapılmakta, personel bilgileri takip edilmekte ve eğitim programları oluşturulmaktadır?",
+      "options": {
+        "A": "ETS muhasebe yönetimi",
+        "B": "İK performans yönetimi",
+        "C": "POS yönetimi",
+        "D": "ETS personel ve bordro yönetimi",
+        "E": "Stok ve maliyet yönetimi"
+      },
+      "answer": "B",
+      "explanation": "**İK performans yönetimi** modülü ile iş tanımları yapılır, personel bilgileri ve performansı takip edilir, eğitim programları oluşturulur.\n\nBordro modülü ise ücret hesaplamalarıyla ilgilidir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Aşağıdakilerden hangisi Elektra OYS modüler yapısı arasında yer **__almaz__**?",
+      "options": {
+        "A": "iSafe modülü",
+        "B": "Sadakat yönetimi",
+        "C": "Pos yönetimi",
+        "D": "Kayıt kartı",
+        "E": "Üyelik yönetimi"
+      },
+      "answer": "D",
+      "explanation": "Elektra otel yönetim sistemi modüler bir yapıya sahiptir: **iSafe**, **sadakat yönetimi**, **POS yönetimi**, **üyelik yönetimi**, OPEX, kanal yönetimi, ElektraPhone, Kimlikokur gibi modüller bulunur.\n\n**Kayıt kartı** bir modül değil, check-in sırasında doldurulan belgedir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Yapay zekanın tanımı aşağıdaki seçeneklerden hangisinde doğru olarak verilmiştir?",
+      "options": {
+        "A": "Bir bilgisayarın veya bilgisayar kontrolündeki bir robotun çeşitli faaliyetleri zeki canlılara benzer şekilde yerine getirme kabiliyeti.",
+        "B": "Fiziksel nesnelerin birbirleriyle veya daha büyük sistemlerle bağlantılı olduğu iletişim ağı.",
+        "C": "Belirli bir amaca yönelik olarak bilgilerin analiz ve gruplama işlemlerinden geçirilerek yorumlama ile elde edilen bilgi.",
+        "D": "Gerçek dünyadaki çevrenin ve içindekilerin, bilgisayar tarafından üretilen ses, görüntü gibi verilerle zenginleştirilen fiziksel görünümü.",
+        "E": "Bilgisayarlar ve diğer cihazlar için istendiği zaman kullanılabilen ve kullanıcılar arasında paylaşılan bilgisayar kaynakları sağlayan, internet tabanlı bilişim hizmetleri."
+      },
+      "answer": "A",
+      "explanation": "**Yapay zekâ**: bir bilgisayarın ya da bilgisayar kontrolündeki bir robotun, çeşitli faaliyetleri **zeki canlılara benzer şekilde** yerine getirme kabiliyetidir.\n\nB nesnelerin internetini, D artırılmış gerçekliği, E bulut bilişimi tanımlar.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Aşağıdakilerden hangisi konaklama yönetim sistemleri kapsamında yapılandırılan muhasebe modüllerinin temel işlevlerinden biri **__değildir__**?",
+      "options": {
+        "A": "Kâr zarar analizi",
+        "B": "Finansal planlama",
+        "C": "Stok ve maliyet analizleri",
+        "D": "E-fatura işlemleri",
+        "E": "Oda değişimleri"
+      },
+      "answer": "E",
+      "explanation": "Konaklama yönetim sistemlerindeki muhasebe modülleri kâr-zarar analizi, finansal planlama, stok ve maliyet analizleri, e-fatura işlemleri gibi **mali** işlevleri yürütür.\n\n**Oda değişimleri** resepsiyon (ön büro) işlemidir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Aşağıdakilerden hangisi bilgi güvenliğini ihlal eden olaylara bir örnek **__olamaz__**?",
+      "options": {
+        "A": "Oltalama",
+        "B": "Taşınır cihaz kaybı",
+        "C": "Yetkilendirme",
+        "D": "Bilgi sızdırma",
+        "E": "Port tarama"
+      },
+      "answer": "C",
+      "explanation": "Bilgi güvenliğini ihlal eden olaylar: **oltalama (phishing)**, **taşınır cihaz kaybı**, **bilgi sızdırma**, **port tarama**, kötü amaçlı yazılımlar vb.\n\n**Yetkilendirme** ise bilgi güvenliğini **sağlayan** bir önlemdir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Bu modül ile konaklama işletmeleri, envanterlerinde bulunan cihazların teknik servis ve bakımları ile ilgili işlevleri yerine getirmektedirler. Bu modül aracılığıyla cihaz listeleri oluşturulabilmekte, cihazların kullanım kılavuzları sisteme girilebilmekte, bakım talimatları ve garanti bilgileri takip edilebilmektedir.\n\nYukarıda açıklanan işlem hangi Elektra Modülünü ifade etmektedir?",
+      "options": {
+        "A": "Kimlikokur modülü",
+        "B": "iSafe modülü",
+        "C": "ElektraPhone",
+        "D": "Elektra OPEX",
+        "E": "Elektra kanal yönetimi"
+      },
+      "answer": "D",
+      "explanation": "**Elektra OPEX** modülü, işletmenin envanterindeki cihazların **teknik servis ve bakım** süreçlerini yönetir: cihaz listeleri, kullanım kılavuzları, bakım talimatları ve garanti bilgileri bu modülde takip edilir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Aşağıdakilerden hangisi birden çok iş yapılabilen donanımlara bir örnektir?",
+      "options": {
+        "A": "Plaka tanıma sistemi",
+        "B": "Araç takip sistemi",
+        "C": "Otomatik kapılar",
+        "D": "Deprem tanıma sistemi",
+        "E": "Sunucu ve terminal bilgisayarlar"
+      },
+      "answer": "E",
+      "explanation": "Yapılan işlere göre donanımlar ikiye ayrılır:\n• **Tek bir iş için kullanılanlar**: plaka tanıma, araç takip, otomatik kapılar, deprem tanıma sistemleri.\n• **Birden çok iş yapabilenler**: sunucu ve terminal bilgisayarlar, güvenlik ve kamera sistemleri gibi çok amaçlı donanımlar.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Konaklama tesislerinde, operasyonel süreçlerin yürütülmesinde kullanılan bilgi iletişim teknolojilerine genel olarak ne ad verilir?",
+      "options": {
+        "A": "Kat hizmetleri yönetim sistemi",
+        "B": "Stok ve maliyet yönetim sistemi",
+        "C": "Konaklama yönetim sistemi",
+        "D": "Resepsiyon işlemleri",
+        "E": "Kurumsal kaynak planlaması sistemi"
+      },
+      "answer": "C",
+      "explanation": "**Konaklama yönetim sistemi**: konaklama tesislerinde rezervasyon, resepsiyon, ön kasa, kat hizmetleri gibi **operasyonel süreçlerin** yürütülmesinde kullanılan bilgi-iletişim teknolojilerinin genel adıdır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Verilerin karar alma sürecine destek olacak şekilde işlenmiş, yorumlanmış ve yapısal hâle getirilmiş düzenli ve kullanılabilir verilere verilen ad aşağıdaki seçeneklerden hangisinde doğru olarak verilmiştir?",
+      "options": {
+        "A": "Veri",
+        "B": "Bilgi/Enformasyon",
+        "C": "Analiz",
+        "D": "Akıl/Bilgelik",
+        "E": "Üst bilgi"
+      },
+      "answer": "B",
+      "explanation": "Veri → bilgi → bilgelik hiyerarşisinde **bilgi (enformasyon)**: verilerin karar alma sürecine destek olacak şekilde **işlenmiş, yorumlanmış ve yapılandırılmış** hâlidir.\n\n**Veri** ise işlenmemiş ham gerçeklerdir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "I. Raporlama\nII. İhtiyaçların tespiti\nIII. İç istek\n\nYukarıdakilerden hangisi/hangileri satın alma, tedarik zinciri ve stok yönetimi sistemleri aşamalarındandır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "answer": "D",
+      "explanation": "Satın alma, tedarik zinciri ve stok yönetimi sürecinin aşamaları: **ihtiyaçların tespiti**, **iç istek**, **tedarikçi belirleme**, **satın alma sözleşmesi**, mal kabul ve stok takibi.\n\nRaporlama bu aşamalardan biri olarak sayılmaz; bu yüzden cevap **II ve III**'tür.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Aşağıdakilerden hangisi bilgisayarlı muhasebede kayıt ve rapor sisteminin aşamalarından biri **__değildir__**?",
+      "options": {
+        "A": "Kanıtlayıcı belgeler",
+        "B": "Muhasebe defterleri",
+        "C": "Muhasebe raporları",
+        "D": "Muhasebe fişleri",
+        "E": "İletişim fişleri"
+      },
+      "answer": "E",
+      "explanation": "Bilgisayarlı muhasebede kayıt ve rapor sisteminin aşamaları: **kanıtlayıcı belgeler** → **muhasebe fişleri** → **muhasebe defterleri** → **muhasebe raporları**.\n\n\"İletişim fişleri\" diye bir aşama yoktur.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdakilerden hangisi harcama döngüsünün işleyişi sırasında kullanılan belgelerden biridir?",
+      "options": {
+        "A": "Ücret bordrosu",
+        "B": "Mahsup fişi",
+        "C": "Mamul reçeteleri",
+        "D": "İşe giriş bildirgesi",
+        "E": "Üretim işlemleri listesi"
+      },
+      "answer": "B",
+      "explanation": "**Harcama döngüsü** (satın alma → ödeme) belgeleri: **satın alma emri**, teslim alma raporu, satıcı faturası, **mahsup fişi**, ödeme fişi, **çek kayıtları**.\n\nKredi kullanım oranı, ücret bordrosu, mamul reçeteleri gibi belgeler bu döngüye ait değildir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Bir banket organizasyonu düzenlenirken bu organizasyonla ilintili bazı bilgilerin ilk anlaşma aşamasında sisteme girilmesi gerekmektedir.\n\nAşağıdaki seçeneklerden hangisinde verilen bilgi sisteme girilmek zorunda **__değildir__**?",
+      "options": {
+        "A": "Çalışacak servis personeli ile ilgili özel bilgiler",
+        "B": "Organizasyonun başlangıç ve bitiş saatleri",
+        "C": "Organizasyonun cinsi (düğün, gala yemeği, kutlama, toplantı vb.)",
+        "D": "Garanti edilen kuver sayısı",
+        "E": "Masa planı"
+      },
+      "answer": "A",
+      "explanation": "Banket organizasyonunda ilk anlaşma aşamasında sisteme girilen bilgiler: organizasyonun **tarihi**, başlangıç-bitiş saatleri, **cinsi**, garanti edilen kuver sayısı, **masa planı**, **akış programı**, menü vb.\n\n**Konaklama gün sayısı** banket organizasyonunun değil, konaklamanın bilgisidir.\n\n**Çalışacak servis personeliyle ilgili özel bilgiler** ilk anlaşma aşamasında sisteme girilmek zorunda değildir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Garson ve barmen gibi yiyecek içecek hizmeti sunan personelin kullandığı mobil cihazlar vasıtasıyla, müşterilerin sipariş verme ve servisi bekleme sürelerinin takip edilmesi ve yoğunluklara anında müdahale edilmesi şansı sunan akıllı sistem uygulamalarına ne ad verilir?",
+      "options": {
+        "A": "Akıllı Kart Uygulamaları",
+        "B": "Garson Asistanları",
+        "C": "Personel Performans Denetimi Uygulamaları",
+        "D": "Akıllı Kaynak Yönetimi Uygulamaları",
+        "E": "Kiosklar"
+      },
+      "answer": "C",
+      "explanation": "**Personel performans denetimi uygulamaları**: servis personelinin kullandığı mobil cihazlar üzerinden müşterilerin **sipariş verme ve servis bekleme sürelerinin** takip edilmesini ve yoğunluklara anında müdahale edilmesini sağlar.\n\nGarson asistanları ise daha çok sipariş alma ve müşteri tercihlerini personele iletme işlevi görür.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "I. Rakiplere bilgilendirme geçilir.\nII. Siparişlere numara verilir.\nIII. Açık üretim emirleri dosyasına siparişler eklenir.\nIV. Siparişleri karşılamaya ve gereksinim duyulan malzemeye ilişkin raporlar oluşturulur.\n\nYukarıdakilerden hangisi/hangileri bilgisayar destekli üretim planlama sisteminde veri ve bilgi akışı için izlenecek işlemlerdendir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "D",
+      "explanation": "Bilgisayar destekli üretim planlamada veri ve bilgi akışı: siparişlere **numara verilir**, siparişler **açık üretim emirleri dosyasına** eklenir, siparişleri karşılamaya ve gereken malzemeye ilişkin **raporlar** oluşturulur.\n\n**Rakiplere bilgilendirme geçmek** bu süreçte yer almaz.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "I. Kişisel bilgiler\nII. Toplu e-posta\nIII. Geliş analizler\nIV. Üye giriş ve çıkış kayıtları\n\nYukarıdakilerden hangileri SPA, spor, güzellik vb. merkezler için geliştirilen yönetim sistemlerinin bir işlevi olan üyelik yönetiminde bulunması gerekenler arasında yer alır?",
+      "options": {
+        "A": "I, II ve III",
+        "B": "I, II ve IV",
+        "C": "I, III ve IV",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "E",
+      "explanation": "SPA, spor ve güzellik merkezi yönetim sistemlerinde **üyelik yönetimi**; üyelerin kişisel bilgileri, giriş-çıkış kayıtları, geliş analizleri ve toplu e-posta/SMS gibi iletişim işlevlerini kapsar.\n\nVerilen dört öğenin tamamı üyelik yönetiminde bulunur.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Ağırlama işletmelerinde sipariş alımı, satış, ödeme, faturalandırma gibi günlük operasyonların yönetilmesi için kullanılan sistem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Satış noktaları yönetim sistemleri",
+        "B": "Sipariş yazıcısı yönetim sistemleri",
+        "C": "İletişim birimi yönetim sistemleri",
+        "D": "Sabit terminal yönetim sistemleri",
+        "E": "El terminali yönetim sistemleri"
+      },
+      "answer": "A",
+      "explanation": "**Satış noktaları (POS) yönetim sistemleri**: ağırlama işletmelerinde sipariş alma, satış, ödeme ve faturalandırma gibi günlük işlemlerin **daha pratik ve hızlı** yürütülmesini sağlar.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Hedeflenen bir sonuca ulaşmak için katlanılması gereken fedakarlıkların toplam parasal değerine ne ad verilir?",
+      "options": {
+        "A": "Kârlılık",
+        "B": "Satışlar",
+        "C": "Maliyet",
+        "D": "Üretim",
+        "E": "Raporlama"
+      },
+      "answer": "C",
+      "explanation": "**Maliyet**: hedeflenen bir sonuca (ör. bir ürün ya da hizmet üretimi) ulaşmak için katlanılan fedakârlıkların **toplam parasal değeridir**.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "İşletmelerin amaçlarını gerçekleştirmek için faaliyetlerinde sürekli kullandıkları fiziki varlıklara ne ad verilir?",
+      "options": {
+        "A": "Döner varlıklar",
+        "B": "Maddi duran varlıklar",
+        "C": "Hasılat",
+        "D": "Değişken varlıklar",
+        "E": "Öz semaye"
+      },
+      "answer": "B",
+      "explanation": "**Maddi duran varlıklar**: işletmenin faaliyetlerinde **sürekli** (bir yıldan uzun süre) kullanmak amacıyla edindiği fiziki varlıklardır (bina, makine, taşıt, demirbaş vb.).\n\nDönen varlıklar ise kısa sürede nakde dönüşecek varlıklardır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

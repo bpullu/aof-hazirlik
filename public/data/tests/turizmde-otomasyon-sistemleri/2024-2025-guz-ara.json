@@ -1,0 +1,287 @@
+{
+  "id": "2024-2025-guz-ara",
+  "courseId": "turizmde-otomasyon-sistemleri",
+  "title": "2024-2025 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Aşağıdakilerden hangisi salon düzenlemelerinde gerçekleştirilen uzun masa düzenlerinden biri **__değildir__**?",
+      "options": {
+        "A": "T düzeni",
+        "B": "I Düzeni",
+        "C": "Y düzeni",
+        "D": "E düzeni",
+        "E": "U düzeni"
+      },
+      "answer": "C",
+      "explanation": "Salon düzenlemelerinde kullanılan uzun masa düzenleri: **I düzeni**, **T düzeni**, **U düzeni**, **E düzeni**.\n\n**Y düzeni** bu düzenler arasında yer almaz.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Tesis içerisinde danışma ve konsiyerj hizmetlerinin alınabildiği, akıllı kartlara puan yüklenebildiği, tesis içi çeşitli hizmetlere rezervasyon yapılabilen sabit multimedya uygulamalara verilen ad aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kiosk",
+        "B": "Akıllı Telefon",
+        "C": "Garson Asistanı",
+        "D": "Akıllı Kart Uygulaması",
+        "E": "Akıllı Oda"
+      },
+      "answer": "A",
+      "explanation": "**Kiosk**: tesis içinde sabit duran, dokunmatik ekranlı multimedya noktalarıdır. Misafirler buradan danışma/konsiyerj hizmeti alabilir, akıllı kartlarına puan yükleyebilir ve tesis içi hizmetlere rezervasyon yapabilir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Ağırlama işletmelerinde sipariş alımı, satış, ödeme, faturalandırma gibi günlük operasyonların yönetilmesi için kullanılan sistem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sabit terminal yönetim sistemleri",
+        "B": "Sipariş yazıcısı yönetim sistemleri",
+        "C": "İletişim birimi yönetim sistemleri",
+        "D": "El terminali yönetim sistemleri",
+        "E": "Satış noktaları yönetim sistemleri"
+      },
+      "answer": "E",
+      "explanation": "**Satış noktaları (POS) yönetim sistemleri**: ağırlama işletmelerinde sipariş alma, satış, ödeme ve faturalandırma gibi günlük işlemlerin **daha pratik ve hızlı** yürütülmesini sağlar.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Aşağıdakilerden hangisi muhasebe sisteminde bilgisayarda elde edilen dosyaların çıkışlarını görmek için kullanılan birimlerden biridir?",
+      "options": {
+        "A": "Tarayıcı (scanner)",
+        "B": "Datashow",
+        "C": "Fare",
+        "D": "Mikrofon",
+        "E": "Klavye"
+      },
+      "answer": "B",
+      "explanation": "Bilgisayarda elde edilen dosyaların çıkışını göstermek **çıkış birimlerinin** işidir: monitör, yazıcı, **datashow (projeksiyon)** gibi.\n\nTarayıcı, fare, mikrofon ve klavye **giriş birimleridir**.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Windows 10, Windows Server 2016, MacOs, Android, Linux aşağıdaki bilgi teknoloji çeşitlerinden hangisine örnek olarak verilebilir?",
+      "options": {
+        "A": "Çıkış Donanımları",
+        "B": "İç Donanım",
+        "C": "Uygulama Yazılımı",
+        "D": "Taşınamaz Donanım",
+        "E": "İşletim Sistemi Yazılımı"
+      },
+      "answer": "E",
+      "explanation": "Windows, Windows Server, macOS, Android ve Linux **işletim sistemi yazılımlarıdır**. Bilgisayar donanımını yönetir ve uygulama yazılımlarının çalışmasını sağlarlar.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Bir banket organizasyonu düzenlenirken bu organizasyonla ilintili bazı bilgilerin ilk anlaşma aşamasında sisteme girilmesi gerekmektedir.\n\nAşağıdaki seçeneklerden hangisinde verilen bilgi sisteme girilmek zorunda **__değildir__**?",
+      "options": {
+        "A": "Masa planı",
+        "B": "Çalışacak servis personeli ile ilgili özel bilgiler",
+        "C": "Organizasyonun başlangıç ve bitiş saatleri",
+        "D": "Garanti edilen kuver sayısı",
+        "E": "Organizasyonun cinsi (düğün, gala yemeği, kutlama, toplantı vb.)"
+      },
+      "answer": "B",
+      "explanation": "Banket organizasyonunda ilk anlaşma aşamasında sisteme girilen bilgiler: organizasyonun **tarihi**, başlangıç-bitiş saatleri, **cinsi**, garanti edilen kuver sayısı, **masa planı**, **akış programı**, menü vb.\n\n**Konaklama gün sayısı** banket organizasyonunun değil, konaklamanın bilgisidir.\n\n**Çalışacak servis personeliyle ilgili özel bilgiler** ilk anlaşma aşamasında sisteme girilmek zorunda değildir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Bilgi teknolojilerinin gelişim süreci temel olarak dört dönemde incelenmektedir. Aşağıdakilerden hangisi bu dönemler arasında **__sayılamaz__**?",
+      "options": {
+        "A": "Mikro dönem",
+        "B": "Ağ dönemi",
+        "C": "Geçiş dönemi",
+        "D": "Büyük veri dönemi",
+        "E": "Bilgi işlem dönemi"
+      },
+      "answer": "C",
+      "explanation": "Bilgi teknolojilerinin gelişim süreci dört dönemde incelenir: **veri (bilgi) işleme dönemi**, **mikro dönem**, **ağ dönemi** ve **büyük veri dönemi**.\n\n**Geçiş dönemi** bu dönemler arasında yer almaz.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Aşağıdakilerden hangisi Otello Hospitality ERP otel yönetim sisteminin ön büro modülü altında yer alan bir alt modüldür?",
+      "options": {
+        "A": "İnsan kaynakları modülü",
+        "B": "Sadakat yönetimi modülü",
+        "C": "Stok-satın alma modülü",
+        "D": "SPA ve güzellik merkezi modülü",
+        "E": "Muhasebe modülü"
+      },
+      "answer": "D",
+      "explanation": "Otello Hospitality ERP'de **ön büro modülü** altında misafirle doğrudan ilgili alt modüller bulunur; **SPA ve güzellik merkezi modülü** bunlardan biridir.\n\nİnsan kaynakları, stok-satın alma ve muhasebe ise arka büro (back office) modülleridir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Muhasebe bilgi sisteminin düzenli olarak ve gerçeği yansıtır şekilde mali tabloların ve diğer raporların hazırlanması gerektiğini ifade eden ilke aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Uygun Maliyet İlkesi",
+        "B": "İnsan Etkeni İlkesi",
+        "C": "Raporlama İlkesi",
+        "D": "Örgüt Yapısı İlkesi",
+        "E": "Veri Biriktirme ve İşleme İlkesi"
+      },
+      "answer": "C",
+      "explanation": "**Raporlama ilkesi**: muhasebe bilgi sisteminin, mali tabloları ve diğer raporları **düzenli olarak ve gerçeği yansıtacak** şekilde hazırlaması gerektiğini ifade eder.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Faturalandırma, ödeme alma, döviz bozdurma, harcama girişleri, harcama transferleri, harcama makbuzları oluşturma gibi işlemler Opera Otel Yönetim Sisteminin hangi temel işlevi altında gerçekleştirilmektedir?",
+      "options": {
+        "A": "Diğer işlemler",
+        "B": "Ön kasa",
+        "C": "Odalar yönetimi",
+        "D": "Rezervasyon",
+        "E": "Resepsiyon"
+      },
+      "answer": "B",
+      "explanation": "Opera OYS'de **ön kasa (cashiering)** işlevi altında faturalandırma, ödeme alma, döviz bozdurma, harcama girişleri ve transferleri, harcama makbuzları gibi işlemler yapılır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "I. El terminalleri\nII. Sabit terminaller\nIII. Rezervasyon terminali\nIV. Sipariş yazıcıları\n\nYukarıdakilerden hangileri bir POS sisteminin donanımlarındandır?",
+      "options": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "III ve IV",
+        "D": "I, II ve IV",
+        "E": "II, III ve IV"
+      },
+      "answer": "D",
+      "explanation": "POS sisteminin donanımları: **el terminalleri**, **sabit terminaller**, **sipariş yazıcıları**, makbuz yazıcıları ve iletişim birimi.\n\n**Rezervasyon terminali** POS donanımı değildir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Aşağıdakilerden hangisi sanayi toplumu olarak adlandırılan dönemi şekillendiren teknolojik sistem unsurları içinde sayılabilir?",
+      "options": {
+        "A": "Görsel ve yazılı kitle iletişim araçları",
+        "B": "Bilgi teknolojileri devrimi",
+        "C": "Bilgi ve yönetim teknolojilerine dayalı üretim teknikleri",
+        "D": "Beyin gücünü takviye eden bilgisayarlar",
+        "E": "İnternet, sosyal medya ve dijital teknolojiye dayalı iletişim araçları"
+      },
+      "answer": "A",
+      "explanation": "Sanayi toplumunu şekillendiren teknolojik unsurlar: kas gücünü ikame eden **makineler**, mekanik teknoloji devrimi, montaj hattına dayalı üretim ve **görsel ve yazılı kitle iletişim araçları**.\n\nBilgisayarlar, bilgi teknolojileri ve internet ise **bilgi toplumunun** unsurlarıdır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdakilerden hangisi harcama döngüsünün işleyişi sırasında kullanılan belgelerden biridir?",
+      "options": {
+        "A": "Ücret bordrosu",
+        "B": "Mahsup fişi",
+        "C": "İşe giriş bildirgesi",
+        "D": "Üretim işlemleri listesi",
+        "E": "Mamul reçeteleri"
+      },
+      "answer": "B",
+      "explanation": "**Harcama döngüsü** (satın alma → ödeme) belgeleri: **satın alma emri**, teslim alma raporu, satıcı faturası, **mahsup fişi**, ödeme fişi, **çek kayıtları**.\n\nKredi kullanım oranı, ücret bordrosu, mamul reçeteleri gibi belgeler bu döngüye ait değildir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Aşağıdakilerden hangisi \"Üretici ve tüketiciler arasındaki aracıların yerini dijital iletişim ağları üzerinden doğrudan erişilebilen üreticilere bırakması\" ile açıklanan bilgi ekonomisinin temel özelliğidir?",
+      "options": {
+        "A": "Dijitalleşme",
+        "B": "Sanallaşma",
+        "C": "Bütünleşme",
+        "D": "Yakınlaşma",
+        "E": "Aracısızlaşma"
+      },
+      "answer": "E",
+      "explanation": "**Aracısızlaşma**: dijital iletişim ağları sayesinde üretici ile tüketici arasındaki aracıların ortadan kalkması, tüketicinin üreticiye **doğrudan** ulaşabilmesidir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Aşağıdakilerden hangisi bilgi yönetim süreci aşamaları arasında **__sayılamaz__**?",
+      "options": {
+        "A": "Bilginin paylaşılması",
+        "B": "Bilginin üretilmesi",
+        "C": "Bilginin depolanması",
+        "D": "Bilginin aranması",
+        "E": "Bilginin kullanılması"
+      },
+      "answer": "D",
+      "explanation": "Bilgi yönetim sürecinin aşamaları: bilginin **üretilmesi (elde edilmesi)**, **depolanması**, **paylaşılması** ve **kullanılması**.\n\n\"Bilginin aranması\" ayrı bir aşama olarak sayılmaz.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Aşağıdaki modüllerden hangisi aracılığıyla iş tanımları yapılmakta, personel bilgileri takip edilmekte ve eğitim programları oluşturulmaktadır?",
+      "options": {
+        "A": "POS yönetimi",
+        "B": "ETS personel ve bordro yönetimi",
+        "C": "İK performans yönetimi",
+        "D": "ETS muhasebe yönetimi",
+        "E": "Stok ve maliyet yönetimi"
+      },
+      "answer": "C",
+      "explanation": "**İK performans yönetimi** modülü ile iş tanımları yapılır, personel bilgileri ve performansı takip edilir, eğitim programları oluşturulur.\n\nBordro modülü ise ücret hesaplamalarıyla ilgilidir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Aşağıdakilerden hangisi hasılat döngüsü içinde bulunan satış ve tahsilatta kullanılan belgelerden biridir?",
+      "options": {
+        "A": "Çek kayıtları",
+        "B": "F/K oranı",
+        "C": "Teslim alma raporu",
+        "D": "Mamül talep formu",
+        "E": "Sevk irsaliyesi"
+      },
+      "answer": "E",
+      "explanation": "**Hasılat (gelir) döngüsü** satışla başlar, tahsilatla biter. Kullanılan belgeler: müşteri siparişi, **onaylı fiyat listesi**, **sevk irsaliyesi**, **satış faturası**, özet satış raporu, aylık müşteri borç raporu.\n\nÇek kayıtları ve teslim alma raporu **harcama döngüsüne**, mamul talep formu **üretim döngüsüne** aittir; F/K oranı ise bir finansal orandır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Bu modül ile konaklama işletmeleri, envanterlerinde bulunan cihazların teknik servis ve bakımları ile ilgili işlevleri yerine getirmektedirler. Bu modül aracılığıyla cihaz listeleri oluşturulabilmekte, cihazların kullanım kılavuzları sisteme girilebilmekte, bakım talimatları ve garanti bilgileri takip edilebilmektedir.\n\nYukarıda açıklanan işlem hangi Elektra Modülünü ifade etmektedir?",
+      "options": {
+        "A": "Elektra OPEX",
+        "B": "ElektraPhone",
+        "C": "iSafe modülü",
+        "D": "Elektra kanal yönetimi",
+        "E": "Kimlikokur modülü"
+      },
+      "answer": "A",
+      "explanation": "**Elektra OPEX** modülü, işletmenin envanterindeki cihazların **teknik servis ve bakım** süreçlerini yönetir: cihaz listeleri, kullanım kılavuzları, bakım talimatları ve garanti bilgileri bu modülde takip edilir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Bir varlığın, maddi duran varlık sayılabilmesi için aşağıdaki hangi koşulu taşıması **__gerekmez__**?",
+      "options": {
+        "A": "İşletme etkinlik döneminden daha uzun bir ömre sahip olması",
+        "B": "Kiralanmak üzere edinilmiş olması",
+        "C": "Maddi bir yapıya sahip olması",
+        "D": "İstihdam yaratmak için edinilmiş olması",
+        "E": "Muhasebe kişiliğine ait bulunması"
+      },
+      "answer": "D",
+      "explanation": "Maddi duran varlık sayılabilmesi için varlığın: **maddi bir yapısı** olmalı, faaliyet döneminden **uzun ömürlü** olmalı, işletmenin faaliyetlerinde kullanılmak (ya da kiralanmak) için edinilmiş olmalı ve **işletmeye ait** olmalıdır.\n\n**İstihdam yaratmak için edinilmiş olması** böyle bir koşul değildir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Aşağıdakilerden hangisi konaklama yönetim sistemlerine entegre edilen üçüncü parti destek sistemleri arasında **__sayılamaz__**?",
+      "options": {
+        "A": "Muhasebe Sistemleri",
+        "B": "E-posta ve toplu SMS sistemleri",
+        "C": "İnternet güvenliği sistemleri",
+        "D": "Turnike sistemleri",
+        "E": "Kimlik okuma sistemleri"
+      },
+      "answer": "A",
+      "explanation": "Konaklama yönetim sistemlerine entegre edilen üçüncü parti destek sistemleri: **kimlik okuma**, **turnike** ve geçiş kontrol, **e-posta ve toplu SMS**, **internet güvenliği** sistemleri gibi.\n\n**Muhasebe** ise sistemin kendi temel modüllerinden biridir; üçüncü parti destek sistemi sayılmaz.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

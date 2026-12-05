@@ -1,0 +1,287 @@
+{
+  "id": "2022-2023-guz-ara",
+  "courseId": "kurumsal-kaynak-planlama",
+  "title": "2022-2023 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "1960'lı yıllarda bilgi teknolojileri ve otomasyon sistemlerinde yaşanan gelişmeler ile ilişkilendirilen sanayi devrimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Birinci sanayi devrimi",
+        "B": "İkinci sanayi devrimi",
+        "C": "Üçüncü sanayi devrimi",
+        "D": "Dördüncü sanayi devrimi",
+        "E": "Beşinci sanayi devrimi"
+      },
+      "answer": "C",
+      "explanation": "**Üçüncü sanayi devrimi** (dijital devrim) 1960'lı yıllardan itibaren elektronik, bilgi teknolojileri ve otomasyon sistemlerinin üretime girmesiyle ilişkilendirilir.\n\nBirinci devrim buhar gücü ve mekanikleşme, ikinci devrim elektrik ve seri üretim, dördüncü devrim (Endüstri 4.0) ise nesnelerin interneti, siber-fiziksel sistemler ve akıllı fabrikalarla ilgilidir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Organizasyonların zaman, çevre ve teknoloji baskısı karşısında değişen ve dönüşen ihtiyaçları çerçevesinde modüler olarak adapte olabilen, değişen şart ve durumlara göre ekleme veya eksiltmeler yapmak suretiyle uyarlanabilmesini içeren KKP sistemi özelliği aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İşlevsellik",
+        "B": "Esneklik",
+        "C": "Entegrasyon",
+        "D": "Özelleştirme",
+        "E": "Karmaşıklık"
+      },
+      "answer": "B",
+      "explanation": "Soruda anlatılan özellik **esnekliktir**: KKP sisteminin modüler yapısı sayesinde değişen koşullara göre modül eklenip çıkarılarak uyarlanabilmesi.\n\nÖzelleştirme, sistemin işletmeye özgü ihtiyaçlara göre ayarlanmasıdır; entegrasyon ise farklı birimlerin tek sistemde birleştirilmesidir. İpucu: \"değişen şartlara göre ekleme/eksiltme\" = **esneklik**.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "İşletmelerde yer alan tüm iş süreçlerini, depo ve stok takibini ve tedarik zinciri yönetimi gibi bilgi sistemlerini tek bir çatı altında toplayan ve yöneten bilgi sistemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kurumsal Kaynak Planlama Sistemi",
+        "B": "Malzeme İhtiyaç Planlama Sistemi",
+        "C": "Kapalı Çevrim Malzeme İhtiyaç Planlama Sistemi",
+        "D": "Üretim Kaynakları Planlaması Sistemi",
+        "E": "Stok Takip Yönetim Sistemi"
+      },
+      "answer": "A",
+      "explanation": "İşletmedeki tüm iş süreçlerini (finans, üretim, satış, depo-stok, tedarik zinciri, insan kaynakları vb.) **tek bir çatı altında, ortak bir veri tabanıyla** toplayan ve yöneten bilgi sistemi **Kurumsal Kaynak Planlama (KKP / ERP)** sistemidir.\n\nMİP ve ÜKP yalnızca malzeme ve üretim kaynaklarına odaklanır; stok takip sistemi ise sadece stokla ilgilidir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Aşağıdakilerden hangisi KKP sistemlerinin tarihsel gelişim süreci içerisinde **__yer almaz__**?",
+      "options": {
+        "A": "Kapalı Çevrim MİP Sistemi",
+        "B": "Malzeme İhtiyaç Planlama (MİP) Sistemi",
+        "C": "Stok Takip Yönetimi İlave Edilmiş Uygulamalar",
+        "D": "Açık Çevrim MİP Sistemi",
+        "E": "Üretim Kaynakları Planlaması (ÜKP)"
+      },
+      "answer": "D",
+      "explanation": "KKP'nin tarihsel gelişimi şu sırayla ilerler: **Stok Takip Yönetimi ilave edilmiş uygulamalar → MİP (Malzeme İhtiyaç Planlama) → Kapalı Çevrim MİP → ÜKP (Üretim Kaynakları Planlaması, MRP II) → KKP (ERP)**.\n\n\"**Açık Çevrim MİP**\" diye bir aşama bu gelişim sürecinde yer almaz; MİP'e geri bildirim (kapasite, satın alma vb.) eklenmesiyle oluşan aşamanın adı **Kapalı Çevrim** MİP'tir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Aşağıdakilerden hangisi KKP sisteminin bileşenlerinden biri **__değildir__**?",
+      "options": {
+        "A": "Satış - pazarlama",
+        "B": "Operasyon yönetimi - lojistik",
+        "C": "İnsan kaynakları",
+        "D": "Mali işler",
+        "E": "Kültür"
+      },
+      "answer": "E",
+      "explanation": "KKP sisteminin temel bileşenleri: **Satış-pazarlama, Operasyon yönetimi-lojistik, İnsan kaynakları ve Mali işler**.\n\n**Kültür** bir KKP bileşeni değildir; örgüt kültürü KKP projesinin başarısını etkileyen bir faktördür ama sistemin modülü/bileşeni sayılmaz.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "R/3 yazılımı aşağıdaki işletmelerden hangisi tarafından geliştirilmiştir?",
+      "options": {
+        "A": "Oracle",
+        "B": "Microsoft",
+        "C": "SAP",
+        "D": "IBM",
+        "E": "Sage"
+      },
+      "answer": "C",
+      "explanation": "**R/3**, Alman yazılım firması **SAP** tarafından geliştirilmiş, istemci/sunucu (3 katmanlı) mimariye sahip KKP yazılımıdır ve **1992** yılında piyasaya sunulmuştur.\n\nSAP 1972'de kurulmuş, R/3'ün yerini günümüzde SAP S/4HANA almıştır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "I. Etkileşim\nII. Veri tabanı\nIII. İletişim\n\nYukarıdakilerden hangisi/hangileri KKP sisteminin mantıksal mimarisinin ögeleri arasında yer alır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "answer": "C",
+      "explanation": "KKP sisteminin **mantıksal mimarisi** üç ögeden oluşur: **etkileşim** (kullanıcıyla iletişim/sunum ögesi), **veri tabanı** ögesi ve **iş mantığı** ögesi.\n\n\"İletişim\", mantıksal mimarinin ögeleri arasında sayılmaz.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Aşağıdakilerden hangisi üç katmanlı uygulamaların, geleneksel istemci/sunucu uygulamalarına göre sahip olduğu avantajlardan biri **__değildir__**?",
+      "options": {
+        "A": "Ölçeklenebilirlik",
+        "B": "Karmaşıklık",
+        "C": "Güvenilirlik",
+        "D": "Sürdürülebilirlik",
+        "E": "Esneklik"
+      },
+      "answer": "B",
+      "explanation": "Üç katmanlı (sunum – uygulama – veri) mimarinin geleneksel istemci/sunucu yapısına göre avantajları: **ölçeklenebilirlik, esneklik, güvenilirlik, sürdürülebilirlik** (bakım kolaylığı) ve güvenliktir.\n\n**Karmaşıklık** bir avantaj değildir; aksine katman sayısı arttıkça sistem daha karmaşık hâle gelir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Belirli bir konuda dizgeli biçimde düzenlenmiş ve bilgisayar ortamında korunan verilere ne ad verilir?",
+      "options": {
+        "A": "İstemci sunucu modeli",
+        "B": "Veri mühendisliği",
+        "C": "Yazılım mimarisi",
+        "D": "Bilgi işlem teknolojileri",
+        "E": "Veri tabanı"
+      },
+      "answer": "E",
+      "explanation": "Belirli bir konuda **dizgeli (sistematik) biçimde düzenlenmiş** ve bilgisayar ortamında saklanan veri topluluğuna **veri tabanı** denir.\n\nKKP sistemlerinde tüm modüller **ortak bir veri tabanını** kullanır; bu sayede veri tekrarları önlenir ve bilgi bütünlüğü sağlanır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Bilgi işlem düzenlerinde gelen bir iş isteğini yerine getirmekle yükümlü ya da bu rolü protokol gereği benimseyen bilgisayar birimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "KKP",
+        "B": "TCP/IP",
+        "C": "MİP",
+        "D": "Sunucu",
+        "E": "İstemci"
+      },
+      "answer": "D",
+      "explanation": "İstemci/sunucu modelinde, gelen bir iş isteğini (talebi) **yerine getirmekle yükümlü** olan ya da bu rolü üstlenen birime **sunucu (server)** denir.\n\n**İstemci (client)** ise isteği gönderen taraftır. TCP/IP bir iletişim protokolüdür, MİP ve KKP ise yazılım/sistem türleridir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Aşağıdakilerden hangisi Mikro ERP modüllerinden 9000 serisini diğer serilerden ayıran özelliklerden biridir?",
+      "options": {
+        "A": "Hizmet ve Masraf Yönetimi",
+        "B": "Stok Yönetimi",
+        "C": "Satış Yönetimi",
+        "D": "Satın Alma Yönetimi",
+        "E": "Sınırsız Kullanıcı (Lisans Karşılığı)"
+      },
+      "answer": "E",
+      "explanation": "Mikro ERP'nin **9000 serisini** diğer serilerden ayıran temel özellik **sınırsız kullanıcı** (lisans karşılığı) desteğidir.\n\nStok, satış, satın alma, hizmet ve masraf yönetimi gibi modüller diğer serilerde de bulunduğu için ayırt edici değildir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Aşağıdakilerden hangisi V-Era'nın **__temel__** ERP modülleri arasında yer alır?",
+      "options": {
+        "A": "Stok yönetimi",
+        "B": "Danışmanlık",
+        "C": "Ağır sanayi",
+        "D": "Lojistik",
+        "E": "Reklamcılık"
+      },
+      "answer": "A",
+      "explanation": "V-Era ERP'nin **temel** modülleri arasında **stok yönetimi** yer alır.\n\nDanışmanlık, reklamcılık, ağır sanayi ve lojistik gibi seçenekler temel ERP modülü değil, sektör ya da hizmet alanı adlarıdır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Aşağıdakilerden hangisi Logo'nun mikro işletmeler için sunduğu KKP çözümleri arasında yer alır?",
+      "options": {
+        "A": "Logo Go Wings",
+        "B": "Logo Start 3",
+        "C": "Logo Tiger 3",
+        "D": "Logo Netsis Wings",
+        "E": "Logo Go 3"
+      },
+      "answer": "B",
+      "explanation": "Ders kitabına göre Logo'nun **mikro işletmeler** için sunduğu KKP çözümü **Logo Start 3**'tür.\n\nLogo Tiger 3, Tiger Wings, Netsis Wings ve J-Platform daha büyük ölçekli işletmelere yönelik çözümlerdir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "I. Bulut KKP\nII. Servis için yazılım (SaaS) KKP\nIII. Şirket içi KKP\nIV. Şirket dışı KKP\n\nYukarıdakilerden hangileri KKP türleri arasında yer almaktadır?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "C",
+      "explanation": "Piyasadaki KKP türleri: **Bulut KKP**, **Servis için yazılım (SaaS) KKP** ve **Şirket içi (on-premise) KKP**.\n\n\"Şirket dışı KKP\" diye bir tür yoktur. Şirket içi KKP, yazılımın işletmenin kendi sunucularına kurulduğu geleneksel modeldir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Aşağıdakilerden hangisi KKP yazılımlarından biri **__değildir__**?",
+      "options": {
+        "A": "WHZ ERP",
+        "B": "IFS KKP",
+        "C": "Oracle Fusion Bulut ERP",
+        "D": "abas ERP (kitapçıkta \"abA.Ş. ERP\")",
+        "E": "Workcube ERP"
+      },
+      "answer": "A",
+      "explanation": "IFS (İsveç), Oracle Fusion Bulut ERP (ABD), abas ERP (Almanya) ve Workcube ERP (Türkiye) gerçek KKP yazılımlarıdır.\n\n**WHZ ERP** ise ders kitabında KKP yazılımları arasında geçmez; soruda çeldirici olarak kullanılmıştır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "KKP sistemlerinin yazılım seçimi sürecinin **__son aşaması__** aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Proje ekibinin oluşturulması",
+        "B": "Yazılım ve danışmanlık sözleşmesinin yapılması",
+        "C": "Yazılımın seçimi",
+        "D": "Danışman seçilmesi",
+        "E": "Satın alma seçeneğine karşılık yazılım geliştirme analizi"
+      },
+      "answer": "B",
+      "explanation": "KKP yazılım seçimi süreci adım adım ilerler: **proje ekibinin oluşturulması → gereksinim analizi → satın alma seçeneğine karşılık yazılım geliştirme analizi → yazılımın seçimi → danışman seçilmesi → yazılım ve danışmanlık sözleşmesinin yapılması**.\n\nSürecin **son aşaması** yazılım ve danışmanlık **sözleşmesinin yapılmasıdır**.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "KKP sistemi satın almayı veya uygulamayı planlarken işletmelerin genellikle **__ilk endişe__** duydukları seçim kriteri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Maliyet",
+        "B": "Personel",
+        "C": "Süre",
+        "D": "Pazarlama",
+        "E": "Sözleşme"
+      },
+      "answer": "A",
+      "explanation": "İşletmelerin KKP satın alırken ya da uygularken genellikle **ilk endişe duydukları** seçim kriteri **maliyettir**.\n\nMaliyet yalnızca lisans bedeli değildir; donanım, danışmanlık, eğitim, bakım, destek ve güncelleme giderlerini de içerir.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Aşağıdakilerden hangisi 2022 yılına ait verilere göre KKP sistemleri tedarikçi sıralamasında ilk ona giren yazılımlardan biri **__değildir__**?",
+      "options": {
+        "A": "Oracle Netsuite",
+        "B": "Sage X3",
+        "C": "Odoo",
+        "D": "Microsoft D365",
+        "E": "Syspro"
+      },
+      "answer": "E",
+      "explanation": "2022 verilerine göre KKP tedarikçi sıralamasında ilk ona giren yazılımlar arasında **Oracle NetSuite, SAP S/4HANA, Microsoft Dynamics 365, Sage X3 ve Odoo** gibi ürünler yer alır.\n\nSorudaki doğru cevap, bu listede bulunmayan yazılımdır.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "KKP sisteminin seçim kriterleri kaç faktörden oluşmaktadır?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "answer": "D",
+      "explanation": "Ders kitabına göre KKP sisteminin seçim kriterleri **8 faktörden** oluşur.\n\nBu faktörler arasında örneğin **fonksiyonellik**, **tedarikçi güvenilirliği**, **maliyet**, örgüt yapısına uyum, özelleştirme kolaylığı ve vizyon gibi kriterler bulunur.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "I. Danışman girişimin seçilmesi\nII. Satıcıların araştırılması\nIII. Bilgi istek formunun geliştirilmesi\nIV. Satıcı sunumlarının değerlendirilmesi\n\nYukarıdakilerden hangileri KKP sistemlerinde doğru yazılımın seçiminde işletmenin yerine getirmesi gereken aşamalardandır?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "D",
+      "explanation": "Doğru yazılımın seçiminde işletmenin yerine getirmesi gereken aşamalar: **satıcıların araştırılması**, **bilgi/öneri istek formunun geliştirilmesi**, **satıcı listesinin oluşturulması** ve **satıcı sunumlarının değerlendirilmesi**.\n\nDanışman seçimi ayrı bir süreç aşamasıdır; stok devir hızı ya da Gantt şeması gibi işler bu aşamalar arasında yer almaz.",
+      "source": "2022-2023 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

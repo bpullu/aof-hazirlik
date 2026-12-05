@@ -73,3 +73,11 @@ Kullanıcı uygulama içinden kişisel olarak da arşivleyip silebilir; bu local
 - `node scripts/validate.mjs` hatasız geçmeli.
 - Arayüz değişikliğinde telefonda (390×844 gibi) ekran görüntüsüyle kontrol et; yazılar küçülmemeli, yatay kaydırma olmamalı.
 - `sw.js` önce ağı dener; yeni dosya eklenirse `SHELL` listesini ve gerekirse `CACHE` sürümünü güncelle.
+
+## Eklenen içerik
+- **Kurumsal Kaynak Planlama Sistemleri** (`kurumsal-kaynak-planlama`): 2022-23, 2023-24, 2024-25, 2025-26 güz ara sınavları (A kitapçığı).
+  Kaynak üreteç: `scripts/content/kkp_build.py` (+ ortak açıklamalar `kkp_common.py`). PDF'teki cevap anahtarı
+  betikte `KEYS` olarak tutulur ve üretimde çapraz kontrol edilir. Düzeltme yaparken betiği düzenleyip
+  `python3 -I scripts/content/kkp_build.py` ile JSON'ları yeniden üret.
+- PDF'lerde B kitapçığı varsa A ile aynı soruların karışık sırasıdır; yalnızca A eklenir (B anahtarı A'yı doğrulamak için kullanılabilir).
+- Sınav PDF'leri görüntü tabanlıdır (metin katmanı yok): `pdftoppm -r 110 -png` ile sayfalara çevirip görsel olarak oku.

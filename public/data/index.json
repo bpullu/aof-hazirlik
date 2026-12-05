@@ -1,20 +1,17 @@
 {
-  "version": 1,
+  "version": 2,
   "courses": [
     {
-      "id": "ornek-ders",
-      "name": "Örnek Ders (Deneme)",
-      "short": "ÖR",
-      "description": "Uygulamayı denemek için örnek bir ders. Gerçek dersler eklendiğinde kaldırılacak.",
+      "id": "kurumsal-kaynak-planlama",
+      "name": "Kurumsal Kaynak Planlama Sistemleri",
+      "short": "KKP",
+      "description": "Geçmiş yılların güz dönemi ara sınav soruları (A kitapçığı).",
       "status": "active",
       "tests": [
-        {
-          "id": "deneme-1",
-          "title": "Deneme Testi 1",
-          "file": "tests/ornek-ders/deneme-1.json",
-          "questionCount": 5,
-          "status": "active"
-        }
+        { "id": "2025-2026-guz-ara", "title": "2025-2026 Güz Ara Sınavı", "file": "tests/kurumsal-kaynak-planlama/2025-2026-guz-ara.json", "questionCount": 20, "status": "active" },
+        { "id": "2024-2025-guz-ara", "title": "2024-2025 Güz Ara Sınavı", "file": "tests/kurumsal-kaynak-planlama/2024-2025-guz-ara.json", "questionCount": 20, "status": "active" },
+        { "id": "2023-2024-guz-ara", "title": "2023-2024 Güz Ara Sınavı", "file": "tests/kurumsal-kaynak-planlama/2023-2024-guz-ara.json", "questionCount": 20, "status": "active" },
+        { "id": "2022-2023-guz-ara", "title": "2022-2023 Güz Ara Sınavı", "file": "tests/kurumsal-kaynak-planlama/2022-2023-guz-ara.json", "questionCount": 20, "status": "active" }
       ]
     }
   ]

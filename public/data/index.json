@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "courses": [
+    {
+      "id": "ornek-ders",
+      "name": "Örnek Ders (Deneme)",
+      "short": "ÖR",
+      "description": "Uygulamayı denemek için örnek bir ders. Gerçek dersler eklendiğinde kaldırılacak.",
+      "status": "active",
+      "tests": [
+        {
+          "id": "deneme-1",
+          "title": "Deneme Testi 1",
+          "file": "tests/ornek-ders/deneme-1.json",
+          "questionCount": 5,
+          "status": "active"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "aof-hazirlik",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve public -l 5173",
+    "validate": "node scripts/validate.mjs"
+  }
+}

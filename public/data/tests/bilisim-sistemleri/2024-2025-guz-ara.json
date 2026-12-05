@@ -1,0 +1,287 @@
+{
+  "id": "2024-2025-guz-ara",
+  "courseId": "bilisim-sistemleri",
+  "title": "2024-2025 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Fiziksel olarak bir ürün üretmeyip hizmet üreten; kargo işletmesi, postane, hastane gibi örnekleri olan sistem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Üretim sistemi",
+        "B": "Servis sistemi",
+        "C": "Bilişim sistemi",
+        "D": "Statik sistem",
+        "E": "Fiziki sistem"
+      },
+      "answer": "B",
+      "explanation": "**Servis (hizmet) sistemleri** fiziksel bir ürün üretmez, **hizmet** üretir: kargo işletmeleri, postaneler, hastaneler, bankalar gibi.\n\n**Üretim sistemleri** ise fiziksel ürün üretir (ör. ilaç firması).",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Aşağıdakilerden hangisi günümüz karar vericileri için karar verme zorluğunun artmasının nedenlerinden biri **__değildir__**?",
+      "options": {
+        "A": "Belirsizlik arttığı için geleceğe dönük tahminler yapmak zorlaşmaktadır.",
+        "B": "Değerlendirilmesi gereken alternatif sayısı azalmaktadır.",
+        "C": "Sistemlerin karmaşıklığı artmakta, bu nedenle bir sistemi denetim altında tutmak/yönetmek zorlaşmaktadır.",
+        "D": "Küreselleşme nedeniyle rekabet artmaktadır.",
+        "E": "Hata yapmanın maliyeti artmıştır ve herhangi bir hatada ortaya çıkan karmaşıklık nedeniyle kaos artmaktadır."
+      },
+      "answer": "B",
+      "explanation": "Günümüzde karar vermenin zorlaşma nedenleri: artan **belirsizlik**, sistemlerin **karmaşıklığı**, küreselleşmeyle artan **rekabet**, hata yapmanın yüksek maliyeti ve **değerlendirilmesi gereken alternatif sayısının artması**.\n\nAlternatif sayısı **azalmıyor**, artıyor; bu yüzden B yanlıştır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Aşağıdakilerden hangisi otomatik veri toplama cihazlarından biri **__değildir__**?",
+      "options": {
+        "A": "Biyometrik tanımlama cihazları",
+        "B": "Radyo frekansıyla tanımlama (RFID)",
+        "C": "Basılı kitap",
+        "D": "GPS ile araç izleme cihazları",
+        "E": "Barkod okuyucu"
+      },
+      "answer": "C",
+      "explanation": "Otomatik veri toplama cihazları, veriyi insan eliyle girmeden otomatik olarak okur: **barkod okuyucular**, **RFID**, **GPS** ile araç izleme, **akıllı kartlar**, **biyometrik tanımlama** cihazları.\n\n**Basılı kitap** bir veri toplama cihazı değildir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "Eldeki ürün stoklarına bakılarak malzeme siparişi verilmesi -------- bir karardır. Sadece matematiksel hesap yapmak yeterlidir, sezgi ve deneyim gerekmez. Ama bir ülkenin, 50 yıl içinde en gelişmiş 10 ülke arasına girmesi hedeflendiğinde, şimdi hangi alana yatırım yapılması gerektiği kararı ciddi hesaplamaların yanında sezgi, birikim ve deneyim gerektirir. Dolayısıyla bu -------- karar sınıfına girer.\nYukarıdaki paragrafta boşlukları sırasıyla uygun şekilde tamamlayan karar çeşitleri aşağıdakilerden hangisinde verilmiştir?",
+      "options": {
+        "A": "yapısal olmayan - yapısal",
+        "B": "yarı yapısal - yapısal",
+        "C": "yarı yapısal - yapısal olmayan",
+        "D": "yapısal - yarı yapısal",
+        "E": "yapısal - yapısal olmayan"
+      },
+      "answer": "E",
+      "explanation": "Kararlar yapısına göre:\n• **Yapısal**: rutin, kuralları belli kararlar; matematiksel hesap yeterlidir (ör. stoka bakarak sipariş vermek).\n• **Yarı yapısal**: kısmen kurala bağlı.\n• **Yapısal olmayan**: hesaplamanın yanında **sezgi, birikim ve deneyim** gerektiren, belirsizliği yüksek stratejik kararlar.\n\nBu yüzden boşluklar sırasıyla **yapısal - yapısal olmayan** olur.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Bir web sitesini çökertmeye veya işlemez hâle getirmeye çalışan kişiye ne ad verilir?",
+      "options": {
+        "A": "Cracker",
+        "B": "Broker",
+        "C": "Hacker",
+        "D": "Sistem analisti",
+        "E": "Phreaker"
+      },
+      "answer": "C",
+      "explanation": "**Cracker**: sistemlere zarar vermek amacıyla izinsiz giren, web sitelerini **çökertmeye** veya işlemez hâle getirmeye çalışan kişidir.\n\n**Hacker** ise sistemlerin açıklarını bulan, her zaman kötü niyetli olmayan kişidir. **Phreaker** telefon sistemlerini kötüye kullanır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Aşağıdakilerden hangisi bilişim teknolojisi ve bilişim sistemi ile ilgili herhangi bir yenilik karşısında örgütsel direnci etkileyen faktörlerden biri **__değildir__**?",
+      "options": {
+        "A": "Örgüt kültürü",
+        "B": "Bilişim teknolojileri yeniliğinin türü",
+        "C": "Sanal organizasyonlar",
+        "D": "Örgüt yapısı",
+        "E": "Yenilikten etkilenen görevler"
+      },
+      "answer": "C",
+      "explanation": "Bilişim teknolojisi yeniliğine karşı örgütsel direnci etkileyen faktörler: **örgüt kültürü**, **örgüt yapısı**, **yeniliğin türü** ve **yenilikten etkilenen görevler**.\n\n**Sanal organizasyonlar** bu faktörlerden değildir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Aşağıdakilerden hangisi değişimin önündeki engellerden biri **__değildir__**?",
+      "options": {
+        "A": "Alt birim yönelimindeki farklılıklar",
+        "B": "Rekabetçi güçler",
+        "C": "Bilişsel önyargılar",
+        "D": "Seçici algılama",
+        "E": "Belirsizlik ve güvensizlik"
+      },
+      "answer": "B",
+      "explanation": "Değişimin önündeki engeller iki düzeyde incelenir:\n• **Bireysel düzey**: seçici algılama, bilişsel önyargılar, belirsizlik ve güvensizlik, alışkanlıklar.\n• **Grup (örgüt) düzeyi**: **normlar**, grup bağlılığı, alt birim yönelimindeki farklılıklar, kültür, yapı.\n\n**Rekabetçi güçler** değişimin önündeki engel değil, değişimi **başlatan/zorlayan** dış güçlerdir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "İşletmenin kendi endüstrisinden yüksek performans göstermesi, yani endüstri ortalamasının üzerinde kârlılık göstermesi aşağıdakilerden hangisiyle adlandırılmaktadır?",
+      "options": {
+        "A": "Kâr optimizasyonu",
+        "B": "Taklit edilebilirlik",
+        "C": "Arz-talep dengesizliği",
+        "D": "İkâme edilebilirlik",
+        "E": "Rekabet üstünlüğü"
+      },
+      "answer": "E",
+      "explanation": "**Rekabet üstünlüğü**: işletmenin kendi endüstrisindeki rakiplerinden daha yüksek performans göstermesi, yani **endüstri ortalamasının üzerinde kârlılık** elde etmesidir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "Aşağıdakilerden hangisi değer zinciri modelindeki temel faaliyetlerden biri **__değildir__**?",
+      "options": {
+        "A": "Üretim ve test dâhil operasyonlar",
+        "B": "Paketleme, depolama, teslimat ve dağıtımı içeren sevkiyat lojistiği",
+        "C": "Tedarik lojistiği veya hammadde ve diğer girdilerin edinilmesi ve alınması",
+        "D": "Pazarlama ve müşterilere satış",
+        "E": "Düşük maliyet ve maliyet liderliği"
+      },
+      "answer": "E",
+      "explanation": "Porter'ın değer zincirindeki **temel (birincil) faaliyetler**: **tedarik (girdi) lojistiği**, **operasyonlar** (üretim), **sevkiyat (çıktı) lojistiği**, **pazarlama ve satış**, **servis**.\n\n**Düşük maliyet liderliği** bir faaliyet değil, rekabet **stratejisidir**.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Ürün tasarımı ve üretim süreçlerinin birbirini izleyen şekilde ayrı ayrı fonksiyonlarca değil, bütünleştirilmiş şekilde ve senkron olarak çok fonksiyonlu ekiplerce gerçekleştiği mühendislik yaklaşımı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Multidisipliner mühendislik",
+        "B": "Yönetsel mühendislik",
+        "C": "Tasarım tabanlı mühendislik",
+        "D": "Eşzamanlı mühendislik",
+        "E": "Modern mühendislik"
+      },
+      "answer": "D",
+      "explanation": "**Eşzamanlı mühendislik**: ürün tasarımı ve üretim süreçlerinin birbiri ardına değil, **aynı anda (senkron)** ve **çok fonksiyonlu ekiplerce** yürütüldüğü yaklaşımdır. Ürünün pazara çıkış süresini kısaltır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "İlgili buluş bakımından sahibine, genellikle 20 yıl olmak üzere sınırlı bir süre için koruma sağlayan ve temel kavramları orijinallik, yenilik ve buluş olan kavram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Patent",
+        "B": "Lisans anlaşmaları",
+        "C": "Telif hakları",
+        "D": "Fikri mülkiyet",
+        "E": "Lisans sözleşmeleri"
+      },
+      "answer": "A",
+      "explanation": "**Patent**: bir buluşun sahibine, genellikle **20 yıl** süreyle koruma sağlayan haktır. Temel kavramları **orijinallik, yenilik ve buluştur**.\n\n**Telif hakları** ise eser sahibinin fikir ve sanat eserlerini korur.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "I. Son kullanıcılar hakkındaki özel bilgiyi toplayan yazılımlardır.\nII. Kullanıcı internette gezinirken, girdiği internet adreslerinden bilgilerini elde eder ve bunu kullanacak kişiye iletir.\nIII. Virüs ya da solucanlar gibi kendini kopyalar ve çoğaltır.\nCasus yazılımlarla ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "answer": "D",
+      "explanation": "**Casus yazılım (spyware)**: son kullanıcılar hakkında özel bilgi toplar (I) ve kullanıcı internette gezinirken girdiği adreslerden bilgi elde edip bunu **başkasına iletir** (II).\n\nKendini kopyalayıp çoğaltmak (III) **virüs ve solucanların** özelliğidir. Cevap **I ve II**.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Bilgisayar sistemlerini ve ağların kullanımını izleyen ve bu sistemleri yetkisiz kullanım, dolandırıcılık ve bozulma tehlikesinden koruyan programlar aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Olağanüstü durumları kurtarma programları",
+        "B": "Virüs koruma programları",
+        "C": "Sistem güvenlik monitörleri",
+        "D": "Güvenlik kodları",
+        "E": "E-posta izleme"
+      },
+      "answer": "C",
+      "explanation": "**Sistem güvenlik monitörleri**: bilgisayar sistemlerinin ve ağların kullanımını **izleyen**, onları yetkisiz kullanım, dolandırıcılık ve bozulmaya karşı **koruyan** programlardır.\n\nVirüs koruma programları yalnızca kötü amaçlı yazılımlara karşı korur.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "-------, müşterilerin aktiviteleri hakkında bilgi içeren küçük bir dosyadır. Bu dosya, müşterilerin bilgisayarda ziyaret ettiği web siteleridir. Örneğin, müşterinin kullanıcı adı ve şifresini saklar böylece müşteri web sitesine her girdiğinde tüm doğrulama işlemlerinden tekrar geçmek zorunda kalmaz.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Çerezler",
+        "B": "Truva atları",
+        "C": "Reklam destekli yazılımlar",
+        "D": "Solucanlar",
+        "E": "Spyware"
+      },
+      "answer": "A",
+      "explanation": "**Çerez (cookie)**: web sitesinin kullanıcının bilgisayarına bıraktığı, kullanıcı aktiviteleri hakkında bilgi içeren **küçük bir dosyadır**. İlk olarak 1994'te, bir kullanıcının **siteye daha önce girip girmediğini** kontrol etmek için kullanılmıştır. Oturum bilgilerini saklayarak gezinmeyi kolaylaştırır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Çalışanların, yetki ve sorumlulukları belirlenerek, yaşanacak olumsuzlukta, kimin sorumlu olduğu, kime karşı sorumlu olduğu ve bu olumsuzluğun sorumluluğunu alabilme hangi etik ilkeyle açıklanmaktadır?",
+      "options": {
+        "A": "Bilgi hak ve yükümlülükleri",
+        "B": "Kişisel verilerin korunması",
+        "C": "Sistem kalitesi",
+        "D": "Hesap verebilirlik",
+        "E": "Mülkiyet hakları ve yükümlülükleri"
+      },
+      "answer": "D",
+      "explanation": "**Hesap verebilirlik**: çalışanların yetki ve sorumluluklarının belirlenmesi, bir olumsuzlukta **kimin, kime karşı sorumlu olduğunun** bilinmesi ve bu sorumluluğun üstlenilmesidir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Personelin kariyerine ait eğitim ihtiyaçlarının belirlenmesinde, eğitim planlarının oluşturulmasında, eğitim kayıtlarının saklanmasında, işe alımlarda kriterlerin belirlenmesinde, işe alım sürecindeki mülakat sonuçlarının ve tüm özgeçmişlerin tutulmasında, etkin olarak kullanılabilen kurumsal kaynak planlama modülü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İnsan Kaynakları Modülü",
+        "B": "Kalite Kontrol Modülü",
+        "C": "Satın Alma Modülü",
+        "D": "Satış ve Dağıtım Yönetimi Modülü",
+        "E": "Üretim Takip Modülü"
+      },
+      "answer": "A",
+      "explanation": "Eğitim ihtiyaçları, eğitim planları ve kayıtları, işe alım kriterleri, mülakat sonuçları ve özgeçmişler personelle ilgili bilgilerdir. Bunlar ERP'nin **İnsan Kaynakları Modülü**'nde yönetilir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Aşağıdakilerden hangisi Tedarik Zinciri Yönetiminin faydalarından biri **__değildir__**?",
+      "options": {
+        "A": "Envanterin artırılması",
+        "B": "Teslim performansının iyileştirilmesi",
+        "C": "Gecikme ve beklemelerin en aza indirilmesi",
+        "D": "Hizmet düzeyinin ve kalitesinin artırılması",
+        "E": "Toplam lojistik maliyetlerin azaltılması"
+      },
+      "answer": "A",
+      "explanation": "Tedarik zinciri yönetiminin faydaları: **teslim performansının iyileşmesi**, gecikme ve beklemelerin azalması, **hizmet kalitesinin artması**, **toplam lojistik maliyetlerinin azalması** ve **envanterin (stokların) azaltılması**.\n\nEnvanterin **artırılması** bir fayda değildir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Stoktaki malzemelerin, sadece üretimde gereksinildiği kadarıyla ve sadece üretim aşamasında saklanmasına dayalı üretim tekniğine ne ad verilir?",
+      "options": {
+        "A": "Talep Yönetimi",
+        "B": "Elektronik Veri Değişimi",
+        "C": "Tedarikçi İlişkileri Yönetimi",
+        "D": "Tedarik Zinciri",
+        "E": "Tam Zamanında Üretim"
+      },
+      "answer": "E",
+      "explanation": "**Tam zamanında üretim (JIT)** ya da **sıfır envanterli üretim**: malzemelerin yalnızca üretimde **gerektiği kadar** ve **gerektiği anda** bulundurulmasına dayalı tekniktir. Böylece stok maliyetleri en aza iner.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "I. Bir kuruluşun müşterileri ile etkileşime girmesini ve işbirliği kurmasını sağlayan bileşenleri ve süreçleri kapsamaktadır.\nII. Müşterilerin arayüzlerinden elde edilen müşteri bilgilerinin toplanması, birikimi ve analizi ile ilgili bilgi yönetimi süreçlerini ifade etmektedir.\nIII. Temel olarak ürünlerin satışı, pazarlama ve servis dâhil olmak üzere iş süreçlerinin genel otomasyonunu desteklemektedir.\nAnalitik Müşteri İlişkileri Yönetimiyle ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "answer": "B",
+      "explanation": "Müşteri ilişkileri yönetimi (MİY/CRM) türleri:\n• **Operasyonel MİY**: satış, pazarlama ve servis süreçlerinin otomasyonu.\n• **Analitik MİY**: müşteri verilerinin **toplanması, depolanması ve analiz edilmesi**.\n• **İşbirlikçi MİY**: müşteriyle doğrudan iletişim ve etkileşim kanalları (web, e-posta, çağrı merkezi, yüz yüze).\n\nI. ifade işbirlikçi, III. ifade operasyonel MİY'i tanımlar. Analitik MİY ile ilgili olan **yalnız II**'dir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "Çevik tedarik zinciri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": {
+        "A": "Montaja göre bir üretim söz konusudur.",
+        "B": "Ürüne değer katmayan basamaklar ortadan kaldırılır.",
+        "C": "Son ana kadar üründe küçük değişimler uygulanabilir.",
+        "D": "Yenilikçi ürünlerin yaşam çemberi ömrü kısadır.",
+        "E": "Sürekli bir iyileşme süreci içindedir."
+      },
+      "answer": "D",
+      "explanation": "**Çevik tedarik zinciri**, değişken talebe hızlı uyum sağlamayı hedefler. **Yaşam döngüsü kısa yenilikçi ürünler** (moda, teknoloji) için uygundur.\n\nDeğer katmayan adımların ortadan kaldırılması ve sürekli iyileşme ise **yalın** tedarik zincirinin özellikleridir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

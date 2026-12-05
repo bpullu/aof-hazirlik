@@ -1,0 +1,266 @@
+{
+ "header": null,
+ "key": "BBCECCBEEDADCADAAEBD",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Fiziksel olarak bir ürün üretmeyip hizmet üreten; kargo işletmesi, postane, hastane gibi örnekleri olan sistem aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Üretim sistemi",
+    "B": "Servis sistemi",
+    "C": "Bilişim sistemi",
+    "D": "Statik sistem",
+    "E": "Fiziki sistem"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Aşağıdakilerden hangisi günümüz karar vericileri için karar verme zorluğunun artmasının nedenlerinden biri __değildir__?",
+   "options": {
+    "A": "Belirsizlik arttığı için geleceğe dönük tahminler yapmak zorlaşmaktadır.",
+    "B": "Değerlendirilmesi gereken alternatif sayısı azalmaktadır.",
+    "C": "Sistemlerin karmaşıklığı artmakta, bu nedenle bir sistemi denetim altında tutmak/yönetmek zorlaşmaktadır.",
+    "D": "Küreselleşme nedeniyle rekabet artmaktadır.",
+    "E": "Hata yapmanın maliyeti artmıştır ve herhangi bir hatada ortaya çıkan karmaşıklık nedeniyle kaos artmaktadır."
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Aşağıdakilerden hangisi otomatik veri toplama cihazlarından biri __değildir__?",
+   "options": {
+    "A": "Biyometrik tanımlama cihazları",
+    "B": "Radyo frekansıyla tanımlama (RFID)",
+    "C": "Basılı kitap",
+    "D": "GPS ile araç izleme cihazları",
+    "E": "Barkod okuyucu"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Eldeki ürün stoklarına bakılarak malzeme siparişi verilmesi -------- bir karardır. Sadece matematiksel hesap yapmak yeterlidir, sezgi ve deneyim gerekmez. Ama bir ülkenin, 50 yıl içinde en gelişmiş 10 ülke arasına girmesi hedeflendiğinde, şimdi hangi alana yatırım yapılması gerektiği kararı ciddi hesaplamaların yanında sezgi, birikim ve deneyim gerektirir. Dolayısıyla bu -------- karar sınıfına girer.\nYukarıdaki paragrafta boşlukları sırasıyla uygun şekilde tamamlayan karar çeşitleri aşağıdakilerden hangisinde verilmiştir?",
+   "options": {
+    "A": "yapısal olmayan - yapısal",
+    "B": "yarı yapısal - yapısal",
+    "C": "yarı yapısal - yapısal olmayan",
+    "D": "yapısal - yarı yapısal",
+    "E": "yapısal - yapısal olmayan"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Bir web sitesini çökertmeye veya işlemez hâle getirmeye çalışan kişiye ne ad verilir?",
+   "options": {
+    "A": "Cracker",
+    "B": "Broker",
+    "C": "Hacker",
+    "D": "Sistem analisti",
+    "E": "Phreaker"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Aşağıdakilerden hangisi bilişim teknolojisi ve bilişim sistemi ile ilgili herhangi bir yenilik karşısında örgütsel direnci etkileyen faktörlerden biri __değildir__?",
+   "options": {
+    "A": "Örgüt kültürü",
+    "B": "Bilişim teknolojileri yeniliğinin türü",
+    "C": "Sanal organizasyonlar",
+    "D": "Örgüt yapısı",
+    "E": "Yenilikten etkilenen görevler"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Aşağıdakilerden hangisi değişimin önündeki engellerden biri __değildir__?",
+   "options": {
+    "A": "Alt birim yönelimindeki farklılıklar",
+    "B": "Rekabetçi güçler",
+    "C": "Bilişsel önyargılar",
+    "D": "Seçici algılama",
+    "E": "Belirsizlik ve güvensizlik"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "İşletmenin kendi endüstrisinden yüksek performans göstermesi, yani endüstri ortalamasının üzerinde kârlılık göstermesi aşağıdakilerden hangisiyle adlandırılmaktadır?",
+   "options": {
+    "A": "Kâr optimizasyonu",
+    "B": "Taklit edilebilirlik",
+    "C": "Arz-talep dengesizliği",
+    "D": "İkâme edilebilirlik",
+    "E": "Rekabet üstünlüğü"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Aşağıdakilerden hangisi değer zinciri modelindeki temel faaliyetlerden biri __değildir__?",
+   "options": {
+    "A": "Üretim ve test dâhil operasyonlar",
+    "B": "Paketleme, depolama, teslimat ve dağıtımı içeren sevkiyat lojistiği",
+    "C": "Tedarik lojistiği veya hammadde ve diğer girdilerin edinilmesi ve alınması",
+    "D": "Pazarlama ve müşterilere satış",
+    "E": "Düşük maliyet ve maliyet liderliği"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Ürün tasarımı ve üretim süreçlerinin birbirini izleyen şekilde ayrı ayrı fonksiyonlarca değil, bütünleştirilmiş şekilde ve senkron olarak çok fonksiyonlu ekiplerce gerçekleştiği mühendislik yaklaşımı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Multidisipliner mühendislik",
+    "B": "Yönetsel mühendislik",
+    "C": "Tasarım tabanlı mühendislik",
+    "D": "Eşzamanlı mühendislik",
+    "E": "Modern mühendislik"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "İlgili buluş bakımından sahibine, genellikle 20 yıl olmak üzere sınırlı bir süre için koruma sağlayan ve temel kavramları orijinallik, yenilik ve buluş olan kavram aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Patent",
+    "B": "Lisans anlaşmaları",
+    "C": "Telif hakları",
+    "D": "Fikri mülkiyet",
+    "E": "Lisans sözleşmeleri"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "I. Son kullanıcılar hakkındaki özel bilgiyi toplayan yazılımlardır.\nII. Kullanıcı internette gezinirken, girdiği internet adreslerinden bilgilerini elde eder ve bunu kullanacak kişiye iletir.\nIII. Virüs ya da solucanlar gibi kendini kopyalar ve çoğaltır.\nCasus yazılımlarla ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "Yalnız III",
+    "D": "I ve II",
+    "E": "I, II ve III"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Bilgisayar sistemlerini ve ağların kullanımını izleyen ve bu sistemleri yetkisiz kullanım, dolandırıcılık ve bozulma tehlikesinden koruyan programlar aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Olağanüstü durumları kurtarma programları",
+    "B": "Virüs koruma programları",
+    "C": "Sistem güvenlik monitörleri",
+    "D": "Güvenlik kodları",
+    "E": "E-posta izleme"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "-------, müşterilerin aktiviteleri hakkında bilgi içeren küçük bir dosyadır. Bu dosya, müşterilerin bilgisayarda ziyaret ettiği web siteleridir. Örneğin, müşterinin kullanıcı adı ve şifresini saklar böylece müşteri web sitesine her girdiğinde tüm doğrulama işlemlerinden tekrar geçmek zorunda kalmaz.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "Çerezler",
+    "B": "Truva atları",
+    "C": "Reklam destekli yazılımlar",
+    "D": "Solucanlar",
+    "E": "Spyware"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Çalışanların, yetki ve sorumlulukları belirlenerek, yaşanacak olumsuzlukta, kimin sorumlu olduğu, kime karşı sorumlu olduğu ve bu olumsuzluğun sorumluluğunu alabilme hangi etik ilkeyle açıklanmaktadır?",
+   "options": {
+    "A": "Bilgi hak ve yükümlülükleri",
+    "B": "Kişisel verilerin korunması",
+    "C": "Sistem kalitesi",
+    "D": "Hesap verebilirlik",
+    "E": "Mülkiyet hakları ve yükümlülükleri"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Personelin kariyerine ait eğitim ihtiyaçlarının belirlenmesinde, eğitim planlarının oluşturulmasında, eğitim kayıtlarının saklanmasında, işe alımlarda kriterlerin belirlenmesinde, işe alım sürecindeki mülakat sonuçlarının ve tüm özgeçmişlerin tutulmasında, etkin olarak kullanılabilen kurumsal kaynak planlama modülü aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "İnsan Kaynakları Modülü",
+    "B": "Kalite Kontrol Modülü",
+    "C": "Satın Alma Modülü",
+    "D": "Satış ve Dağıtım Yönetimi Modülü",
+    "E": "Üretim Takip Modülü"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Aşağıdakilerden hangisi Tedarik Zinciri Yönetiminin faydalarından biri __değildir__?",
+   "options": {
+    "A": "Envanterin artırılması",
+    "B": "Teslim performansının iyileştirilmesi",
+    "C": "Gecikme ve beklemelerin en aza indirilmesi",
+    "D": "Hizmet düzeyinin ve kalitesinin artırılması",
+    "E": "Toplam lojistik maliyetlerin azaltılması"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Stoktaki malzemelerin, sadece üretimde gereksinildiği kadarıyla ve sadece üretim aşamasında saklanmasına dayalı üretim tekniğine ne ad verilir?",
+   "options": {
+    "A": "Talep Yönetimi",
+    "B": "Elektronik Veri Değişimi",
+    "C": "Tedarikçi İlişkileri Yönetimi",
+    "D": "Tedarik Zinciri",
+    "E": "Tam Zamanında Üretim"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "I. Bir kuruluşun müşterileri ile etkileşime girmesini ve işbirliği kurmasını sağlayan bileşenleri ve süreçleri kapsamaktadır.\nII. Müşterilerin arayüzlerinden elde edilen müşteri bilgilerinin toplanması, birikimi ve analizi ile ilgili bilgi yönetimi süreçlerini ifade etmektedir.\nIII. Temel olarak ürünlerin satışı, pazarlama ve servis dâhil olmak üzere iş süreçlerinin genel otomasyonunu desteklemektedir.\nAnalitik Müşteri İlişkileri Yönetimiyle ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "Yalnız III",
+    "D": "I ve II",
+    "E": "II ve III"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "Çevik tedarik zinciri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "options": {
+    "A": "Montaja göre bir üretim söz konusudur.",
+    "B": "Ürüne değer katmayan basamaklar ortadan kaldırılır.",
+    "C": "Son ana kadar üründe küçük değişimler uygulanabilir.",
+    "D": "Yenilikçi ürünlerin yaşam çemberi ömrü kısadır.",
+    "E": "Sürekli bir iyileşme süreci içindedir."
+   },
+   "answer": "D",
+   "cancelled": false
+  }
+ ]
+}

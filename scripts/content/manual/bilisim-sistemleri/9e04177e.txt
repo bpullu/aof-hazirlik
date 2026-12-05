@@ -1,0 +1,129 @@
+KEY: BBCECCBEEDADCADAAEBD
+1. Fiziksel olarak bir ürün üretmeyip hizmet üreten; kargo işletmesi, postane, hastane gibi örnekleri olan sistem aşağıdakilerden hangisidir?
+A) Üretim sistemi
+B) Servis sistemi
+C) Bilişim sistemi
+D) Statik sistem
+E) Fiziki sistem
+2. Aşağıdakilerden hangisi günümüz karar vericileri için karar verme zorluğunun artmasının nedenlerinden biri __değildir__?
+A) Belirsizlik arttığı için geleceğe dönük tahminler yapmak zorlaşmaktadır.
+B) Değerlendirilmesi gereken alternatif sayısı azalmaktadır.
+C) Sistemlerin karmaşıklığı artmakta, bu nedenle bir sistemi denetim altında tutmak/yönetmek zorlaşmaktadır.
+D) Küreselleşme nedeniyle rekabet artmaktadır.
+E) Hata yapmanın maliyeti artmıştır ve herhangi bir hatada ortaya çıkan karmaşıklık nedeniyle kaos artmaktadır.
+3. Aşağıdakilerden hangisi otomatik veri toplama cihazlarından biri __değildir__?
+A) Biyometrik tanımlama cihazları
+B) Radyo frekansıyla tanımlama (RFID)
+C) Basılı kitap
+D) GPS ile araç izleme cihazları
+E) Barkod okuyucu
+4. Eldeki ürün stoklarına bakılarak malzeme siparişi verilmesi -------- bir karardır. Sadece matematiksel hesap yapmak yeterlidir, sezgi ve deneyim gerekmez. Ama bir ülkenin, 50 yıl içinde en gelişmiş 10 ülke arasına girmesi hedeflendiğinde, şimdi hangi alana yatırım yapılması gerektiği kararı ciddi hesaplamaların yanında sezgi, birikim ve deneyim gerektirir. Dolayısıyla bu -------- karar sınıfına girer.
+Yukarıdaki paragrafta boşlukları sırasıyla uygun şekilde tamamlayan karar çeşitleri aşağıdakilerden hangisinde verilmiştir?
+A) yapısal olmayan - yapısal
+B) yarı yapısal - yapısal
+C) yarı yapısal - yapısal olmayan
+D) yapısal - yarı yapısal
+E) yapısal - yapısal olmayan
+5. Bir web sitesini çökertmeye veya işlemez hâle getirmeye çalışan kişiye ne ad verilir?
+A) Cracker
+B) Broker
+C) Hacker
+D) Sistem analisti
+E) Phreaker
+6. Aşağıdakilerden hangisi bilişim teknolojisi ve bilişim sistemi ile ilgili herhangi bir yenilik karşısında örgütsel direnci etkileyen faktörlerden biri __değildir__?
+A) Örgüt kültürü
+B) Bilişim teknolojileri yeniliğinin türü
+C) Sanal organizasyonlar
+D) Örgüt yapısı
+E) Yenilikten etkilenen görevler
+7. Aşağıdakilerden hangisi değişimin önündeki engellerden biri __değildir__?
+A) Alt birim yönelimindeki farklılıklar
+B) Rekabetçi güçler
+C) Bilişsel önyargılar
+D) Seçici algılama
+E) Belirsizlik ve güvensizlik
+8. İşletmenin kendi endüstrisinden yüksek performans göstermesi, yani endüstri ortalamasının üzerinde kârlılık göstermesi aşağıdakilerden hangisiyle adlandırılmaktadır?
+A) Kâr optimizasyonu
+B) Taklit edilebilirlik
+C) Arz-talep dengesizliği
+D) İkâme edilebilirlik
+E) Rekabet üstünlüğü
+9. Aşağıdakilerden hangisi değer zinciri modelindeki temel faaliyetlerden biri __değildir__?
+A) Üretim ve test dâhil operasyonlar
+B) Paketleme, depolama, teslimat ve dağıtımı içeren sevkiyat lojistiği
+C) Tedarik lojistiği veya hammadde ve diğer girdilerin edinilmesi ve alınması
+D) Pazarlama ve müşterilere satış
+E) Düşük maliyet ve maliyet liderliği
+10. Ürün tasarımı ve üretim süreçlerinin birbirini izleyen şekilde ayrı ayrı fonksiyonlarca değil, bütünleştirilmiş şekilde ve senkron olarak çok fonksiyonlu ekiplerce gerçekleştiği mühendislik yaklaşımı aşağıdakilerden hangisidir?
+A) Multidisipliner mühendislik
+B) Yönetsel mühendislik
+C) Tasarım tabanlı mühendislik
+D) Eşzamanlı mühendislik
+E) Modern mühendislik
+11. İlgili buluş bakımından sahibine, genellikle 20 yıl olmak üzere sınırlı bir süre için koruma sağlayan ve temel kavramları orijinallik, yenilik ve buluş olan kavram aşağıdakilerden hangisidir?
+A) Patent
+B) Lisans anlaşmaları
+C) Telif hakları
+D) Fikri mülkiyet
+E) Lisans sözleşmeleri
+12. I. Son kullanıcılar hakkındaki özel bilgiyi toplayan yazılımlardır.
+II. Kullanıcı internette gezinirken, girdiği internet adreslerinden bilgilerini elde eder ve bunu kullanacak kişiye iletir.
+III. Virüs ya da solucanlar gibi kendini kopyalar ve çoğaltır.
+Casus yazılımlarla ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?
+A) Yalnız I
+B) Yalnız II
+C) Yalnız III
+D) I ve II
+E) I, II ve III
+13. Bilgisayar sistemlerini ve ağların kullanımını izleyen ve bu sistemleri yetkisiz kullanım, dolandırıcılık ve bozulma tehlikesinden koruyan programlar aşağıdakilerden hangisidir?
+A) Olağanüstü durumları kurtarma programları
+B) Virüs koruma programları
+C) Sistem güvenlik monitörleri
+D) Güvenlik kodları
+E) E-posta izleme
+14. -------, müşterilerin aktiviteleri hakkında bilgi içeren küçük bir dosyadır. Bu dosya, müşterilerin bilgisayarda ziyaret ettiği web siteleridir. Örneğin, müşterinin kullanıcı adı ve şifresini saklar böylece müşteri web sitesine her girdiğinde tüm doğrulama işlemlerinden tekrar geçmek zorunda kalmaz.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Çerezler
+B) Truva atları
+C) Reklam destekli yazılımlar
+D) Solucanlar
+E) Spyware
+15. Çalışanların, yetki ve sorumlulukları belirlenerek, yaşanacak olumsuzlukta, kimin sorumlu olduğu, kime karşı sorumlu olduğu ve bu olumsuzluğun sorumluluğunu alabilme hangi etik ilkeyle açıklanmaktadır?
+A) Bilgi hak ve yükümlülükleri
+B) Kişisel verilerin korunması
+C) Sistem kalitesi
+D) Hesap verebilirlik
+E) Mülkiyet hakları ve yükümlülükleri
+16. Personelin kariyerine ait eğitim ihtiyaçlarının belirlenmesinde, eğitim planlarının oluşturulmasında, eğitim kayıtlarının saklanmasında, işe alımlarda kriterlerin belirlenmesinde, işe alım sürecindeki mülakat sonuçlarının ve tüm özgeçmişlerin tutulmasında, etkin olarak kullanılabilen kurumsal kaynak planlama modülü aşağıdakilerden hangisidir?
+A) İnsan Kaynakları Modülü
+B) Kalite Kontrol Modülü
+C) Satın Alma Modülü
+D) Satış ve Dağıtım Yönetimi Modülü
+E) Üretim Takip Modülü
+17. Aşağıdakilerden hangisi Tedarik Zinciri Yönetiminin faydalarından biri __değildir__?
+A) Envanterin artırılması
+B) Teslim performansının iyileştirilmesi
+C) Gecikme ve beklemelerin en aza indirilmesi
+D) Hizmet düzeyinin ve kalitesinin artırılması
+E) Toplam lojistik maliyetlerin azaltılması
+18. Stoktaki malzemelerin, sadece üretimde gereksinildiği kadarıyla ve sadece üretim aşamasında saklanmasına dayalı üretim tekniğine ne ad verilir?
+A) Talep Yönetimi
+B) Elektronik Veri Değişimi
+C) Tedarikçi İlişkileri Yönetimi
+D) Tedarik Zinciri
+E) Tam Zamanında Üretim
+19. I. Bir kuruluşun müşterileri ile etkileşime girmesini ve işbirliği kurmasını sağlayan bileşenleri ve süreçleri kapsamaktadır.
+II. Müşterilerin arayüzlerinden elde edilen müşteri bilgilerinin toplanması, birikimi ve analizi ile ilgili bilgi yönetimi süreçlerini ifade etmektedir.
+III. Temel olarak ürünlerin satışı, pazarlama ve servis dâhil olmak üzere iş süreçlerinin genel otomasyonunu desteklemektedir.
+Analitik Müşteri İlişkileri Yönetimiyle ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?
+A) Yalnız I
+B) Yalnız II
+C) Yalnız III
+D) I ve II
+E) II ve III
+20. Çevik tedarik zinciri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+A) Montaja göre bir üretim söz konusudur.
+B) Ürüne değer katmayan basamaklar ortadan kaldırılır.
+C) Son ana kadar üründe küçük değişimler uygulanabilir.
+D) Yenilikçi ürünlerin yaşam çemberi ömrü kısadır.
+E) Sürekli bir iyileşme süreci içindedir.

@@ -1,0 +1,287 @@
+{
+  "id": "2024-2025-guz-ara",
+  "courseId": "istatistik",
+  "title": "2024-2025 Güz Ara Sınavı",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Bir araştırmada derlenen verilerin düzenlenmesi, tablo, grafik ve şekillerle gösterilmesi ve verilerin doğasında var olan özelliklerin profilinin çıkarılmasına ne ad verilir?",
+      "options": {
+        "A": "Raporlama",
+        "B": "Örnekleme",
+        "C": "Betimleme",
+        "D": "Karşılaştırma",
+        "E": "Tahminleme"
+      },
+      "answer": "C",
+      "explanation": "**Betimleme**: derlenen verilerin düzenlenmesi, tablo, grafik ve şekillerle gösterilmesi ve verilerdeki özelliklerin **profilinin çıkarılmasıdır**. Betimsel istatistiğin konusudur.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 1"
+    },
+    {
+      "id": 2,
+      "text": "Veri işlenirse bilgiye, bilgi yorumlanırsa ------- dönüşmüş olur.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "bilime",
+        "B": "özbilgiye",
+        "C": "istatistiğe",
+        "D": "betimlemeye",
+        "E": "ilişkiye"
+      },
+      "answer": "B",
+      "explanation": "Bilgi hiyerarşisi: **veri** (ham gözlem) → işlenince **bilgi** → bilgi yorumlanınca **özbilgi** (bilgelik/hikmet).\n\nÖzbilgi, bilginin anlamlandırılıp yorumlanmasıyla ulaşılan en üst düzeydir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 2"
+    },
+    {
+      "id": 3,
+      "text": "Bir araştırmanın, derlenen verilerden araştırma konusu olan evren hakkında bilgiler üretildiği aşaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Raporlama",
+        "B": "Betimleme",
+        "C": "Örnekleme",
+        "D": "Çözümleme",
+        "E": "Tanımlama"
+      },
+      "answer": "D",
+      "explanation": "**Çözümleme (analiz)** aşamasında derlenen verilerden yola çıkılarak araştırma konusu olan **evren hakkında bilgi üretilir** (tahmin, test, çıkarım).\n\nBetimleme ise verilerin sadece düzenlenip özetlenmesidir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 3"
+    },
+    {
+      "id": 4,
+      "text": "------- ancak sonlu evrenler için kullanılır.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Tam sayım",
+        "B": "Sistematik bilgi",
+        "C": "Yığın olay",
+        "D": "Nicel değişken",
+        "E": "Özbilgi"
+      },
+      "answer": "A",
+      "explanation": "**Tam sayım**, evrendeki **tüm birimlere** tek tek ulaşmayı gerektirir. Bu yüzden ancak **sonlu evrenlerde** uygulanabilir. Sonsuz evrende tüm birimleri saymak mümkün olmadığından örnekleme yapılır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 4"
+    },
+    {
+      "id": 5,
+      "text": "Birimden birime değişik değerler alabilen özelliklere ne ad verilir?",
+      "options": {
+        "A": "Ani birim",
+        "B": "Değişken",
+        "C": "Parametre",
+        "D": "Sürekli evren",
+        "E": "Örneklem"
+      },
+      "answer": "B",
+      "explanation": "**Değişken**: birimden birime farklı değerler alabilen özelliklerdir (ör. boy, yaş, cinsiyet, gelir).\n\n**Parametre** ise evreni tanımlayan sabit bir değerdir (ör. evren ortalaması).",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 5"
+    },
+    {
+      "id": 6,
+      "text": "Bir değişkenin birbirine yakın ölçme düzeylerinin bir araya getirilmesine ------- adı verilmektedir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "canlandırma",
+        "B": "gruplama",
+        "C": "örnekleme",
+        "D": "görüşme",
+        "E": "seri"
+      },
+      "answer": "B",
+      "explanation": "**Gruplama**: bir değişkenin birbirine yakın ölçme düzeylerinin (değerlerinin) bir araya getirilerek sınıflar oluşturulmasıdır (ör. yaşların 20–29, 30–39 gibi gruplara ayrılması).",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 6"
+    },
+    {
+      "id": 7,
+      "text": "Birikimli seriler, frekans dağılımında her sınıfın frekansına kendinden önceki veya sonraki frekansların ------- ile oluşturulurlar.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "çıkarılması",
+        "B": "oranlanması",
+        "C": "çarpılması",
+        "D": "eklenmesi",
+        "E": "endeksi"
+      },
+      "answer": "D",
+      "explanation": "**Birikimli (kümülatif) seriler**, her sınıfın frekansına kendinden **önceki** (\"…den az\" serisi) veya **sonraki** (\"…den çok\" serisi) sınıfların frekanslarının **eklenmesiyle** oluşturulur.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 7"
+    },
+    {
+      "id": 8,
+      "text": "Pasta grafiğinde dilimlerin büyüklüğü belirlenirken ilgili ölçme düzeyi için hesaplanan oranların kaç derece ile çarpılmasıyla dairede kapladıkları dilim payları belirlenir?",
+      "options": {
+        "A": "45",
+        "B": "90",
+        "C": "180",
+        "D": "270",
+        "E": "360"
+      },
+      "answer": "E",
+      "explanation": "Pasta (daire) grafiğinde her kategorinin oranı **360°** ile çarpılır ve dilimin açısı bulunur. Ör. %25'lik pay 0,25 × 360 = 90°'lik dilimle gösterilir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 8"
+    },
+    {
+      "id": 9,
+      "text": "-------, zaman serisi gözlem değerlerinde uzun zaman dönemi içerisinde artma ya da azalma yönündeki genel eğilim olarak tanımlanır.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Konjonktür",
+        "B": "Kronoloji",
+        "C": "Çeyrek",
+        "D": "Eğri",
+        "E": "Trend"
+      },
+      "answer": "E",
+      "explanation": "**Trend (genel eğilim)**: zaman serisinin **uzun dönemde** gösterdiği artma ya da azalma yönündeki genel harekettir.\n\n**Konjonktür** ise bir yıldan uzun süreli dalgalanmalardır (ekonomik canlanma-durgunluk gibi).",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 9"
+    },
+    {
+      "id": 10,
+      "text": "Bütün sınıfların sınıf aralıkları eşit ise istatistikte bu tür serilere ne ad verilir?",
+      "options": {
+        "A": "Birikimli seri",
+        "B": "Nitel dağılma serisi",
+        "C": "Eşit aralıklı gruplandırılmış seri",
+        "D": "Basit seri",
+        "E": "Frekans serisi"
+      },
+      "answer": "C",
+      "explanation": "Tüm sınıfların aralıkları (genişlikleri) eşit olan gruplandırılmış serilere **eşit aralıklı gruplandırılmış seri** denir (ör. 0–10, 10–20, 20–30 …).",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 10"
+    },
+    {
+      "id": 11,
+      "text": "Xᵢ: 20, 15, 39, 8, 13, 22, 30\nYukarıdaki seride medyan değeri kaçtır?",
+      "options": {
+        "A": "13",
+        "B": "15",
+        "C": "20",
+        "D": "21",
+        "E": "22"
+      },
+      "answer": "C",
+      "explanation": "**Medyan**, seri küçükten büyüğe sıralandığında **tam ortada** kalan değerdir. Gözlem sayısı tekse ortadaki değer, çiftse ortadaki iki değerin ortalaması alınır.\n\nSıralı seri: 8, 13, 15, **20**, 22, 30, 39. 7 gözlem var (tek); ortadaki 4. değer **20**'dir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 11"
+    },
+    {
+      "id": 12,
+      "text": "Xᵢ = 8, 10, 15, 17\nYukarıdaki basit serinin aritmetik ortalaması kaçtır?",
+      "options": {
+        "A": "10",
+        "B": "11,5",
+        "C": "12",
+        "D": "12,5",
+        "E": "15"
+      },
+      "answer": "D",
+      "explanation": "Basit seride aritmetik ortalama = ΣXᵢ / n.\n\n(8 + 10 + 15 + 17) / 4 = 50 / 4 = **12,5**.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 12"
+    },
+    {
+      "id": 13,
+      "text": "Yıllık ortalama üretim 15.000 adet ve standart sapma 300 adet iken değişim katsayısı kaçtır?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "8"
+      },
+      "answer": "A",
+      "explanation": "Değişim katsayısı (DK) = (standart sapma / aritmetik ortalama) × 100.\n\nDK = (300 / 15.000) × 100 = **2** (%2).",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 13"
+    },
+    {
+      "id": 14,
+      "text": "Bir yönetici, işletmesi için uygulanan pazarlama stratejilerinden **__en uygun__** olanını seçebilmesi için aşağıdakilerden hangisine ihtiyaç duyar?",
+      "options": {
+        "A": "F dağılımı",
+        "B": "Tartılı aritmetik ortalama",
+        "C": "Ortalamalar endeksi",
+        "D": "Medyan",
+        "E": "Değişkenlik ölçüleri"
+      },
+      "answer": "E",
+      "explanation": "Farklı stratejilerin sonuçlarını karşılaştırırken yalnızca ortalamaya bakmak yetmez. **Değişkenlik ölçüleri** (varyans, standart sapma, değişim katsayısı), sonuçların ne kadar **istikrarlı/riskli** olduğunu gösterir. Yönetici bunlara bakarak en uygun stratejiyi seçer.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 14"
+    },
+    {
+      "id": 15,
+      "text": "Bir kreşte ölçüm sırasına göre 5 yaşındaki 20 erkek çocuğa ait boy uzunlukları şöyle sıralanmıştır:\nXᵢ (cm): 99, 100, 120, 112, 120, 110, 111, 112, 99, 112, 100, 114, 114, 115, 112, 116, 100, 98, 112, 113\nBu serinin mod değeri kaçtır?",
+      "options": {
+        "A": "99",
+        "B": "100",
+        "C": "112",
+        "D": "120",
+        "E": "121"
+      },
+      "answer": "C",
+      "explanation": "**Mod (tepe değer)**, seride **en çok tekrar eden** (frekansı en yüksek) değerdir.\n\nSeride 112 **dört kez** geçer (100 üç kez, 99, 114 ve 120 ikişer kez). Mod = **112**.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 15"
+    },
+    {
+      "id": 16,
+      "text": "Türkiye İstatistik Kurumu (TÜİK) tarafından hesaplanan \"Tüketici Fiyatları Endeksi\" (TÜFE) ve \"Üretici Fiyatları Endeksi\" (ÜFE) aşağıdaki oranlardan hangisini ifade eder?",
+      "options": {
+        "A": "Faiz oranını",
+        "B": "Fiyat oranını",
+        "C": "Mevduat oranını",
+        "D": "Dolarizasyon oranını",
+        "E": "Enflasyon oranını"
+      },
+      "answer": "E",
+      "explanation": "TÜİK'in hesapladığı **TÜFE** ve **ÜFE**, fiyatlar genel düzeyindeki değişimi ölçer; yani **enflasyon oranını** ifade eder. TÜFE tüketici enflasyonunu, ÜFE üretici enflasyonunu gösterir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 16"
+    },
+    {
+      "id": 17,
+      "text": "Endeks, hesaplanırken bu ölçünün payında -------, paydasında temel (baz) alınan değer yer alır.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "ortalama değer",
+        "B": "kıyaslanan değer",
+        "C": "medyan değeri",
+        "D": "endeks değeri",
+        "E": "sabit değer"
+      },
+      "answer": "B",
+      "explanation": "Endeks = (kıyaslanan değer / temel değer) × 100.\n\nEndeksin **payında kıyaslanan** (karşılaştırılan dönemin/yerin) değer, **paydasında** ise temel (baz) alınan değer yer alır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 17"
+    },
+    {
+      "id": 18,
+      "text": "Yıllar → S.E.E (%)\n2011 → 100\n2013 → 90\n2014 → 115\n2015 → 130\nYukarıdaki tabloya göre, 2014 yılının endeks değerinin doğru yorumu aşağıdaki ifadelerden hangisidir?",
+      "options": {
+        "A": "2011 yılına göre %15 artmıştır.",
+        "B": "2013 yılına göre %10 azalmıştır.",
+        "C": "Dört yılın ortalamasına göre %5 artmıştır.",
+        "D": "2011 yılına göre %30 artmıştır.",
+        "E": "2015 yılına göre %25 azalmıştır."
+      },
+      "answer": "A",
+      "explanation": "Sabit esaslı endekste temel yıl (2011) = 100'dür. 2014'ün endeksi **115** olduğuna göre 2014'teki değer 2011'e göre **%15 artmıştır**.\n\nDiğer yıllarla karşılaştırmada endeks puanlarının farkı doğrudan yüzde değişim değildir (ör. 2013'ten 2014'e artış 25/90 ≈ %27,8'dir).",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 18"
+    },
+    {
+      "id": 19,
+      "text": "Bileşik endeks hesaplamasında, ------- olarak hesaplaması yapılan devre değerleri (fiyat veya miktar) kullanılıyorsa bu endekse paashe (fiyat veya miktar) endeksi denir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "çarpım",
+        "B": "mekân",
+        "C": "sabit",
+        "D": "tartı",
+        "E": "devre"
+      },
+      "answer": "D",
+      "explanation": "Bileşik endekslerde **tartı** olarak:\n• temel devre değerleri (miktarlar) kullanılırsa **Laspeyres**,\n• cari (hesaplaması yapılan) devre değerleri kullanılırsa **Paasche** endeksi elde edilir.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 19"
+    },
+    {
+      "id": 20,
+      "text": "------- bir zaman serisinin gözlem değerlerinin, bu serinin belirlenen sabit bir dönem değerine göre oransal değişimlerini gösteren endekstir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Sabit esaslı endeks",
+        "B": "Mekân endeksi",
+        "C": "Ortalamalar endeksi",
+        "D": "Değişken esaslı endeks",
+        "E": "Bileşik endeks"
+      },
+      "answer": "A",
+      "explanation": "**Sabit esaslı endeks**: zaman serisindeki tüm değerler, **belirlenen sabit bir dönemin** (temel yıl) değerine göre oranlanır.\n\n**Değişken esaslı (zincirleme) endekste** ise her dönem bir önceki dönemle karşılaştırılır.",
+      "source": "2024-2025 Güz Ara Sınavı (A kitapçığı), soru 20"
+    }
+  ]
+}

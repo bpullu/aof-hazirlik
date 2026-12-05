@@ -1,0 +1,134 @@
+KEY: BBDAAACCBEAEDDBCDEEC
+1. Aşağıdakilerden hangisi bir veri tabanı yönetim sistemidir?
+A) Linux
+B) Oracle
+C) WAN
+D) Windows
+E) Ubuntu
+2. Bir ülkenin, 10 yıl içinde en gelişmiş 20 ülke arasına girmesi hedeflendiğinde, şimdi hangi alana yatırım yapılması gerektiği kararı ciddi hesaplamaların yanında sezgi, birikim ve deneyim gerektirir. Dolayısıyla bu durum ------- karar sınıfına girer.
+Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) yapısal
+B) yapısal olmayan
+C) yarı yapısal
+D) yapılandırmacı
+E) stratejik
+3. ------- kavramı bilgi olgusunu, bilgi saklama, erişim dizgeleri, bilginin işlenmesi, aktarılması ve kullanılması yöntemlerini, toplum ve insanlık yararı gözeterek inceleyen uygulamalı bilim dalı olarak tanımlanmaktadır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Yönetişim
+B) Kriptografi
+C) Sibernetik
+D) Enformatik
+E) Model tabanı
+4. Tıpkı konunun bir uzmanı gibi davranarak çıkarsama ve tahminleme yapabilen gerektiğinde sorunu teşhis eden sistemler aşağıdakilerden hangisidir?
+A) Uzman Sistem
+B) Kayıt İşleme Sistemi
+C) Karar Destek Sistemi
+D) Üst Yönetici Destek Sistemi
+E) Yönetim Bilişim Sistemi
+5. Türkçede güdümbilim diye isimlendirilmektedir. Canlı veya cansız tüm sistemlerin kendi kendini denetlemesi ve yönetmesiyle ilgilenen bir bilim dalıdır.
+Yukarıda tanımlanan bilim dalı aşağıdakilerden hangisidir?
+A) Sibernetik
+B) Göstergebilim
+C) Makine öğrenmesi
+D) Yapay zeka
+E) Biyorobotik
+6. Aşağıdakilerden hangisi beş rekabet gücü ile başa çıkabilmek ve üstesinden gelebilmek için işletmelerin Bilişim Sistemleri desteğiyle izleyebileceği stratejilerden biri __değildir__?
+A) Tedarikçilerin pazarlık gücü
+B) Müşteri ve tedarikçi bağlılığı
+C) Odaklanma
+D) Düşük maliyet liderliği
+E) Farklılaştırma
+7. I. Organize etme, belirli bir amacı gerçekleştirmek için yapılacak işlerin dikey, yatay ve mekânsal olarak farklılaştırılmasını ifade eder.
+II. Organizasyon kavramı, insan-makine arasındaki düzendir.
+III. Anadolu Üniversitesi, Tüketici Hakları Derneği gibi kuruluşların her biri organizasyon olarak adlandırılabilir.
+Organizasyon ile ilgili yukarıdaki ifadelerden hangileri doğrudur?
+A) Yalnız II
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+8. Aşağıdakilerden hangisi değişimin önündeki engellerden grup düzeyi altında yer almaktadır?
+A) Kültür
+B) Seçici algılama
+C) Normlar
+D) Bilişsel önyargılar
+E) Alt birim yönelimindeki farklılıklar
+9. Bilişim Teknolojileri tedarikçiler, müşteriler ve ortaklar gibi paydaşlarla yatay koordinasyonu ve işbirliğini geliştirebilir. Geleneksel yapıda işletmelerin tedarikçilerle ilişkileri mesafeli olmakla birlikte tedarikçiler artık siparişler, faturalar ve ödemeler için işletmelere elektronik olarak bağlanan daha yakın ortaklar hâline gelmişlerdir.
+Bilişim Sistemleri ve Bilişim Teknolojileri'nin örgüt yapısında yarattığı değişikliklerle ilgili yukarıdaki senaryo aşağıdaki hangi bileşene uygundur?
+A) Gelişmiş yatay koordinasyon
+B) Gelişmiş örgütler arası ilişkiler
+C) Gelişmiş ağ yapıları
+D) Merkezi olmayan örgüt yapıları
+E) Daha küçük örgütler
+10. ------- işletmenin kendi endüstrisinden yüksek performans göstermesi, yani endüstri ortalamasının üzerinde kârlılık göstermesidir.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Saha avantajı
+B) Kâr optimizasyonu
+C) İkame edilebilirlik
+D) Performans göstergesi
+E) Rekabet üstünlüğü
+11. ------- bilgisayar sistemlerini ve ağların kullanımını izleyen ve bu sistemleri yetkisiz kullanım, dolandırıcılık ve bozulma tehlikesinden koruyan programlardır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Sistem güvenlik monitörleri
+B) Biyometrik güvenlik
+C) Güvenlik kodları
+D) Virüs koruma programları
+E) Olağanüstü durumları kurtarma programları
+12. Aşağıdakilerden hangisi __en yaygın__ kullanılan yazılım şifreleme standartlarından biridir?
+A) DSL
+B) DDOS
+C) ISP
+D) HTML
+E) RSA
+13. I. Solucanlar, dosyaya, belgeye veya uygulamalara bulaşır.
+II. Solucanların bulaşması, internet kullanımı ile yayılır.
+III. Solucanlar, internet yardımıyla kendilerini bilgisayar belleğine kaydeder ve kopyalar.
+Solucanlarla ilgili yukarıdaki ifadelerden hangileri doğrudur?
+A) Yalnız I
+B) Yalnız II
+C) Yalnız III
+D) II ve III
+E) I, II ve III
+14. Çerezler (cookies) ile ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?
+A) Müşteriyi internette denetlemenin temel aracıdır.
+B) Müşterilerin aktiviteleri hakkında bilgi içeren küçük bir dosyadır.
+C) İlk kullanım amacı, bir kullanıcının girdiği siteye, tekrar girip girmediğini kontrol etmek içindi.
+D) Son kullanıcı hakkında bilgi toplayan ve bu bilgileri üçüncü taraflara bildiren programlardır.
+E) Çerezler göz atma bilgilerini kaydederek çevrimiçi deneyiminizi daha kolay hâle getirir.
+15. Aşağıdakilerden hangisi bilişim sistemi uzmanları ve kullanıcılarının etik sorumluluklarından biri __değildir__?
+A) Mesleki yetkinliklerini artırmak
+B) Yazılımları kopyalamak ve dağıtmak
+C) Kamusal sağlık, gizlilik ve genel refahı ilerletecek işler yapmak
+D) Dürüst davranmak
+E) İşlerini sorumluluk bilinciyle yapmak
+16. Müşteriler ile doğrudan iletişime ve etkileşime geçmeyi sağlayan temas noktaları olan ses teknolojileri, web siteleri, e-posta, konferans ve yüzyüze etkileşimleri içeren müşteri ilişkileri yönetimi türü aşağıdakilerden hangisidir?
+A) Operasyonel
+B) Analitik
+C) İşbirlikçi
+D) Fonksiyonel
+E) Etkileşimsel
+17. Stoktaki malzemelerin, sadece üretimde gereksinildiği kadarıyla ve sadece üretim aşamasında saklanmasına dayalı üretim tekniği aşağıdakilerden hangisidir?
+A) Elektronik veri değişimi
+B) Üretim akış yönetimi
+C) Proses seviyesi
+D) Sıfır envanterli üretim
+E) Tedarik çevrimi
+18. Üreticilere hammadde sağlayan, talepteki belirsizliklerden ilk etkilenen ve zincirin ilk çıkış noktası olan Tedarik Zinciri Yönetimi bileşeni aşağıdakilerden hangisidir?
+A) Perakendeciler
+B) Üreticiler
+C) Müşteriler
+D) Distribütörler
+E) Tedarikçiler
+19. İnternet tabanlı bilgi sistemi, hangi tedarik zinciri gelişim sürecinde faaliyete geçmiştir?
+A) Bütünleşik Yalın-Çevik Tedarik Zinciri
+B) Postmodern Tedarik Zinciri
+C) Yalın Tedarik Zinciri
+D) Geleneksel Tedarik Zinciri
+E) Müşteri Bazlı Yalın-Çevik Tedarik Zinciri
+20. İşletmeler pazardaki dalgalanmalara daha kolay cevap verebilmek için tedarikçilerini kullanabilmektedirler.
+Bu Tedarik Zinciri Yönetiminin hangi avantajı kapsamına girmektedir?
+A) Yüksek kalite avantajı
+B) Temel yeteneklere odaklanma avantajı
+C) Kapasite kullanım avantajı
+D) Pazar bilgisi avantajı
+E) Teknoloji avantajı

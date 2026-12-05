@@ -1,0 +1,129 @@
+KEY: ADBCCDEBACADEEABCEDB
+1. Aşağıdakilerden hangisi servis sistemlerine bir örnektir?
+A) Kargo firması
+B) e-devlet uygulamaları
+C) İlaç firması
+D) Coğrafi bilgi sistemleri
+E) e-ticaret yazılımları
+2. Aşağıdakilerden hangisi otomatik veri toplama cihazlarından biri __değildir__?
+A) Barkod okuyucuları
+B) GPS
+C) RFID
+D) Taşınabilir USB
+E) Akıllı kartlar
+3. Çevresel değişikliklere göre pozisyon alan sistemlere ne ad verilir?
+A) Dinamik sistem
+B) Probabilistik sistem
+C) Açık sistem
+D) Kapalı sistem
+E) Deterministik sistem
+4. Türkçede güdümbilim diye isimlendirilmektedir. Canlı veya cansız tüm sistemlerin kendi kendini denetlemesi ve yönetmesiyle ilgilenen bir bilim dalıdır.
+Yukarıda tanımlanan bilim dalı aşağıdakilerden hangisidir?
+A) Makine öğrenmesi
+B) Biyorobotik
+C) Sibernetik
+D) Yapay zeka
+E) Göstergebilim
+5. Bazı parametrelere göre senaryolar üreterek ve yine karmaşık matematiksel yöntemler ve modeller kullanarak çözüm bulan bilişim sistemi aşağıdakilerden hangisidir?
+A) Yönetim bilişim sistemi
+B) Üst yönetici destek sistemi
+C) Karar destek sistemi
+D) Kayıt işleme sistemi
+E) Uzman sistem
+6. Aşağıdakilerden hangisi değişimin önündeki engellerden biridir?
+A) Ekonomik güçler
+B) Küresel güçler
+C) Rekabetçi güçler
+D) Seçici algılama
+E) Etik güçler
+7. Pazara sunulan bir ürün veya hizmete değer katan ve rekabet avantajı sağlayan peş peşe işlemlerin bütünü aşağıdakilerden hangisiyle tanımlanmaktadır?
+A) Tedarik lojistiği
+B) Müşteri ilişkileri
+C) Kurumsal kaynaklar
+D) İş stratejisi
+E) Değer zinciri
+8. Bir örgütün yönetim sürecinde amaçlara ulaşmak için gerçekleştirilmesi gereken adımlar aşağıdakilerden hangisinde doğru sıralama ile verilmiştir?
+A) Denetim – Planlama – Organize etme – Yöneltme
+B) Planlama – Organize etme – Yöneltme – Denetim
+C) Planlama – Yöneltme – Organize etme – Denetim
+D) Yöneltme – Planlama – Denetim – Organize etme
+E) Planlama – Denetim – Yöneltme – Organize etme
+9. İş stratejisi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+A) Pazarın ihtiyaçlarını ve paydaş beklentilerini karşılamak üzere değişen bir çevrede kaynakları düzenleyerek işletmenin avantaj elde edebilmesi için gelecekteki yönü ve kapsamıdır.
+B) Pazardaki rol ve işlevlerini etkileyebilecek kriz ortamındaki değişikliklerle ilgilidir.
+C) Bir işletmeye yatırılan sermayeden kısa ve orta vadede gelir elde etmeye yönelik bir dizi plandır.
+D) İş stratejisi, kurumsal stratejinin devamı niteliğindedir.
+E) İş stratejisi terimini ilk defa IBM tanıtmıştır.
+10. I. Teknoloji geliştirme ve Ar-Ge
+II. İşletmenin altyapı, muhasebe, finansman ve yönetimi
+III. Müşteri ilişkileri yönetimi
+Yukarıdakilerden hangisi/hangileri bilişim teknolojisinin işletmenin ürün veya hizmetlerine değer katan destek faaliyetlerindendir?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) I, II ve III
+11. Telif hakları olan bir materyali bazı durumlarda, örneğin yeni bir çalışma yaratmakta ya da eğitim için kullanmaya izin veren düzenleme aşağıdakilerden hangisidir?
+A) Adil Kullanım Doktrini
+B) Telif Hakları Yasası
+C) Kişisel Verilerin Korunması Kanunu
+D) Patent
+E) Lisans Anlaşmaları
+12. Çerezler (Cookies), 1994 yılında __ilk__ olarak hangi amaç için kullanılmıştır?
+A) Kullanıcılara güvenli bir web sitesi sunmak için
+B) Kullanıcıların kişisel bilgilerine ulaşmak için
+C) Kullanıcıların bilgileri doğrultusunda ürün ve hizmet geliştirmek için
+D) Bir kullanıcının girdiği siteye, tekrar girip girmediğini kontrol etmek için
+E) Web sitesini ziyaret edenlerin gerçek bir insan mı yoksa robot mu olduğunu tespit etmek için
+13. Aşağıdakilerden hangisi iş etiği ile ilgili temel görüşlerden biri __değildir__?
+A) Haklar teorisine dayanan yaklaşım
+B) Adalet yaklaşımı
+C) Faydacı yaklaşım
+D) Toplumsal sözleşme yaklaşımı
+E) Değerler eğitimi yaklaşımı
+14. ------- yargılama ve değerlendirmenin kendisine göre yapıldığı ölçüt, uyulması gereken kural olarak tanımlanmaktadır.
+Yukardaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Davranış
+B) Kültür
+C) Sorumluluk
+D) Kişilik
+E) Norm
+15. Bilişim sistemi uzmanları ve kullanıcıları etik ilkeleri gönüllü olarak takip edip etik sorumluluklarına uygun şekilde çalışırlar.
+Aşağıdakilerden hangisi bu sorumluluklardan biri __değildir__?
+A) Şifreleri ele geçirmek
+B) Mesleki yetkinliklerini artırmak
+C) Dürüst davranmak
+D) Yüksek kişisel performans standartları belirlemek
+E) İşlerini sorumluluk bilinciyle yapmak
+16. A Hastanesinin sahibi Doktor Sarp, ortopedi kliniğine yatan hastaların maliyetlerini öğrenmek ve analiz etmek istemektedir.
+Doktor Sarp, hastanesinin Kurumsal Kaynak Planlaması sisteminin hangi işlevi ile bunu gerçekleştirebilir?
+A) İnsan Kaynakları Yönetimi
+B) Faaliyet Bazlı Muhasebe
+C) Kaynak Planlaması
+D) Kurumsal Karar Desteği
+E) Finansal Yönetim
+17. İşletme ve sektörlerin eş zamanlı olarak bilgi, mal ve para akışını kusursuz biçimde gerçekleştirebilmeleri için fonksiyonel bir bilişim sistemine gereksinimleri bulunmaktadır.
+Bu bilişim sistemi aşağıdakilerin hangisidir?
+A) Bilişim teknolojisi
+B) Müşteri ilişkileri yönetimi
+C) Kurumsal kaynak planlaması
+D) Uçtan uca entegrasyon
+E) Tedarik zinciri yönetimi
+18. Aşağıdakilerden hangisi Müşteri İlişkileri Yönetimi modellerinden biri __değildir__?
+A) Çok Kanallı Entegrasyon Süreci
+B) Bilgi Yönetimi Süreci
+C) Performans Değerlendirme Süreci
+D) Strateji Geliştirme Süreci
+E) Teknoloji Üretme Süreci
+19. Aşağıdakilerin hangisi Analitik Müşteri İlişkileri Yönetimi (MİY) türü kapsamındadır?
+A) Örgütün satış etkinliklerini yönetmek
+B) İş süreçlerinin genel otomasyonunu desteklemek
+C) Müşteriler ile doğrudan iletişime geçmek
+D) Müşterilerle ilgili verileri isabetli bir şekilde incelemek
+E) Rakipler ve şirketin çevresi hakkında bilgi sağlamak
+20. Satın alma, üretim planlama, satış, depo yönetimi, mali muhasebe ve insan kaynakları fonksiyonlarının bir iş akışında birleştirilebilmesi kurumsal kaynak planlamasının hangi özelliği ile ilgilidir?
+A) Bilgiye hızlı erişim
+B) Entegrasyon
+C) Modülerlik
+D) Yeniden yapılanma
+E) Fonksiyonellik

@@ -220,6 +220,59 @@
           "status": "active"
         }
       ]
+    },
+    {
+      "id": "istatistik",
+      "name": "İstatistik",
+      "short": "İS",
+      "description": "Geçmiş yılların ara sınav soruları (A kitapçığı).",
+      "status": "active",
+      "tests": [
+        {
+          "id": "2025-2026-guz-ara",
+          "title": "2025-2026 Güz Ara Sınavı",
+          "file": "tests/istatistik/2025-2026-guz-ara.json",
+          "questionCount": 20,
+          "status": "active"
+        },
+        {
+          "id": "2024-2025-guz-ara",
+          "title": "2024-2025 Güz Ara Sınavı",
+          "file": "tests/istatistik/2024-2025-guz-ara.json",
+          "questionCount": 20,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bilisim-sistemleri",
+      "name": "Bilişim Sistemleri",
+      "short": "BS",
+      "description": "Geçmiş yılların ara sınav soruları (A kitapçığı).",
+      "status": "active",
+      "tests": [
+        {
+          "id": "2025-2026-guz-ara",
+          "title": "2025-2026 Güz Ara Sınavı",
+          "file": "tests/bilisim-sistemleri/2025-2026-guz-ara.json",
+          "questionCount": 20,
+          "status": "active"
+        },
+        {
+          "id": "2024-2025-guz-ara",
+          "title": "2024-2025 Güz Ara Sınavı",
+          "file": "tests/bilisim-sistemleri/2024-2025-guz-ara.json",
+          "questionCount": 20,
+          "status": "active"
+        },
+        {
+          "id": "2023-2024-guz-ara",
+          "title": "2023-2024 Güz Ara Sınavı",
+          "file": "tests/bilisim-sistemleri/2023-2024-guz-ara.json",
+          "questionCount": 20,
+          "status": "active"
+        }
+      ]
     }
   ]
 }

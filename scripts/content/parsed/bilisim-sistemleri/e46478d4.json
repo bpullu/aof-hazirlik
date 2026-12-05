@@ -1,0 +1,266 @@
+{
+ "header": null,
+ "key": "BBDAAACCBEAEDDBCDEEC",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Aşağıdakilerden hangisi bir veri tabanı yönetim sistemidir?",
+   "options": {
+    "A": "Linux",
+    "B": "Oracle",
+    "C": "WAN",
+    "D": "Windows",
+    "E": "Ubuntu"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Bir ülkenin, 10 yıl içinde en gelişmiş 20 ülke arasına girmesi hedeflendiğinde, şimdi hangi alana yatırım yapılması gerektiği kararı ciddi hesaplamaların yanında sezgi, birikim ve deneyim gerektirir. Dolayısıyla bu durum ------- karar sınıfına girer.\nYukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "yapısal",
+    "B": "yapısal olmayan",
+    "C": "yarı yapısal",
+    "D": "yapılandırmacı",
+    "E": "stratejik"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "------- kavramı bilgi olgusunu, bilgi saklama, erişim dizgeleri, bilginin işlenmesi, aktarılması ve kullanılması yöntemlerini, toplum ve insanlık yararı gözeterek inceleyen uygulamalı bilim dalı olarak tanımlanmaktadır.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "Yönetişim",
+    "B": "Kriptografi",
+    "C": "Sibernetik",
+    "D": "Enformatik",
+    "E": "Model tabanı"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "Tıpkı konunun bir uzmanı gibi davranarak çıkarsama ve tahminleme yapabilen gerektiğinde sorunu teşhis eden sistemler aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Uzman Sistem",
+    "B": "Kayıt İşleme Sistemi",
+    "C": "Karar Destek Sistemi",
+    "D": "Üst Yönetici Destek Sistemi",
+    "E": "Yönetim Bilişim Sistemi"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Türkçede güdümbilim diye isimlendirilmektedir. Canlı veya cansız tüm sistemlerin kendi kendini denetlemesi ve yönetmesiyle ilgilenen bir bilim dalıdır.\nYukarıda tanımlanan bilim dalı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Sibernetik",
+    "B": "Göstergebilim",
+    "C": "Makine öğrenmesi",
+    "D": "Yapay zeka",
+    "E": "Biyorobotik"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Aşağıdakilerden hangisi beş rekabet gücü ile başa çıkabilmek ve üstesinden gelebilmek için işletmelerin Bilişim Sistemleri desteğiyle izleyebileceği stratejilerden biri __değildir__?",
+   "options": {
+    "A": "Tedarikçilerin pazarlık gücü",
+    "B": "Müşteri ve tedarikçi bağlılığı",
+    "C": "Odaklanma",
+    "D": "Düşük maliyet liderliği",
+    "E": "Farklılaştırma"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "I. Organize etme, belirli bir amacı gerçekleştirmek için yapılacak işlerin dikey, yatay ve mekânsal olarak farklılaştırılmasını ifade eder.\nII. Organizasyon kavramı, insan-makine arasındaki düzendir.\nIII. Anadolu Üniversitesi, Tüketici Hakları Derneği gibi kuruluşların her biri organizasyon olarak adlandırılabilir.\nOrganizasyon ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız II",
+    "B": "I ve II",
+    "C": "I ve III",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Aşağıdakilerden hangisi değişimin önündeki engellerden grup düzeyi altında yer almaktadır?",
+   "options": {
+    "A": "Kültür",
+    "B": "Seçici algılama",
+    "C": "Normlar",
+    "D": "Bilişsel önyargılar",
+    "E": "Alt birim yönelimindeki farklılıklar"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "Bilişim Teknolojileri tedarikçiler, müşteriler ve ortaklar gibi paydaşlarla yatay koordinasyonu ve işbirliğini geliştirebilir. Geleneksel yapıda işletmelerin tedarikçilerle ilişkileri mesafeli olmakla birlikte tedarikçiler artık siparişler, faturalar ve ödemeler için işletmelere elektronik olarak bağlanan daha yakın ortaklar hâline gelmişlerdir.\nBilişim Sistemleri ve Bilişim Teknolojileri'nin örgüt yapısında yarattığı değişikliklerle ilgili yukarıdaki senaryo aşağıdaki hangi bileşene uygundur?",
+   "options": {
+    "A": "Gelişmiş yatay koordinasyon",
+    "B": "Gelişmiş örgütler arası ilişkiler",
+    "C": "Gelişmiş ağ yapıları",
+    "D": "Merkezi olmayan örgüt yapıları",
+    "E": "Daha küçük örgütler"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "------- işletmenin kendi endüstrisinden yüksek performans göstermesi, yani endüstri ortalamasının üzerinde kârlılık göstermesidir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "Saha avantajı",
+    "B": "Kâr optimizasyonu",
+    "C": "İkame edilebilirlik",
+    "D": "Performans göstergesi",
+    "E": "Rekabet üstünlüğü"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "------- bilgisayar sistemlerini ve ağların kullanımını izleyen ve bu sistemleri yetkisiz kullanım, dolandırıcılık ve bozulma tehlikesinden koruyan programlardır.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "Sistem güvenlik monitörleri",
+    "B": "Biyometrik güvenlik",
+    "C": "Güvenlik kodları",
+    "D": "Virüs koruma programları",
+    "E": "Olağanüstü durumları kurtarma programları"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Aşağıdakilerden hangisi __en yaygın__ kullanılan yazılım şifreleme standartlarından biridir?",
+   "options": {
+    "A": "DSL",
+    "B": "DDOS",
+    "C": "ISP",
+    "D": "HTML",
+    "E": "RSA"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "I. Solucanlar, dosyaya, belgeye veya uygulamalara bulaşır.\nII. Solucanların bulaşması, internet kullanımı ile yayılır.\nIII. Solucanlar, internet yardımıyla kendilerini bilgisayar belleğine kaydeder ve kopyalar.\nSolucanlarla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "Yalnız III",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Çerezler (cookies) ile ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Müşteriyi internette denetlemenin temel aracıdır.",
+    "B": "Müşterilerin aktiviteleri hakkında bilgi içeren küçük bir dosyadır.",
+    "C": "İlk kullanım amacı, bir kullanıcının girdiği siteye, tekrar girip girmediğini kontrol etmek içindi.",
+    "D": "Son kullanıcı hakkında bilgi toplayan ve bu bilgileri üçüncü taraflara bildiren programlardır.",
+    "E": "Çerezler göz atma bilgilerini kaydederek çevrimiçi deneyiminizi daha kolay hâle getirir."
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Aşağıdakilerden hangisi bilişim sistemi uzmanları ve kullanıcılarının etik sorumluluklarından biri __değildir__?",
+   "options": {
+    "A": "Mesleki yetkinliklerini artırmak",
+    "B": "Yazılımları kopyalamak ve dağıtmak",
+    "C": "Kamusal sağlık, gizlilik ve genel refahı ilerletecek işler yapmak",
+    "D": "Dürüst davranmak",
+    "E": "İşlerini sorumluluk bilinciyle yapmak"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Müşteriler ile doğrudan iletişime ve etkileşime geçmeyi sağlayan temas noktaları olan ses teknolojileri, web siteleri, e-posta, konferans ve yüzyüze etkileşimleri içeren müşteri ilişkileri yönetimi türü aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Operasyonel",
+    "B": "Analitik",
+    "C": "İşbirlikçi",
+    "D": "Fonksiyonel",
+    "E": "Etkileşimsel"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Stoktaki malzemelerin, sadece üretimde gereksinildiği kadarıyla ve sadece üretim aşamasında saklanmasına dayalı üretim tekniği aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Elektronik veri değişimi",
+    "B": "Üretim akış yönetimi",
+    "C": "Proses seviyesi",
+    "D": "Sıfır envanterli üretim",
+    "E": "Tedarik çevrimi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Üreticilere hammadde sağlayan, talepteki belirsizliklerden ilk etkilenen ve zincirin ilk çıkış noktası olan Tedarik Zinciri Yönetimi bileşeni aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Perakendeciler",
+    "B": "Üreticiler",
+    "C": "Müşteriler",
+    "D": "Distribütörler",
+    "E": "Tedarikçiler"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "İnternet tabanlı bilgi sistemi, hangi tedarik zinciri gelişim sürecinde faaliyete geçmiştir?",
+   "options": {
+    "A": "Bütünleşik Yalın-Çevik Tedarik Zinciri",
+    "B": "Postmodern Tedarik Zinciri",
+    "C": "Yalın Tedarik Zinciri",
+    "D": "Geleneksel Tedarik Zinciri",
+    "E": "Müşteri Bazlı Yalın-Çevik Tedarik Zinciri"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "İşletmeler pazardaki dalgalanmalara daha kolay cevap verebilmek için tedarikçilerini kullanabilmektedirler.\nBu Tedarik Zinciri Yönetiminin hangi avantajı kapsamına girmektedir?",
+   "options": {
+    "A": "Yüksek kalite avantajı",
+    "B": "Temel yeteneklere odaklanma avantajı",
+    "C": "Kapasite kullanım avantajı",
+    "D": "Pazar bilgisi avantajı",
+    "E": "Teknoloji avantajı"
+   },
+   "answer": "C",
+   "cancelled": false
+  }
+ ]
+}

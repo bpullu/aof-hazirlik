@@ -1,0 +1,266 @@
+{
+ "header": null,
+ "key": "CBDABBDEECCDAECEBADA",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Bir araştırmada derlenen verilerin düzenlenmesi, tablo, grafik ve şekillerle gösterilmesi ve verilerin doğasında var olan özelliklerin profilinin çıkarılmasına ne ad verilir?",
+   "options": {
+    "A": "Raporlama",
+    "B": "Örnekleme",
+    "C": "Betimleme",
+    "D": "Karşılaştırma",
+    "E": "Tahminleme"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 2,
+   "text": "Veri işlenirse bilgiye, bilgi yorumlanırsa ------- dönüşmüş olur.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "bilime",
+    "B": "özbilgiye",
+    "C": "istatistiğe",
+    "D": "betimlemeye",
+    "E": "ilişkiye"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 3,
+   "text": "Bir araştırmanın, derlenen verilerden araştırma konusu olan evren hakkında bilgiler üretildiği aşaması aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Raporlama",
+    "B": "Betimleme",
+    "C": "Örnekleme",
+    "D": "Çözümleme",
+    "E": "Tanımlama"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 4,
+   "text": "------- ancak sonlu evrenler için kullanılır.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "Tam sayım",
+    "B": "Sistematik bilgi",
+    "C": "Yığın olay",
+    "D": "Nicel değişken",
+    "E": "Özbilgi"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 5,
+   "text": "Birimden birime değişik değerler alabilen özelliklere ne ad verilir?",
+   "options": {
+    "A": "Ani birim",
+    "B": "Değişken",
+    "C": "Parametre",
+    "D": "Sürekli evren",
+    "E": "Örneklem"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 6,
+   "text": "Bir değişkenin birbirine yakın ölçme düzeylerinin bir araya getirilmesine ------- adı verilmektedir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "canlandırma",
+    "B": "gruplama",
+    "C": "örnekleme",
+    "D": "görüşme",
+    "E": "seri"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 7,
+   "text": "Birikimli seriler, frekans dağılımında her sınıfın frekansına kendinden önceki veya sonraki frekansların ------- ile oluşturulurlar.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "çıkarılması",
+    "B": "oranlanması",
+    "C": "çarpılması",
+    "D": "eklenmesi",
+    "E": "endeksi"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 8,
+   "text": "Pasta grafiğinde dilimlerin büyüklüğü belirlenirken ilgili ölçme düzeyi için hesaplanan oranların kaç derece ile çarpılmasıyla dairede kapladıkları dilim payları belirlenir?",
+   "options": {
+    "A": "45",
+    "B": "90",
+    "C": "180",
+    "D": "270",
+    "E": "360"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 9,
+   "text": "-------, zaman serisi gözlem değerlerinde uzun zaman dönemi içerisinde artma ya da azalma yönündeki genel eğilim olarak tanımlanır.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "Konjonktür",
+    "B": "Kronoloji",
+    "C": "Çeyrek",
+    "D": "Eğri",
+    "E": "Trend"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 10,
+   "text": "Bütün sınıfların sınıf aralıkları eşit ise istatistikte bu tür serilere ne ad verilir?",
+   "options": {
+    "A": "Birikimli seri",
+    "B": "Nitel dağılma serisi",
+    "C": "Eşit aralıklı gruplandırılmış seri",
+    "D": "Basit seri",
+    "E": "Frekans serisi"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 11,
+   "text": "Xᵢ: 20, 15, 39, 8, 13, 22, 30\nYukarıdaki seride medyan değeri kaçtır?",
+   "options": {
+    "A": "13",
+    "B": "15",
+    "C": "20",
+    "D": "21",
+    "E": "22"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 12,
+   "text": "Xᵢ = 8, 10, 15, 17\nYukarıdaki basit serinin aritmetik ortalaması kaçtır?",
+   "options": {
+    "A": "10",
+    "B": "11,5",
+    "C": "12",
+    "D": "12,5",
+    "E": "15"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 13,
+   "text": "Yıllık ortalama üretim 15.000 adet ve standart sapma 300 adet iken değişim katsayısı kaçtır?",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "5",
+    "D": "6",
+    "E": "8"
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 14,
+   "text": "Bir yönetici, işletmesi için uygulanan pazarlama stratejilerinden __en uygun__ olanını seçebilmesi için aşağıdakilerden hangisine ihtiyaç duyar?",
+   "options": {
+    "A": "F dağılımı",
+    "B": "Tartılı aritmetik ortalama",
+    "C": "Ortalamalar endeksi",
+    "D": "Medyan",
+    "E": "Değişkenlik ölçüleri"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 15,
+   "text": "Bir kreşte ölçüm sırasına göre 5 yaşındaki 20 erkek çocuğa ait boy uzunlukları şöyle sıralanmıştır:\nXᵢ (cm): 99, 100, 120, 112, 120, 110, 111, 112, 99, 112, 100, 114, 114, 115, 112, 116, 100, 98, 112, 113\nBu serinin mod değeri kaçtır?",
+   "options": {
+    "A": "99",
+    "B": "100",
+    "C": "112",
+    "D": "120",
+    "E": "121"
+   },
+   "answer": "C",
+   "cancelled": false
+  },
+  {
+   "n": 16,
+   "text": "Türkiye İstatistik Kurumu (TÜİK) tarafından hesaplanan \"Tüketici Fiyatları Endeksi\" (TÜFE) ve \"Üretici Fiyatları Endeksi\" (ÜFE) aşağıdaki oranlardan hangisini ifade eder?",
+   "options": {
+    "A": "Faiz oranını",
+    "B": "Fiyat oranını",
+    "C": "Mevduat oranını",
+    "D": "Dolarizasyon oranını",
+    "E": "Enflasyon oranını"
+   },
+   "answer": "E",
+   "cancelled": false
+  },
+  {
+   "n": 17,
+   "text": "Endeks, hesaplanırken bu ölçünün payında -------, paydasında temel (baz) alınan değer yer alır.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "ortalama değer",
+    "B": "kıyaslanan değer",
+    "C": "medyan değeri",
+    "D": "endeks değeri",
+    "E": "sabit değer"
+   },
+   "answer": "B",
+   "cancelled": false
+  },
+  {
+   "n": 18,
+   "text": "Yıllar → S.E.E (%)\n2011 → 100\n2013 → 90\n2014 → 115\n2015 → 130\nYukarıdaki tabloya göre, 2014 yılının endeks değerinin doğru yorumu aşağıdaki ifadelerden hangisidir?",
+   "options": {
+    "A": "2011 yılına göre %15 artmıştır.",
+    "B": "2013 yılına göre %10 azalmıştır.",
+    "C": "Dört yılın ortalamasına göre %5 artmıştır.",
+    "D": "2011 yılına göre %30 artmıştır.",
+    "E": "2015 yılına göre %25 azalmıştır."
+   },
+   "answer": "A",
+   "cancelled": false
+  },
+  {
+   "n": 19,
+   "text": "Bileşik endeks hesaplamasında, ------- olarak hesaplaması yapılan devre değerleri (fiyat veya miktar) kullanılıyorsa bu endekse paashe (fiyat veya miktar) endeksi denir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "çarpım",
+    "B": "mekân",
+    "C": "sabit",
+    "D": "tartı",
+    "E": "devre"
+   },
+   "answer": "D",
+   "cancelled": false
+  },
+  {
+   "n": 20,
+   "text": "------- bir zaman serisinin gözlem değerlerinin, bu serinin belirlenen sabit bir dönem değerine göre oransal değişimlerini gösteren endekstir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "options": {
+    "A": "Sabit esaslı endeks",
+    "B": "Mekân endeksi",
+    "C": "Ortalamalar endeksi",
+    "D": "Değişken esaslı endeks",
+    "E": "Bileşik endeks"
+   },
+   "answer": "A",
+   "cancelled": false
+  }
+ ]
+}

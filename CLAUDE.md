@@ -96,6 +96,12 @@ Bu PDF'lerde metin katmanı var ama üzerinde gri filigran bulunur. Adımlar:
    eksik açıklamaları listeler. Metin temizlikleri (`fmt`) ve bitişik kelime ayırma bu betikte.
 5. `node scripts/validate.mjs`.
 
-Eklenenler: Turizm Ekonomisi (6 test), Konaklama İşletmeciliği (5), Turizm Mevzuatı (5), Turizmde Otomasyon Sistemleri (5).
+Eklenenler: Turizm Ekonomisi (6 test), Konaklama İşletmeciliği (5), Turizm Mevzuatı (5), Turizmde Otomasyon Sistemleri (5),
+İstatistik (2), Bilişim Sistemleri (3).
+
+**Görüntü tabanlı (taranmış) PDF'ler** (İstatistik, Bilişim Sistemleri): sayfaları `pdftoppm -r 110 -png` ile görsel okuyup
+`scripts/content/manual/<ders-id>/<kaynak>.txt` dosyasına yaz (biçim `manual_to_parsed.py` başında), sonra
+`python3 -I scripts/content/manual_to_parsed.py <txt> > scripts/content/parsed/<ders-id>/<kaynak>.json` ve yukarıdaki 3–5. adımlar.
+Tablolu sorularda tabloyu `X → n` satırları olarak yaz; İstatistik PDF'lerinin sonundaki formül/tablo sayfaları aktarılmaz.
 Aynı PDF iki kez gönderildiyse (md5 aynı) bir kez eklenir.
 Bilinen notlar: Konaklama 2021-22'de bir soru iptal (19 soru); Otomasyon 2023-24 s.20'nin resmî cevabı "Üstbilgi yönetimi".

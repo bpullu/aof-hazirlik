@@ -1,0 +1,138 @@
+KEY: CBDABBDEECCDAECEBADA
+1. Bir araştırmada derlenen verilerin düzenlenmesi, tablo, grafik ve şekillerle gösterilmesi ve verilerin doğasında var olan özelliklerin profilinin çıkarılmasına ne ad verilir?
+A) Raporlama
+B) Örnekleme
+C) Betimleme
+D) Karşılaştırma
+E) Tahminleme
+2. Veri işlenirse bilgiye, bilgi yorumlanırsa ------- dönüşmüş olur.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) bilime
+B) özbilgiye
+C) istatistiğe
+D) betimlemeye
+E) ilişkiye
+3. Bir araştırmanın, derlenen verilerden araştırma konusu olan evren hakkında bilgiler üretildiği aşaması aşağıdakilerden hangisidir?
+A) Raporlama
+B) Betimleme
+C) Örnekleme
+D) Çözümleme
+E) Tanımlama
+4. ------- ancak sonlu evrenler için kullanılır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Tam sayım
+B) Sistematik bilgi
+C) Yığın olay
+D) Nicel değişken
+E) Özbilgi
+5. Birimden birime değişik değerler alabilen özelliklere ne ad verilir?
+A) Ani birim
+B) Değişken
+C) Parametre
+D) Sürekli evren
+E) Örneklem
+6. Bir değişkenin birbirine yakın ölçme düzeylerinin bir araya getirilmesine ------- adı verilmektedir.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) canlandırma
+B) gruplama
+C) örnekleme
+D) görüşme
+E) seri
+7. Birikimli seriler, frekans dağılımında her sınıfın frekansına kendinden önceki veya sonraki frekansların ------- ile oluşturulurlar.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) çıkarılması
+B) oranlanması
+C) çarpılması
+D) eklenmesi
+E) endeksi
+8. Pasta grafiğinde dilimlerin büyüklüğü belirlenirken ilgili ölçme düzeyi için hesaplanan oranların kaç derece ile çarpılmasıyla dairede kapladıkları dilim payları belirlenir?
+A) 45
+B) 90
+C) 180
+D) 270
+E) 360
+9. -------, zaman serisi gözlem değerlerinde uzun zaman dönemi içerisinde artma ya da azalma yönündeki genel eğilim olarak tanımlanır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Konjonktür
+B) Kronoloji
+C) Çeyrek
+D) Eğri
+E) Trend
+10. Bütün sınıfların sınıf aralıkları eşit ise istatistikte bu tür serilere ne ad verilir?
+A) Birikimli seri
+B) Nitel dağılma serisi
+C) Eşit aralıklı gruplandırılmış seri
+D) Basit seri
+E) Frekans serisi
+11. Xᵢ: 20, 15, 39, 8, 13, 22, 30
+Yukarıdaki seride medyan değeri kaçtır?
+A) 13
+B) 15
+C) 20
+D) 21
+E) 22
+12. Xᵢ = 8, 10, 15, 17
+Yukarıdaki basit serinin aritmetik ortalaması kaçtır?
+A) 10
+B) 11,5
+C) 12
+D) 12,5
+E) 15
+13. Yıllık ortalama üretim 15.000 adet ve standart sapma 300 adet iken değişim katsayısı kaçtır?
+A) 2
+B) 4
+C) 5
+D) 6
+E) 8
+14. Bir yönetici, işletmesi için uygulanan pazarlama stratejilerinden __en uygun__ olanını seçebilmesi için aşağıdakilerden hangisine ihtiyaç duyar?
+A) F dağılımı
+B) Tartılı aritmetik ortalama
+C) Ortalamalar endeksi
+D) Medyan
+E) Değişkenlik ölçüleri
+15. Bir kreşte ölçüm sırasına göre 5 yaşındaki 20 erkek çocuğa ait boy uzunlukları şöyle sıralanmıştır:
+Xᵢ (cm): 99, 100, 120, 112, 120, 110, 111, 112, 99, 112, 100, 114, 114, 115, 112, 116, 100, 98, 112, 113
+Bu serinin mod değeri kaçtır?
+A) 99
+B) 100
+C) 112
+D) 120
+E) 121
+16. Türkiye İstatistik Kurumu (TÜİK) tarafından hesaplanan "Tüketici Fiyatları Endeksi" (TÜFE) ve "Üretici Fiyatları Endeksi" (ÜFE) aşağıdaki oranlardan hangisini ifade eder?
+A) Faiz oranını
+B) Fiyat oranını
+C) Mevduat oranını
+D) Dolarizasyon oranını
+E) Enflasyon oranını
+17. Endeks, hesaplanırken bu ölçünün payında -------, paydasında temel (baz) alınan değer yer alır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) ortalama değer
+B) kıyaslanan değer
+C) medyan değeri
+D) endeks değeri
+E) sabit değer
+18. Yıllar → S.E.E (%)
+2011 → 100
+2013 → 90
+2014 → 115
+2015 → 130
+Yukarıdaki tabloya göre, 2014 yılının endeks değerinin doğru yorumu aşağıdaki ifadelerden hangisidir?
+A) 2011 yılına göre %15 artmıştır.
+B) 2013 yılına göre %10 azalmıştır.
+C) Dört yılın ortalamasına göre %5 artmıştır.
+D) 2011 yılına göre %30 artmıştır.
+E) 2015 yılına göre %25 azalmıştır.
+19. Bileşik endeks hesaplamasında, ------- olarak hesaplaması yapılan devre değerleri (fiyat veya miktar) kullanılıyorsa bu endekse paashe (fiyat veya miktar) endeksi denir.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) çarpım
+B) mekân
+C) sabit
+D) tartı
+E) devre
+20. ------- bir zaman serisinin gözlem değerlerinin, bu serinin belirlenen sabit bir dönem değerine göre oransal değişimlerini gösteren endekstir.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Sabit esaslı endeks
+B) Mekân endeksi
+C) Ortalamalar endeksi
+D) Değişken esaslı endeks
+E) Bileşik endeks

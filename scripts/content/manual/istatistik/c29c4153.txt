@@ -1,0 +1,146 @@
+KEY: BAADCBADBECEDDBCAEEC
+1. Bilimsel çalışmalarda istatistiksel birimlere ulaşabilirliğin mümkün olduğu evren türü aşağıdakilerden hangisidir?
+A) Çoklu evren
+B) Araştırma evreni
+C) Paralel evren
+D) Mega evren
+E) Düşünce evreni
+2. İstatistik birimi ile ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?
+A) Sayılamayan ve ölçülemeyen nesne ve olaylar birim olabilir.
+B) Canlı ve cansız varlıklar birim olabilir.
+C) Birimin maddesel bir varlığa sahip olması gerekmez.
+D) Yığın olaylar istatistik birimini oluşturur.
+E) Maddi varlığa sahip birimler gerçek birimdir.
+3. Bir canlı, cansız varlıklar ve olaylar topluluğunun evren olabilmesi için bu topluluğu oluşturan birimlerin öncelikle ------- olması gerekir.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) yığın olay
+B) sonsuz evren
+C) ani birim
+D) devamlı birim
+E) örnek istatistiği
+4. Veri işlenirse bilgiye dönüşür, bilgi yorumlanırsa aşağıdakilerden hangisine dönüşmüş olur?
+A) Değişken
+B) Ölçek
+C) Bilim
+D) Özbilgi
+E) Örneklem
+5. ------- araştırmacının denetiminde olmayan, ------- ise araştırmacının denetiminde olan değişkendir.
+Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi __sırasıyla__ ve __doğru__ şekilde tamamlar?
+A) Bağımlı değişken / nitel değişken
+B) Bağımlı değişken / sürekli değişken
+C) Bağımlı değişken / bağımsız değişken
+D) Kesikli değişken / sürekli değişken
+E) Nicel değişken / nitel değişken
+6. Xᵢ: 40, 15, 20, 15, 40, 55, 65, 40, 60, 75, 80, 40, 75, 65, 80
+Yukarıda 15 öğrencinin İstatistik dersinden 100 üzerinden aldığı notlar bir liste olarak verilmiştir.
+Buna göre __en yüksek__ frekansa sahip not aşağıdakilerden hangisidir?
+A) 15
+B) 40
+C) 65
+D) 75
+E) 80
+7. Değişkenin ölçümünde ------- kullanılmış ise ilk sütunda değişkenin ölçme düzeyleri olan kategoriler doğal sıralamalarına göre alt alta sıralanırlar.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) sıralayıcı ölçek
+B) likert ölçeği
+C) aralıklı ölçek
+D) oransal ölçek
+E) sınıflayıcı ölçek
+8. Tekrar eden gözlemlerin tekrar sayılarının kolayca belirlenebilmesi için basit seri yeni bir düzenlemeye tabi tutulursa, bu yeni düzenleme ile ortaya çıkan seriye ------- adı verilir.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) nicel seri
+B) zaman serisi
+C) basit seri
+D) dağılma serisi
+E) veri seti
+9. Gözlemcinin herhangi bir durumu kontrol altında tutmadığı ve olayların kendi doğal sürecinde ortaya çıkmasına izin verdiği gözlem türü aşağıdakilerden hangisidir?
+A) Katılımlı gözlem
+B) Doğal gözlem
+C) Canlandırma
+D) Oyun oynama
+E) Görüşme
+10. Birimlerin incelenen özelliklerini yüksek ve düşük gösterme yönünde etki yapan, böylece denkleşen hata türü aşağıdakilerden hangisidir?
+A) Maddi hata
+B) Ölçme hatası
+C) Sistematik hata
+D) I. tip hata
+E) Rassal hata
+11. Xᵢ: 6800, 6900, 7100, 7200, 7400, 7400, 7400, 7700, 8100
+Yukarıdaki basit serinin mod değeri kaçtır?
+A) 6900
+B) 7200
+C) 7400
+D) 7700
+E) 7800
+12. I. Değişim aralığı
+II. Değişim katsayısı
+III. Standart sapma
+IV. Varyans
+Yukarıdaki değişkenlik ölçülerinden hangilerinin hesaplanmasında aritmetik ortalamayı kullanmak zorunludur?
+A) Yalnız I
+B) I ve II
+C) III ve IV
+D) I, II ve III
+E) II, III ve IV
+13. Seriyi oluşturan gözlem değerlerinin birbirlerinden ve aritmetik ortalamadan ne derece uzaklaştıkları, ------- ile belirlenir.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) medyan değeri
+B) tartılı aritmetik ortalama
+C) mod değeri
+D) değişkenlik ölçüsü
+E) zaman aralığı
+14. Xᵢ: 6, 10, 13, 17, 25, 28
+Yukarıdaki serinin medyan değeri kaçtır?
+A) 10
+B) 12
+C) 14
+D) 15
+E) 18
+15. Xᵢ → nᵢ
+1 → 2
+2 → 5
+6 → 8
+9 → 10
+Yukarıdaki frekans serisinin aritmetik ortalaması kaçtır?
+A) 2
+B) 6
+C) 8
+D) 9
+E) 10
+16. Türkiye'de yıllara göre fındık üretimi (bin ton):
+2018 → 515
+2019 → 776
+2020 → 665
+Yukarıdaki tabloda 2018 yılı temel devre kabul edildiğine göre 2020 yılına ait sabit esaslı endeks değeri yaklaşık olarak kaçtır?
+A) 109,1
+B) 111,1
+C) 129,1
+D) 135,3
+E) 137,4
+17. Laspeyres ve paasche indekslerinin geometrik ortalaması alınarak ------- hesaplanır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) fisher endeksi
+B) mekân endeks
+C) zaman endeksi
+D) sabit endeks
+E) basit endeks
+18. -------, ülke ekonomisinde üretimi yapılan ve yurt içinde satışa konu olan ürünlerin üretici fiyatlarının ay veya yıl içerisindeki değişmelerini ölçen endekstir.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Bileşik miktar endeksi
+B) Tüketici fiyatları endeksi
+C) Sabit esaslı endeks
+D) Basit miktar endeksi
+E) Üretici fiyatları endeksi
+19. Birden fazla maddenin fiyat ve/veya miktarlarında meydana gelen oransal değişimleri gösteren endekse ne ad verilir?
+A) Fisher Fiyat endeksi
+B) Ortalamalar endeksi
+C) Sabit esaslı endeks
+D) Laspeyres miktar endeksi
+E) Bileşik endeks
+20. Bir değişken ya da değişkenler grubunun, zamana veya mekâna göre aldığı değerlerin oransal değişimlerini gösteren istatistiksel ölçüye -------denir.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) olasılık
+B) ölçek
+C) endeks
+D) ortalama
+E) birim

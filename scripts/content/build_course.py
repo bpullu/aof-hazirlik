@@ -12,6 +12,8 @@ COURSES = {
  'konaklama-isletmeciligi': ('Konaklama İşletmeciliği', 'Kİ', 'konaklama'),
  'turizm-mevzuati': ('Turizm Mevzuatı', 'TM', 'mevzuat'),
  'turizmde-otomasyon-sistemleri': ('Turizmde Otomasyon Sistemleri', 'TO', 'otomasyon'),
+ 'istatistik': ('İstatistik', 'İS', 'istatistik'),
+ 'bilisim-sistemleri': ('Bilişim Sistemleri', 'BS', 'bilisim'),
 }
 
 def fmt(text):
